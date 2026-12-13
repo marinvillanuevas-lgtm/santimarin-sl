@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-13 a las 22:05 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-13 a las 22:35 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Contesta las 2 preguntas que quedan sobre tu figura (en el chat o al final de ADN.md): ¿marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? ¿Santimarín SL debería ser algún día una sociedad real? 5 min. Desbloquea la vacante de Marca personal.
