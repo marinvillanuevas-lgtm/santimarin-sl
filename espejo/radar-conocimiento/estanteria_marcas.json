@@ -1,0 +1,11 @@
+{
+  "E01": {
+    "pedido": true
+  },
+  "E05": {
+    "leido": true
+  },
+  "E02": {
+    "leido": true
+  }
+}

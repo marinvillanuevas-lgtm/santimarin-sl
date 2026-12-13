@@ -1,0 +1,109 @@
+{
+  "empresa": "Santimarín SL",
+  "presidente": {
+    "nombre": "Santi Marín",
+    "papel": "Decide. Aprueba cualquier gasto, envío o paso fuera del ordenador. Pide cosas en bandeja.md."
+  },
+  "director": {
+    "id": "direccion",
+    "nombre": "Santi·2",
+    "cargo": "Director General (tu segundo yo)",
+    "como_trabaja": "Tarea programada «santimarin-director» cada día a las 10:30 (y cuando se lo pidas en el chat). Lee el estado de todas las áreas y tu bandeja, decide qué toca, reparte órdenes y te deja el parte del día.",
+    "carpeta": "santimarin-sl"
+  },
+  "departamentos": [
+    {
+      "id": "memoria",
+      "nombre": "Memoria",
+      "agente": "Santi·2 (el propio director)",
+      "tipo": "archivo central",
+      "como_trabaja": "Partes, decisiones, órdenes y el cerebro de ideas del Radar de Conocimiento. Es el corazón de la empresa: nada de lo que Santi aprende o decide debe perderse.",
+      "carpeta": "santimarin-sl",
+      "recibe_ordenes": false,
+      "sirve_a": ["dinero", "crecimiento", "tranquilidad"]
+    },
+    {
+      "id": "conocimiento",
+      "nombre": "Inquietudes y lecturas",
+      "agente": "Radar de Conocimiento (agente diario)",
+      "tipo": "agente IA",
+      "como_trabaja": "Tarea programada «radar-conocimiento-diario», cada día a las 08:00. Entrega diaria en castellano, traducciones a la carta, newsletters y cerebro de ideas.",
+      "carpeta": "radar-conocimiento",
+      "panel": "http://localhost:8780",
+      "recibe_ordenes": true,
+      "sirve_a": ["crecimiento", "dinero"]
+    },
+    {
+      "id": "estrategia",
+      "nombre": "Estrategia",
+      "agente": "Estratega semanal",
+      "tipo": "agente IA",
+      "como_trabaja": "Tarea programada «radar-conocimiento-estratega», los domingos a las 10:00. Reescribe plan.md: palancas hacia los 100k, temas de la semana y la decisión que te toca.",
+      "carpeta": "radar-conocimiento",
+      "recibe_ordenes": true,
+      "sirve_a": ["dinero"]
+    },
+    {
+      "id": "fichajes",
+      "nombre": "Carrera",
+      "agente": "Radar de Talentos (herramienta de tu trabajo actual)",
+      "tipo": "automático (scripts)",
+      "como_trabaja": "Tu trabajo actual y tus oportunidades de trabajo. El Radar de Talentos recoge datos solo (tareas de Windows); no es una IA y no lee órdenes: lo que necesite cambios va a construcción.",
+      "carpeta": "radar-talentos",
+      "panel": "http://localhost:8765",
+      "recibe_ordenes": false,
+      "sirve_a": ["dinero"]
+    },
+    {
+      "id": "suelo",
+      "nombre": "Familia",
+      "agente": "Radar de Suelo (constructora familiar)",
+      "tipo": "bajo demanda",
+      "como_trabaja": "Se abre a mano (Iniciar.bat, puerto 8770). Ayuda a la constructora familiar. Página compartida con los hermanos.",
+      "carpeta": "suelo-edificable",
+      "panel": "http://localhost:8770",
+      "recibe_ordenes": false,
+      "sirve_a": ["familia"]
+    },
+    {
+      "id": "ocio",
+      "nombre": "Tiempo libre",
+      "agente": "Lector de Pokémon Añil",
+      "tipo": "fuera de la empresa",
+      "como_trabaja": "Es ocio. Santi·2 no lo gestiona ni le pone tareas.",
+      "carpeta": "pokemon-anil",
+      "recibe_ordenes": false,
+      "sirve_a": ["tranquilidad"]
+    }
+  ],
+  "vacantes": [
+    {
+      "id": "negocios",
+      "nombre": "Nuevos negocios",
+      "para_que": "Recoger, filtrar y estudiar ideas y oportunidades de negocio propias (de lo que lee, de su trabajo o de cero): cuánto cuestan, cuánto pueden dar y el primer paso barato para probarlas.",
+      "prioridad": 1,
+      "depende_de": "Nada: se puede crear ya."
+    },
+    {
+      "id": "finanzas",
+      "nombre": "Finanzas personales",
+      "para_que": "Llevar el marcador de los 100.000 €/año: ingresos y gastos por mes y de dónde salen. Sin consejos de inversión personalizados y sin datos bancarios.",
+      "prioridad": 2,
+      "depende_de": "Que Santi decida qué cifras quiere apuntar (a mano, una vez al mes)."
+    },
+    {
+      "id": "secretaria",
+      "nombre": "Secretaría (correo y WhatsApp)",
+      "para_que": "Clasificar mensajes y preparar borradores para recuperar parte de las 10 h/semana que se van en correos y WhatsApp.",
+      "prioridad": 3,
+      "depende_de": "Decidir qué datos de creadores y marcas pueden pasar por una IA (protección de datos)."
+    },
+    {
+      "id": "marca",
+      "nombre": "Marca personal",
+      "para_que": "Que se conozca a Santi por quien es: qué contar, dónde y cuándo. Prepara borradores; Santi publica.",
+      "prioridad": 4,
+      "depende_de": "Que Santi concrete por qué quiere ser conocido y si quiere marca pública."
+    }
+  ]
+}

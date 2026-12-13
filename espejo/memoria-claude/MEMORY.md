@@ -1,0 +1,7 @@
+﻿- [Radar de Talentos project](radar-talentos-project.md) — talent manager's YouTube/Twitch influencer tracker, stack, roadmap, budget
+- [Radar de Suelo project](radar-suelo-project.md) — buildable-land finder for family construction firm; factory Riba-roja, cost 1500/sale 2500 €/m², phase 1 done
+- [Radar de Conocimiento project](radar-conocimiento-project.md) — daily Spanish learning drops + podcast/paper translation agent, scheduled 08:00
+- [Pokémon Añil save reader](pokemon-anil-lector.md) — lector/analizador de partidas Randomlocke, rutas y trampas del formato
+- [Automate fast, not by screenshots](automatizar-rapido-no-capturas.md) — repetitive game/UI tasks → local script bot from the start; Windows/mkxp gotchas
+- [Santimarín SL](santimarin-sl.md) — agent "company" to boost Santi; director Santi·2, departments, orders, sede.html
+- [Free and legal rule](regla-gratis-y-legal.md) — everything free; warn first about any payment or legal grey area, never act alone

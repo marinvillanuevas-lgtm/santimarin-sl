@@ -1,0 +1,119 @@
+{
+  "fecha": "2026-12-13T11:51",
+  "donde": "pc",
+  "departamentos": {
+    "memoria": {
+      "semaforo": "verde",
+      "partes_guardados": 1,
+      "ultimo_parte": "2026-12-13",
+      "decisiones_apuntadas": 6,
+      "ideas_en_cerebro": 73,
+      "avisos": [],
+      "ordenes_pendientes": [],
+      "ordenes_hechas": 0
+    },
+    "conocimiento": {
+      "semaforo": "verde",
+      "ultima_entrega": "2026-12-13",
+      "dias_sin_entrega": 0,
+      "entregas_ultimos_14_dias": 7,
+      "ultima_leida_por_santi": "2026-12-02",
+      "entregas_sin_leer": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-08",
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "enlaces_por_traducir": 0,
+      "ideas_en_cerebro": 73,
+      "panel_encendido": true,
+      "avisos": [
+        "Hay 5 entregas que Santi no ha abierto ni votado."
+      ],
+      "ordenes_pendientes": [
+        "2026-12-13 · Desde hoy tu departamento se llama «Inquietudes y lecturas» y no es solo gestión de talento: abarca todo lo que le interesa a Santi (negocios nuevos, IA, dinero y finanzas personales, crecimiento personal). Esta semana, al menos una entrega sobre **cómo se detecta y se prueba barato una oportunidad de negocio nueva** (casos reales de gente que montó algo fuera de su oficio, con poco dinero). Sirve para crear el área de Nuevos negocios."
+      ],
+      "ordenes_hechas": 1
+    },
+    "estrategia": {
+      "semaforo": "verde",
+      "plan_actualizado": "13 de diciembre de 2026",
+      "dias_desde_plan": 0,
+      "palancas": [
+        {
+          "nombre": "Tu contrato con la agencia: comisión por la cartera y las marcas que traes",
+          "estado": "Explorando (parado: sin datos de tu contrato desde hace 2 semanas)"
+        },
+        {
+          "nombre": "Fichar antes que nadie con Radar de Talentos",
+          "estado": "En marcha"
+        },
+        {
+          "nombre": "Pasar de comisión a reparto de ingresos (producto, licencias)",
+          "estado": "Explorando"
+        },
+        {
+          "nombre": "IA para llevar más creadores con las mismas horas",
+          "estado": "En marcha"
+        }
+      ],
+      "temas_semana": [
+        "Cómo plantear al jefe la conversación sobre el variable sin crear tensión",
+        "Cómo convencer a un creador pequeño sin agencia de firmar contigo",
+        "El acuerdo de Kai Cenat con Amazon y si 2027 es el año de Twitch para las marcas",
+        "Llamadas de estrategia con tus creadores",
+        "Licenciar el catálogo de vídeos de un creador",
+        "IA gratis para correos y WhatsApp de un manager"
+      ],
+      "decision_pendiente": "¿Qué haces con el Radar de Talentos dentro de la agencia: lo guardas como herramienta tuya, lo ofreces a cambio de algo (comisión por fichajes o una licencia) o lo cedes sin más?",
+      "avisos": [],
+      "ordenes_pendientes": [
+        "2026-12-13 · Desde el 13/12 existe Santimarín SL (ver C:\\Users\\santy\\CLAUDE\\santimarin-sl\\ADN.md, sección «Las áreas de Santi»). El plan hacia los 100k no debe girar solo alrededor de la gestión de talento: añade una palanca de **nuevos negocios propios** (aunque sea en «Explorando») y ten en cuenta las finanzas personales. Santi lleva sin abrir entregas desde el 2/12: pide menos cosas y más cortas."
+      ],
+      "ordenes_hechas": 0
+    },
+    "fichajes": {
+      "avisos": [
+        "Las últimas tareas registraron errores (p. ej. sin conexión a internet)."
+      ],
+      "cartera": {
+        "descartado": 11,
+        "observacion": 19
+      },
+      "canales_youtube": 3996,
+      "canales_twitch": 80302,
+      "ultima_recogida_diaria": "2026-12-12 15:33",
+      "semaforo": "verde",
+      "ultima_foto_de_datos": "2026-12-12",
+      "dias_sin_datos": 1,
+      "panel_encendido": true,
+      "ordenes_pendientes": [],
+      "ordenes_hechas": 0
+    },
+    "suelo": {
+      "semaforo": "verde",
+      "ultima_exportacion": "2026-12-01",
+      "dias_desde_exportacion": 12,
+      "precios_observados": 0,
+      "panel_encendido": false,
+      "avisos": [],
+      "ordenes_pendientes": [],
+      "ordenes_hechas": 0
+    },
+    "ocio": {
+      "semaforo": "gris",
+      "avisos": [],
+      "ordenes_pendientes": [],
+      "ordenes_hechas": 0
+    }
+  },
+  "para_santi": [
+    "2026-12-13 · Contesta las 2 preguntas que quedan sobre tu figura (en el chat o al final de ADN.md): ¿marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? ¿Santimarín SL debería ser algún día una sociedad real? 5 min. Desbloquea la vacante de Marca personal.",
+    "2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\\copias\\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).",
+    "2026-12-13 · Abre la entrega del 11 de diciembre (panel http://localhost:8780) y rellena solo la fila «Variable» de la tabla con lo que diga tu contrato. 10 min. La palanca 1 (contrato, +5.000 a +20.000 €/año) lleva 2 semanas parada por este dato."
+  ],
+  "construccion": [],
+  "bandeja": [],
+  "ultimo_parte": "2026-12-13"
+}

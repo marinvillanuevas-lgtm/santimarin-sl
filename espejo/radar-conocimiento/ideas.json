@@ -1,0 +1,1558 @@
+[
+  {
+    "id": "I0001",
+    "fecha": "2026-12-01",
+    "idea": "Ficha creadores por cómo rinden frente a su propia media, no por su número de suscriptores",
+    "detalle": "Reed Duchscher apostó por MrBeast con 500.000 suscriptores porque este cruzaba retención y CTR de cada vídeo y entendía qué predecía su alcance.",
+    "tema": "Gestión de talento",
+    "fuente": "Worklife: entrevista a Reed Duchscher",
+    "enlace": "https://www.worklife.vc/blog/what-the-man-behind-mrbeast-wishes-more-creators-understood",
+    "origen": "biblioteca/articulos/2026-12-01-reed-duchscher-mrbeast.md",
+    "etiquetas": [
+      "scouting",
+      "métricas",
+      "radar de talentos"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0002",
+      "I0033",
+      "I0052",
+      "I0066",
+      "I0067",
+      "I0072"
+    ]
+  },
+  {
+    "id": "I0002",
+    "fecha": "2026-12-01",
+    "idea": "Los mejores creadores sin representación suelen ser difíciles de encontrar: ahí está la oportunidad del manager",
+    "detalle": "Night fichó a Outdoor Boys, que no tenía email ni redes de contacto, gracias a la tienda Shopify de su mujer.",
+    "tema": "Gestión de talento",
+    "fuente": "Worklife: entrevista a Reed Duchscher",
+    "enlace": "https://www.worklife.vc/blog/what-the-man-behind-mrbeast-wishes-more-creators-understood",
+    "origen": "biblioteca/articulos/2026-12-01-reed-duchscher-mrbeast.md",
+    "etiquetas": [
+      "scouting"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0001",
+      "I0053",
+      "I0062",
+      "I0066",
+      "I0067"
+    ]
+  },
+  {
+    "id": "I0003",
+    "fecha": "2026-12-01",
+    "idea": "El directo producido (tipo programa de televisión) nativo de Twitch es un hueco poco explotado",
+    "detalle": "Reed espera que alguien cree un formato estilo Saturday Night Live en Twitch con creadores existentes; el directo no se puede falsear y por eso vale más.",
+    "tema": "Gestión de talento",
+    "fuente": "Worklife: entrevista a Reed Duchscher",
+    "enlace": "https://www.worklife.vc/blog/what-the-man-behind-mrbeast-wishes-more-creators-understood",
+    "origen": "biblioteca/articulos/2026-12-01-reed-duchscher-mrbeast.md",
+    "etiquetas": [
+      "twitch",
+      "directo",
+      "formatos"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0004",
+      "I0011",
+      "I0014",
+      "I0056",
+      "I0063",
+      "I0073"
+    ]
+  },
+  {
+    "id": "I0004",
+    "fecha": "2026-12-01",
+    "idea": "Las experiencias presenciales se están convirtiendo en el contenido premium que luego se emite",
+    "detalle": "Reed ve una vuelta a lo offline en las nuevas generaciones; festivales como Rolling Loud emiten todo en directo a decenas de miles de personas.",
+    "tema": "Software al mundo físico",
+    "fuente": "Worklife: entrevista a Reed Duchscher",
+    "enlace": "https://www.worklife.vc/blog/what-the-man-behind-mrbeast-wishes-more-creators-understood",
+    "origen": "biblioteca/articulos/2026-12-01-reed-duchscher-mrbeast.md",
+    "etiquetas": [
+      "eventos",
+      "offline"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0003",
+      "I0026",
+      "I0027"
+    ]
+  },
+  {
+    "id": "I0005",
+    "fecha": "2026-12-01",
+    "idea": "En creación de contenido, la IA compensa en tareas repetitivas como miniaturas, no en guiones ni en la voz del creador",
+    "detalle": "Casi ningún creador de Night usa IA para guiones o edición; Reed admite que puede cambiar cuando mejoren las herramientas.",
+    "tema": "IA para ganar dinero",
+    "fuente": "Worklife: entrevista a Reed Duchscher",
+    "enlace": "https://www.worklife.vc/blog/what-the-man-behind-mrbeast-wishes-more-creators-understood",
+    "origen": "biblioteca/articulos/2026-12-01-reed-duchscher-mrbeast.md",
+    "etiquetas": [
+      "ia",
+      "creadores"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0047",
+      "I0035",
+      "I0052"
+    ]
+  },
+  {
+    "id": "I0006",
+    "fecha": "2026-12-01",
+    "idea": "Los managers de música cobran normalmente un 15-20 % de los ingresos del artista, casi siempre sobre bruto",
+    "detalle": "Con artistas muy grandes baja al 10 %; hay contratos que empiezan en 20 % y bajan a 15 % al alcanzar hitos.",
+    "tema": "Gestión de talento",
+    "fuente": "Sonicbids: cómo cobran los managers",
+    "enlace": "https://blog.sonicbids.com/understanding-artist-management-agreements-part-3-how-are-managers-paid-and-how-much",
+    "origen": "entregas/2026-12-01.md",
+    "etiquetas": [
+      "comisiones",
+      "contratos",
+      "música"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0007",
+      "I0012",
+      "I0020",
+      "I0021",
+      "I0029",
+      "I0042",
+      "I0071"
+    ]
+  },
+  {
+    "id": "I0007",
+    "fecha": "2026-12-01",
+    "idea": "La cláusula de salida permite al manager seguir cobrando 1-3 años tras terminar el contrato por lo que generó",
+    "detalle": "Se llama sunset clause: un porcentaje decreciente sobre los ingresos generados durante su gestión.",
+    "tema": "Gestión de talento",
+    "fuente": "Romano Law: cláusulas de contrato",
+    "enlace": "https://romanolaw.com/key-contract-terms-for-musicians-and-managers",
+    "origen": "entregas/2026-12-01.md",
+    "etiquetas": [
+      "contratos",
+      "sunset clause"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0006",
+      "I0020",
+      "I0039",
+      "I0041",
+      "I0046",
+      "I0058",
+      "I0071"
+    ]
+  },
+  {
+    "id": "I0008",
+    "fecha": "2026-12-01",
+    "idea": "Una comisión es un peaje por operación; una participación es un trozo del negocio: el salto de ingresos viene de lo segundo",
+    "detalle": "Agencias como UTA y Night pasan de cobrar por acuerdo a ser socias de las marcas y negocios de sus creadores. Night levantó 70 millones para ello.",
+    "tema": "Dinero",
+    "fuente": "Digiday: de patrocinios a equity",
+    "enlace": "https://digiday.com/media/from-brand-deals-to-equity-deals-creators-want-a-stake-not-just-a-fee/",
+    "origen": "entregas/2026-12-01.md",
+    "etiquetas": [
+      "equity",
+      "modelo de negocio"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0009",
+      "I0010",
+      "I0017",
+      "I0023",
+      "I0028",
+      "I0031"
+    ]
+  },
+  {
+    "id": "I0009",
+    "fecha": "2026-12-01",
+    "idea": "El paso intermedio realista entre comisión y equity es el reparto de ingresos (revenue share) sobre productos",
+    "detalle": "Las marcas aún no se mueven en masa al equity, pero sí aceptan productos co-firmados con un % de las ventas.",
+    "tema": "Dinero",
+    "fuente": "Digiday: de patrocinios a equity",
+    "enlace": "https://digiday.com/media/from-brand-deals-to-equity-deals-creators-want-a-stake-not-just-a-fee/",
+    "origen": "entregas/2026-12-01.md",
+    "etiquetas": [
+      "revenue share",
+      "marcas"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0008",
+      "I0010",
+      "I0023",
+      "I0028",
+      "I0048",
+      "I0045"
+    ]
+  },
+  {
+    "id": "I0010",
+    "fecha": "2026-12-01",
+    "idea": "Feastables facturó ~250 M$ con +20 M$ de beneficio en 2024 mientras los vídeos de MrBeast perdían dinero",
+    "detalle": "El negocio grande de un creador está en su producto propio: la audiencia abarata el marketing y la distribución física multiplica.",
+    "tema": "Gestión de talento",
+    "fuente": "Fortune / Bloomberg",
+    "enlace": "https://fortune.com/2025/03/11/youtube-biggest-star-mrbeast-makes-more-money-chocolate-videos/",
+    "origen": "estanteria:E02",
+    "etiquetas": [
+      "producto propio",
+      "equity"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0008",
+      "I0009",
+      "I0025",
+      "I0032"
+    ]
+  },
+  {
+    "id": "I0011",
+    "fecha": "2026-12-01",
+    "idea": "La Kings League vive en un 60-70 % de patrocinios y menos de un 5 % de derechos de emisión",
+    "detalle": "Emite gratis por los canales de los streamers presidentes y produce mucho contenido entre partidos para atraer patrocinadores.",
+    "tema": "Gestión de talento",
+    "fuente": "SportBusiness / Calcio e Finanza",
+    "enlace": "https://www.sportbusiness.com/news/kings-league-turns-tables-on-football-revenue-mix/",
+    "origen": "estanteria:E03",
+    "etiquetas": [
+      "directo",
+      "patrocinio",
+      "españa"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0003"
+    ]
+  },
+  {
+    "id": "I0012",
+    "fecha": "2026-12-01",
+    "idea": "En España se invirtieron ~245 M€ en marketing de influencers en 2025 y las agencias cobran en torno al 20 % por campaña",
+    "detalle": "El mercado se triplicó desde 2023. A veces se negocia tarifa fija más variable por ventas.",
+    "tema": "Gestión de talento",
+    "fuente": "Que.es",
+    "enlace": "https://www.que.es/2026/07/23/mercado-influencers-250-millones/",
+    "origen": "estanteria:E05",
+    "etiquetas": [
+      "españa",
+      "comisiones"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0006",
+      "I0042",
+      "I0055",
+      "I0057"
+    ]
+  },
+  {
+    "id": "I0013",
+    "fecha": "2026-12-01",
+    "idea": "El CPM sirve como precio mínimo defendible ante una marca, no como precio máximo",
+    "detalle": "Derechos de uso, exclusividad y urgencia se cobran aparte; los paquetes de varias piezas cierran acuerdos mayores.",
+    "tema": "Dinero",
+    "fuente": "Collabstr",
+    "enlace": "https://collabstr.com/blog/influencer-pay",
+    "origen": "estanteria:E06",
+    "etiquetas": [
+      "precios",
+      "marcas",
+      "negociación"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0018",
+      "I0049"
+    ]
+  },
+  {
+    "id": "I0014",
+    "fecha": "2026-12-01",
+    "idea": "Los streamers de Twitch se quedan entre el 50 y el 70 % de cada suscripción",
+    "detalle": "Eventos como los subathons concentran suscripciones, donaciones y marcas a la vez.",
+    "tema": "Gestión de talento",
+    "fuente": "Digiday",
+    "enlace": "https://digiday.com/marketing/why-kai-cenats-record-breaking-subathon-was-a-double-edged-sword-for-twitch",
+    "origen": "estanteria:E04",
+    "etiquetas": [
+      "twitch",
+      "monetización"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0003",
+      "I0022",
+      "I0063",
+      "I0073"
+    ]
+  },
+  {
+    "id": "I0015",
+    "fecha": "2026-12-01",
+    "idea": "Con un asistente de IA la productividad subió un 14 % de media y un 34 % en los trabajadores menos experimentados",
+    "detalle": "Estudio con más de 5.000 agentes de atención al cliente; la IA ayuda sobre todo a quien empieza.",
+    "tema": "IA para ganar dinero",
+    "fuente": "NBER (Brynjolfsson, Li y Raymond)",
+    "enlace": "https://www.nber.org/papers/w31161",
+    "origen": "estanteria:E11",
+    "etiquetas": [
+      "productividad",
+      "paper"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0035",
+      "I0036",
+      "I0047"
+    ]
+  },
+  {
+    "id": "I0016",
+    "fecha": "2026-12-01",
+    "idea": "Muchos negocios locales pierden ventas por llamadas no atendidas: un recepcionista de IA es un servicio vendible",
+    "detalle": "Entre un 28 % y un 62 % de llamadas a pequeños negocios no las atiende una persona. Las cifras de proveedores hay que verificarlas.",
+    "tema": "Software al mundo físico",
+    "fuente": "Vendasta y prueba independiente",
+    "enlace": "https://www.vendasta.com/blog/ai-receptionist-for-small-business/",
+    "origen": "estanteria:E13",
+    "etiquetas": [
+      "ia",
+      "negocios locales"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0027"
+    ]
+  },
+  {
+    "id": "I0017",
+    "fecha": "2026-12-01",
+    "idea": "El código y el contenido son apalancamiento sin permiso: se multiplican sin coste y trabajan mientras duermes",
+    "detalle": "Naval: la riqueza son activos que ganan sin ti; tu ventaja es tu conocimiento específico.",
+    "tema": "Dinero",
+    "fuente": "Naval Ravikant",
+    "enlace": "https://nav.al/rich",
+    "origen": "estanteria:E15",
+    "etiquetas": [
+      "apalancamiento",
+      "riqueza"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0008",
+      "I0026",
+      "I0062"
+    ]
+  },
+  {
+    "id": "I0018",
+    "fecha": "2026-12-01",
+    "idea": "Valor de una oferta = (resultado soñado × probabilidad) ÷ (tiempo de espera × esfuerzo)",
+    "detalle": "Hormozi: pon precio según el valor del resultado para el cliente, no según tu coste.",
+    "tema": "Dinero",
+    "fuente": "Alex Hormozi, $100M Offers",
+    "enlace": "https://readingraphics.com/book-summary-100m-offers-alex-hormozi/",
+    "origen": "estanteria:E17",
+    "etiquetas": [
+      "precios",
+      "ofertas"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0013",
+      "I0049",
+      "I0051",
+      "I0072"
+    ]
+  },
+  {
+    "id": "I0019",
+    "fecha": "2026-12-01",
+    "idea": "Repetir las últimas palabras del otro (espejo) hace que se abra y te dé más información en una negociación",
+    "detalle": "Chris Voss: empatía táctica es entender del todo al otro sin darle la razón.",
+    "tema": "Dinero",
+    "fuente": "Chris Voss en Huberman Lab",
+    "enlace": "https://www.hubermanlab.com/episode/chris-voss-how-to-succeed-at-hard-conversations",
+    "origen": "estanteria:E19",
+    "etiquetas": [
+      "negociación"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0020"
+    ]
+  },
+  {
+    "id": "I0020",
+    "fecha": "2026-12-02",
+    "idea": "Al renegociar, la base de la comisión, la duración y la cláusula de salida pesan tanto como el porcentaje",
+    "detalle": "Las guías para creadores aconsejan cobrar solo sobre dinero realmente cobrado, contratos de 1 año renovables y salida escalonada (100 % el primer año, 50 % el segundo, 0 % después).",
+    "tema": "Gestión de talento",
+    "fuente": "Promise Legal: Talent Agreements for Streamers",
+    "enlace": "https://blog.promise.legal/talent-agreements-managers-agencies-streamers-3/",
+    "origen": "entregas/2026-12-02.md",
+    "etiquetas": [
+      "contratos",
+      "comisiones",
+      "negociación"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0006",
+      "I0007",
+      "I0029",
+      "I0039",
+      "I0040",
+      "I0019",
+      "I0058",
+      "I0069",
+      "I0071"
+    ]
+  },
+  {
+    "id": "I0021",
+    "fecha": "2026-12-02",
+    "idea": "Comisión escalonada: menos % sobre lo que el creador consigue solo y más sobre lo que trae el manager",
+    "detalle": "Es la forma más defendible de subir lo que cobras sin que el creador sienta que le quitas lo suyo; exige demostrar por escrito qué acuerdos trajiste tú.",
+    "tema": "Gestión de talento",
+    "fuente": "UGC Roster: Talent Manager Commission Splits",
+    "enlace": "https://www.ugcroster.com/blog/talent-manager-commission-splits",
+    "origen": "entregas/2026-12-02.md",
+    "etiquetas": [
+      "comisiones",
+      "negociación"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0006",
+      "I0042",
+      "I0048",
+      "I0065",
+      "I0057"
+    ]
+  },
+  {
+    "id": "I0022",
+    "fecha": "2026-12-02",
+    "idea": "Los creadores excluirán de tu comisión sus marcas previas y los ingresos de plataforma (AdSense, subs, Patreon)",
+    "detalle": "Es la exclusión (carve-out) más habitual y la que más relaciones rompe si no se pacta por escrito; ofrecerla tú primero da confianza para pedir otras cosas.",
+    "tema": "Gestión de talento",
+    "fuente": "Promise Legal: Talent Agreements for Streamers",
+    "enlace": "https://blog.promise.legal/talent-agreements-managers-agencies-streamers-3/",
+    "origen": "entregas/2026-12-02.md",
+    "etiquetas": [
+      "contratos",
+      "carve-outs"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0014",
+      "I0045",
+      "I0048",
+      "I0071"
+    ]
+  },
+  {
+    "id": "I0023",
+    "fecha": "2026-12-02",
+    "idea": "Reed Duchscher: ser solo manager de talento es un mal negocio; la representación es la cuña para ser socio",
+    "detalle": "Night se organiza como holding de creadores (estudio de empresas, productora, fondo) y toma participación en productos de sus creadores porque estos no cobran derechos residuales.",
+    "tema": "Gestión de talento",
+    "fuente": "My First Million: Reed Duchscher (2023)",
+    "enlace": "https://www.mfmpod.com/reed-duchscher-inside-feastables-night-media-and-niche-creator-businesses/",
+    "origen": "biblioteca/podcasts/2026-12-02-reed-duchscher-feastables-night.md",
+    "etiquetas": [
+      "equity",
+      "holding",
+      "modelo de negocio"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0008",
+      "I0009",
+      "I0028",
+      "I0030"
+    ]
+  },
+  {
+    "id": "I0024",
+    "fecha": "2026-12-02",
+    "idea": "En Night, un pod de 1 manager + 1 junior y coordinadores lleva de 5 a 7 creadores",
+    "detalle": "Unas 63 personas en total, la mayoría managers en pods. Sirve como referencia de cuántos creadores puede llevar una persona antes de contratar ayuda.",
+    "tema": "Gestión de talento",
+    "fuente": "My First Million: Reed Duchscher (2023)",
+    "enlace": "https://www.mfmpod.com/reed-duchscher-inside-feastables-night-media-and-niche-creator-businesses/",
+    "origen": "biblioteca/podcasts/2026-12-02-reed-duchscher-feastables-night.md",
+    "etiquetas": [
+      "equipo",
+      "escalar"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0030",
+      "I0047",
+      "I0035"
+    ]
+  },
+  {
+    "id": "I0025",
+    "fecha": "2026-12-02",
+    "idea": "El cuello de botella de un producto de creador es financiar el primer gran pedido: Feastables produjo 4 M de chocolatinas antes de cobrar",
+    "detalle": "El pedido de Walmart (6-8 M$) obligó a levantar capital; se vendió en ~45 días. Prime lo resolvió con un socio fabricante que opera mientras los creadores promocionan.",
+    "tema": "Gestión de talento",
+    "fuente": "My First Million: Reed Duchscher (2023)",
+    "enlace": "https://www.mfmpod.com/reed-duchscher-inside-feastables-night-media-and-niche-creator-businesses/",
+    "origen": "biblioteca/podcasts/2026-12-02-reed-duchscher-feastables-night.md",
+    "etiquetas": [
+      "producto propio",
+      "caja",
+      "distribución"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0010",
+      "I0032",
+      "I0037"
+    ]
+  },
+  {
+    "id": "I0026",
+    "fecha": "2026-12-02",
+    "idea": "Regla de Wilkinson: ten negocios que mejoren cuando la IA mejora, no negocios que la IA pueda copiar",
+    "detalle": "Ve casi todo el software condenado a márgenes cero (como el aluminio) y prefiere certificaciones, peajes de infraestructura, comunidades presenciales y monopolios físicos o geográficos.",
+    "tema": "IA para ganar dinero",
+    "fuente": "My First Million: Andrew Wilkinson (ep. 887)",
+    "enlace": "https://mfmpod.com/podcast/andrew-wilkinson-these-are-the-business-i-want-to-own-the-next-10-years",
+    "origen": "biblioteca/podcasts/2026-12-02-andrew-wilkinson-negocios-10-anos.md",
+    "etiquetas": [
+      "ia",
+      "fosos",
+      "estrategia"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0004",
+      "I0017",
+      "I0035",
+      "I0054",
+      "I0066"
+    ]
+  },
+  {
+    "id": "I0027",
+    "fecha": "2026-12-02",
+    "idea": "Lo físico, lo regulado y las comunidades con efecto red son los fosos que la IA no copia",
+    "detalle": "Ejemplos: la empresa de grava que controla su zona, los diques secos, Hampton (comunidad presencial). Una red social se clona en horas, pero nadie se une a una vacía.",
+    "tema": "Software al mundo físico",
+    "fuente": "My First Million: Andrew Wilkinson (ep. 887)",
+    "enlace": "https://mfmpod.com/podcast/andrew-wilkinson-these-are-the-business-i-want-to-own-the-next-10-years",
+    "origen": "biblioteca/podcasts/2026-12-02-andrew-wilkinson-negocios-10-anos.md",
+    "etiquetas": [
+      "fosos",
+      "comunidad",
+      "mundo físico"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0004",
+      "I0016",
+      "I0054"
+    ]
+  },
+  {
+    "id": "I0028",
+    "fecha": "2026-12-03",
+    "idea": "Socio operador: en creadores grandes, el manager que cobra 10-20 % por acuerdo deja paso a un socio que pone equipo y capital y cobra con participación",
+    "detalle": "",
+    "tema": "Gestión de talento",
+    "fuente": "Rodrigo Abdalla: The Agent Is Dead",
+    "enlace": "https://rodrigoabdalla.beehiiv.com/p/the-agent-is-dead-long-live-the-operator-partner",
+    "origen": "entregas/2026-12-03.md",
+    "etiquetas": [
+      "equity",
+      "socio",
+      "comisiones"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0008",
+      "I0023",
+      "I0009",
+      "I0073"
+    ]
+  },
+  {
+    "id": "I0029",
+    "fecha": "2026-12-03",
+    "idea": "Muchos creadores pagan un 25-40 % de sus ingresos brutos sumando agente, manager, gestor y abogados; sano es quedarse con el 65-80 % (regla del autor)",
+    "detalle": "",
+    "tema": "Gestión de talento",
+    "fuente": "Rodrigo Abdalla: The Agent Is Dead",
+    "enlace": "https://rodrigoabdalla.beehiiv.com/p/the-agent-is-dead-long-live-the-operator-partner",
+    "origen": "entregas/2026-12-03.md",
+    "etiquetas": [
+      "comisiones",
+      "negociación"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0006",
+      "I0020"
+    ]
+  },
+  {
+    "id": "I0030",
+    "fecha": "2026-12-03",
+    "idea": "Night pasó de agencia (2015) a fondo de 20 M$ con sus creadores de inversores, vehículo de 100 M$ para comprar negocios y red de podcasts; y aun así MrBeast se fue en 2024 a su equipo propio",
+    "detalle": "",
+    "tema": "Gestión de talento",
+    "fuente": "Rodrigo Abdalla: The Agent Is Dead",
+    "enlace": "https://rodrigoabdalla.beehiiv.com/p/the-agent-is-dead-long-live-the-operator-partner",
+    "origen": "entregas/2026-12-03.md",
+    "etiquetas": [
+      "night",
+      "equity",
+      "caso"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0023",
+      "I0024"
+    ]
+  },
+  {
+    "id": "I0031",
+    "fecha": "2026-12-03",
+    "idea": "HyphenShare / Reign Maker: agencias que dan participación en la propia agencia a managers y creadores para retenerlos",
+    "detalle": "",
+    "tema": "Gestión de talento",
+    "fuente": "Tubefilter: Reign Maker Group y Hyphen",
+    "enlace": "https://www.tubefilter.com/2026/07/21/reign-maker-group-takes-a-majority-stake-in-hyphen-highlights-its-ownership-and-profit-share-structure-for-subsidiaries/",
+    "origen": "entregas/2026-12-03.md",
+    "etiquetas": [
+      "agencia",
+      "equity",
+      "retención"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0008",
+      "I0046",
+      "I0057",
+      "I0067"
+    ]
+  },
+  {
+    "id": "I0032",
+    "fecha": "2026-12-03",
+    "idea": "En Prime, Logan Paul y KSI tienen un 20 % cada uno y la mayoría es de Congo Brands, que fabrica y distribuye: el socio operador puede ser una empresa del sector",
+    "detalle": "",
+    "tema": "Dinero",
+    "fuente": "ContentGrip: el modelo creator-equity",
+    "enlace": "https://www.contentgrip.com/creator-equity-model-b2c-to-b2b/",
+    "origen": "entregas/2026-12-03.md",
+    "etiquetas": [
+      "equity",
+      "producto",
+      "caso"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0010",
+      "I0025"
+    ]
+  },
+  {
+    "id": "I0033",
+    "fecha": "2026-12-03",
+    "idea": "Manual de MrBeast: el vídeo empieza por miniatura y título; perder 21 de 60 M de espectadores en el primer minuto se considera un buen resultado",
+    "detalle": "",
+    "tema": "Gestión de talento",
+    "fuente": "Simon Willison: manual filtrado de MrBeast",
+    "enlace": "https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/",
+    "origen": "biblioteca/articulos/2026-12-03-manual-mrbeast.md",
+    "etiquetas": [
+      "ctr",
+      "retención",
+      "youtube"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0001"
+    ]
+  },
+  {
+    "id": "I0034",
+    "fecha": "2026-12-03",
+    "idea": "Componente crítico: identifica la pieza sin la que no hay vídeo o campaña, revísala a diario y ten plan B; nunca te la juegues a cara o cruz",
+    "detalle": "",
+    "tema": "Crecimiento personal",
+    "fuente": "Simon Willison: manual filtrado de MrBeast",
+    "enlace": "https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/",
+    "origen": "biblioteca/articulos/2026-12-03-manual-mrbeast.md",
+    "etiquetas": [
+      "gestión",
+      "crisis"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0038",
+      "I0063"
+    ]
+  },
+  {
+    "id": "I0035",
+    "fecha": "2026-12-03",
+    "idea": "Mollick: equipos de 2-3 personas rinden 10-100 veces más con IA, pero la empresa no mejora; automatizar es de un jugador, crecer exige coordinarse",
+    "detalle": "",
+    "tema": "IA para ganar dinero",
+    "fuente": "One Useful Thing: The Organizational AI Gap",
+    "enlace": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "origen": "biblioteca/articulos/2026-12-03-mollick-brecha-organizativa-ia.md",
+    "etiquetas": [
+      "organización",
+      "agentes",
+      "productividad"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0015",
+      "I0026",
+      "I0047",
+      "I0024",
+      "I0005"
+    ]
+  },
+  {
+    "id": "I0036",
+    "fecha": "2026-12-03",
+    "idea": "Con IA, el código de Snowflake se dobló y los agentes escriben casi la mitad; el nuevo cuello de botella es revisar y probar",
+    "detalle": "",
+    "tema": "IA para ganar dinero",
+    "fuente": "Behind the Craft: Vivek Raghunathan (Snowflake)",
+    "enlace": "https://creatoreconomy.so/p/inside-snowflakes-2500-engineer-ai-software-factory-vivek",
+    "origen": "biblioteca/podcasts/2026-12-03-snowflake-fabrica-ia.md",
+    "etiquetas": [
+      "agentes",
+      "productividad"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0015"
+    ]
+  },
+  {
+    "id": "I0037",
+    "fecha": "2026-12-03",
+    "idea": "3 de cada 4 booms tecnológicos con infraestructura física acabaron en desplome (-58 % de mediana); la diferencia de la IA es que ya tiene clientes que pagan",
+    "detalle": "",
+    "tema": "Dinero",
+    "fuente": "Exponential View: 300 años de booms",
+    "enlace": "https://www.exponentialview.co/p/monday-data-300-years-tech-booms",
+    "origen": "biblioteca/articulos/2026-12-03-300-anos-burbujas-tecnologicas.md",
+    "etiquetas": [
+      "inversión",
+      "burbujas",
+      "concepto"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0025"
+    ]
+  },
+  {
+    "id": "I0038",
+    "fecha": "2026-12-03",
+    "idea": "Un ataque con agentes de IA tomó una cuenta de administrador en 1,3 s: activar verificación en dos pasos en las cuentas de los creadores es urgente",
+    "detalle": "",
+    "tema": "IA para ganar dinero",
+    "fuente": "Exponential View #612",
+    "enlace": "https://www.exponentialview.co/p/ev-612",
+    "origen": "biblioteca/articulos/2026-12-03-exponential-view-612.md",
+    "etiquetas": [
+      "seguridad",
+      "cuentas"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0034"
+    ]
+  },
+  {
+    "id": "I0039",
+    "fecha": "2026-12-04",
+    "idea": "Ley de Agencia (art. 13): sin cláusula propia, el intermediario solo cobra lo que se cierre en los 3 meses tras la salida y lo ya encargado; para más (sunset de 1-3 años) hay que escribirlo",
+    "detalle": "Ley 12/1992, art. 13. Puede no aplicarse a todo contrato de manager (contrato atípico), por eso conviene escribirlo siempre.",
+    "tema": "Gestión de talento",
+    "fuente": "BOE: Ley 12/1992 del Contrato de Agencia",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-12347",
+    "origen": "entregas/2026-12-04.md",
+    "etiquetas": [
+      "contratos",
+      "españa",
+      "cláusula de salida",
+      "ley"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0007",
+      "I0020",
+      "I0046",
+      "I0041",
+      "I0058"
+    ]
+  },
+  {
+    "id": "I0040",
+    "fecha": "2026-12-04",
+    "idea": "Ley de Agencia: preaviso para terminar un contrato indefinido de 1 mes por año, máximo 6; un contrato temporal que se sigue cumpliendo tras su fecha se vuelve indefinido",
+    "detalle": "Ley 12/1992, arts. 24 y 25. El preaviso del agente no puede ser menor que el del otro.",
+    "tema": "Gestión de talento",
+    "fuente": "BOE: Ley 12/1992 del Contrato de Agencia",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-12347",
+    "origen": "entregas/2026-12-04.md",
+    "etiquetas": [
+      "contratos",
+      "españa",
+      "preaviso"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0020"
+    ]
+  },
+  {
+    "id": "I0041",
+    "fecha": "2026-12-04",
+    "idea": "Indemnización por clientela: el intermediario que trajo clientes puede cobrar al terminar hasta la media anual de sus comisiones de los últimos 5 años; no aplica si se va él sin causa; se reclama en 1 año",
+    "detalle": "Ley 12/1992, arts. 28, 30 y 31. Norma imperativa: excluirla por contrato es nulo si aplica la ley.",
+    "tema": "Gestión de talento",
+    "fuente": "BOE: Ley 12/1992 del Contrato de Agencia",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-12347",
+    "origen": "entregas/2026-12-04.md",
+    "etiquetas": [
+      "contratos",
+      "españa",
+      "indemnización"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0007",
+      "I0046",
+      "I0039",
+      "I0059",
+      "I0061"
+    ]
+  },
+  {
+    "id": "I0042",
+    "fecha": "2026-12-04",
+    "idea": "En España un manager personal cobra orientativamente 15-25 %, un booker 10-15 %; duración típica 1-3 años con renovación y lo negociable es si el % baja con el tiempo",
+    "detalle": "Cifras sin fuente propia del despacho; orientativas. Escribir siempre bruto o neto y qué gastos se restan.",
+    "tema": "Gestión de talento",
+    "fuente": "García Rius Legal: contrato de representación artística",
+    "enlace": "https://garciariuslegal.com/contrato-representacion-artistica/",
+    "origen": "entregas/2026-12-04.md",
+    "etiquetas": [
+      "comisión",
+      "españa",
+      "contratos"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0006",
+      "I0012",
+      "I0021",
+      "I0069"
+    ]
+  },
+  {
+    "id": "I0043",
+    "fecha": "2026-12-04",
+    "idea": "RD 444/2024: un creador es 'usuario de especial relevancia' con 300.000 EUR de ingresos por vídeo, 1 M de seguidores en una red (o 2 M en total) y 24 vídeos al año; debe inscribirse en el registro estatal audiovisual",
+    "detalle": "En vigor desde mayo de 2024; afecta a menos del 10 % de los influencers. Comprobar en el BOE si las condiciones son acumulativas.",
+    "tema": "Gestión de talento",
+    "fuente": "DLA Piper: Real Decreto 444/2024",
+    "enlace": "https://www.dlapiper.com/en-pl/insights/blogs/mse-today/2024/new-spanish-royal-decree-regulating-influencers",
+    "origen": "entregas/2026-12-04.md",
+    "etiquetas": [
+      "ley de influencers",
+      "españa",
+      "cumplimiento"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0044"
+    ]
+  },
+  {
+    "id": "I0044",
+    "fecha": "2026-12-04",
+    "idea": "Código de conducta de publicidad con influencers (AUTOCONTROL, aea, IAB) en vigor desde el 1-10-2025: la publicidad se indica con palabras claras, sin abreviaturas ambiguas; la mayoría de quejas son por publicidad encubierta",
+    "detalle": "Autorregulación voluntaria; las marcas adheridas meten cláusulas de cumplimiento en sus contratos.",
+    "tema": "Gestión de talento",
+    "fuente": "Cuatrecasas: nuevo Código de Conducta de publicidad con influencers",
+    "enlace": "https://www.cuatrecasas.com/es/spain/propiedad-intelectual/art/nuevo-codigo-conducta-publicidad-influencers-contenido-claves-practicas",
+    "origen": "entregas/2026-12-04.md",
+    "etiquetas": [
+      "publicidad",
+      "españa",
+      "cumplimiento"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0043"
+    ]
+  },
+  {
+    "id": "I0045",
+    "fecha": "2026-12-04",
+    "idea": "Licenciar el catálogo de vídeos dio a un creador de true crime 154.000 $ en un mes, 1,8 veces lo que le pagó el programa de socios de YouTube",
+    "detalle": "Dato de Digiday citado por Simon Owens. Segundo cliente para vídeos antiguos.",
+    "tema": "Dinero",
+    "fuente": "Simon Owens: GTA y YouTube",
+    "enlace": "https://simonowens.substack.com/p/why-the-grand-theft-auto-release",
+    "origen": "entregas/2026-12-04.md",
+    "etiquetas": [
+      "licencias",
+      "catálogo",
+      "youtube"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0022",
+      "I0048",
+      "I0009",
+      "I0064"
+    ]
+  },
+  {
+    "id": "I0046",
+    "fecha": "2026-12-08",
+    "idea": "En una agencia, la protección de la Ley de Agencia es de quien firma con el creador: la tuya debe estar escrita en tu propio contrato con la agencia",
+    "detalle": "La comisión de salida (I0039), la indemnización por clientela (I0041) y el sunset (I0007) protegen al intermediario que firma con el creador, que suele ser la agencia. Si tú traes la cartera, lo que te protege es pactar en tu contrato un variable ligado a los creadores que aportas y qué cobras si te vas; las agencias tipo HyphenShare (I0031) ya dan participación a sus managers.",
+    "tema": "Gestión de talento",
+    "fuente": "Síntesis del Estratega",
+    "enlace": "",
+    "origen": "plan.md",
+    "etiquetas": [
+      "contratos",
+      "agencia",
+      "variable",
+      "cartera"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0007",
+      "I0039",
+      "I0041",
+      "I0031",
+      "I0057",
+      "I0059",
+      "I0060",
+      "I0061",
+      "I0062",
+      "I0065"
+    ]
+  },
+  {
+    "id": "I0047",
+    "fecha": "2026-12-08",
+    "idea": "Con IA, un manager solo puede acercarse a lo que en Night hacía un pod entero (5-7 creadores) si automatiza lo administrativo y se queda con negociar",
+    "detalle": "Night necesitaba manager + junior + coordinadores para 5-7 creadores (I0024). La IA rinde en lo repetitivo (I0005) y en equipos pequeños (I0035), y ayuda más a quien tiene menos experiencia (I0015): por eso el junior es lo primero que se puede sustituir en parte. Las horas liberadas valen más en negociar con marcas, que es tu zona fuerte.",
+    "tema": "IA para ganar dinero",
+    "fuente": "Síntesis del Estratega",
+    "enlace": "",
+    "origen": "plan.md",
+    "etiquetas": [
+      "productividad",
+      "automatizar",
+      "cartera",
+      "delegar"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0024",
+      "I0005",
+      "I0035",
+      "I0015",
+      "I0052"
+    ]
+  },
+  {
+    "id": "I0048",
+    "fecha": "2026-12-08",
+    "idea": "Los ingresos que hoy quedan fuera de tu comisión (licencias de catálogo, nuevos canales) son la forma más fácil de estrenar un reparto de ingresos",
+    "detalle": "Los creadores excluyen lo que ya ganan solos (I0022), pero aceptan pagar más por lo que trae el manager (I0021). Licenciar el catálogo de vídeos puede rendir más que AdSense (I0045): si tú consigues ese comprador, cobras un % sobre dinero nuevo sin quitarle nada al creador, que es el paso intermedio hacia la participación (I0009).",
+    "tema": "Dinero",
+    "fuente": "Síntesis del Estratega",
+    "enlace": "",
+    "origen": "plan.md",
+    "etiquetas": [
+      "revenue share",
+      "licencias",
+      "comisiones",
+      "negociar"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0022",
+      "I0021",
+      "I0045",
+      "I0009",
+      "I0064"
+    ]
+  },
+  {
+    "id": "I0049",
+    "fecha": "2026-12-08",
+    "idea": "Correo en frío: la media responde un 3,4 %, el mejor 25 % un 5,5 % y el mejor 10 % más de un 10 % (Instantly, 2025; otros estudios dan 0,5-1,5 %)",
+    "detalle": "Con 20 propuestas genéricas, lo normal es 0-1 respuesta; muy afinadas, 2-3. Fuente comercial; tómalo como orden de magnitud.",
+    "tema": "Dinero",
+    "fuente": "Instantly: Cold Email Benchmark Report 2026",
+    "enlace": "https://instantly.ai/cold-email-benchmark-report-2026",
+    "origen": "entregas/2026-12-08.md",
+    "etiquetas": [
+      "propuestas",
+      "marcas",
+      "correo en frío",
+      "ventas"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0013",
+      "I0018",
+      "I0050"
+    ]
+  },
+  {
+    "id": "I0050",
+    "fecha": "2026-12-08",
+    "idea": "El 58 % de las respuestas llega al primer correo y el 42 % en los seguimientos: sin seguimiento pierdes casi la mitad de los 'sí'",
+    "detalle": "Cada seguimiento debe aportar algo nuevo; separar 3-4 días; el segundo correo rinde más si parece una respuesta y no un recordatorio. Para marcas recurrentes, 3 contactos es lo prudente.",
+    "tema": "Dinero",
+    "fuente": "Instantly: Cold Email Benchmark Report 2026",
+    "enlace": "https://instantly.ai/cold-email-benchmark-report-2026",
+    "origen": "entregas/2026-12-08.md",
+    "etiquetas": [
+      "propuestas",
+      "seguimiento",
+      "marcas"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0049",
+      "I0051"
+    ]
+  },
+  {
+    "id": "I0051",
+    "fecha": "2026-12-08",
+    "idea": "La propuesta que contesta: menos de 80 palabras, una sola petición fácil, primero el problema de la marca y un asunto que nombre a la marca o su producto",
+    "detalle": "Añadir 2-3 ideas concretas con formato y objetivo. Mejores días: martes y miércoles. Mantener rebotes por debajo del 2 %.",
+    "tema": "Dinero",
+    "fuente": "Instantly · Influencer Marketing Hub (2026)",
+    "enlace": "https://influencermarketinghub.com/pitching-brands-via-email/",
+    "origen": "entregas/2026-12-08.md",
+    "etiquetas": [
+      "propuestas",
+      "marcas",
+      "plantilla"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0018",
+      "I0050",
+      "I0054",
+      "I0072"
+    ]
+  },
+  {
+    "id": "I0052",
+    "fecha": "2026-12-08",
+    "idea": "Agencias como Dentsu, Later y Creo ya eligen creadores con agentes de IA; Creo trabaja con un 30-40 % más de creadores por campaña y el trato humano queda para los grandes",
+    "detalle": "Dentsu (CATS, con datos de Meta) midió +14,3 % de recuerdo y +41 % de conversiones con Elizabeth Arden (dato propio). Walmart elige por interacción, no por seguidores.",
+    "tema": "IA para ganar dinero",
+    "fuente": "Digiday: AI influencer discovery tools (marzo de 2026)",
+    "enlace": "https://digiday.com/marketing/ai-influencer-discovery-tools-are-changing-how-agencies-cast-creators/",
+    "origen": "entregas/2026-12-08.md",
+    "etiquetas": [
+      "agentes",
+      "scouting",
+      "agencias"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0001",
+      "I0047",
+      "I0005",
+      "I0066"
+    ]
+  },
+  {
+    "id": "I0053",
+    "fecha": "2026-12-08",
+    "idea": "Nectar lanzó un agente que busca en 300 M de perfiles, redacta y envía mensajes a creadores y gestiona envíos y contratos: la prospección masiva ya es automática",
+    "detalle": "Por ahora Instagram y TikTok. También detecta hitos personales del creador para proponer regalos. Llegará vía MCP a Claude, ChatGPT, etc.",
+    "tema": "IA para ganar dinero",
+    "fuente": "TechCrunch: Nectar Creator Agent (noviembre de 2026)",
+    "enlace": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
+    "origen": "entregas/2026-12-08.md",
+    "etiquetas": [
+      "agentes",
+      "prospección",
+      "marcas"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0002",
+      "I0066"
+    ]
+  },
+  {
+    "id": "I0054",
+    "fecha": "2026-12-08",
+    "idea": "Si todos automatizan la prospección con IA, los mensajes se anulan entre sí: lo escaso es que te conozcan, una presentación de confianza y una idea pensada para esa marca",
+    "detalle": "Simon Owens recibe a diario propuestas automatizadas y no abre ninguna.",
+    "tema": "Gestión de talento",
+    "fuente": "Simon Owens: Why journalists won't cover your vibe-coded startup",
+    "enlace": "https://simonowens.substack.com/p/why-journalists-wont-cover-your-vibe",
+    "origen": "entregas/2026-12-08.md",
+    "etiquetas": [
+      "propuestas",
+      "ia",
+      "relaciones"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0026",
+      "I0027",
+      "I0066",
+      "I0051",
+      "I0068"
+    ]
+  },
+  {
+    "id": "I0055",
+    "fecha": "2026-12-08",
+    "idea": "España 2025: el contenido patrocinado creció un 73 % en TikTok y un 45 % en Instagram; entran energía, telecos y finanzas mientras el entretenimiento pierde peso",
+    "detalle": "285.000 creadores con más de 10.000 seguidores. En Instagram, el 10 % de los Reels promocionados se llevó el 28 % de las visualizaciones. Belleza, moda y alimentación, los más saturados.",
+    "tema": "Gestión de talento",
+    "fuente": "Puromarketing: estudio Influencer Economy de IAB Spain y Primetag (feb. 2026)",
+    "enlace": "https://www.puromarketing.com/125/216733/influencers-espana-profesionalizan-contenido-patrocinado-crece-tiktok-instagram",
+    "origen": "entregas/2026-12-08.md",
+    "etiquetas": [
+      "españa",
+      "marcas",
+      "sectores",
+      "datos"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0012",
+      "I0063"
+    ]
+  },
+  {
+    "id": "I0056",
+    "fecha": "2026-12-08",
+    "idea": "YouTube 2026: casi todos los canales que repiten en el top 100 combinan formatos (vídeo largo, directos o pódcast)",
+    "detalle": "Argumento para que los streamers de Twitch suban directos editados o un pódcast a YouTube.",
+    "tema": "Gestión de talento",
+    "fuente": "ICYMI (Lia Haberman), informe de Cultura y Tendencias de YouTube",
+    "enlace": "https://liahaberman.substack.com/p/icymi-how-spotify-turns-data-into",
+    "origen": "entregas/2026-12-08.md",
+    "etiquetas": [
+      "youtube",
+      "twitch",
+      "formatos"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0003",
+      "I0064"
+    ]
+  },
+  {
+    "id": "I0057",
+    "fecha": "2026-12-11",
+    "idea": "En agencias españolas el 77,5 % (creativas) y el 63,2 % (medios) cobra solo fijo; el variable, si existe, es casi siempre bonus por objetivos: la comisión por cartera hay que pedirla",
+    "detalle": "Scopen Salary Scope 2026: 1.693 profesionales; no directivos 35.800 € (creativas) y 47.000 € (medios), directivos 96.900 € y 106.900 €.",
+    "tema": "Dinero",
+    "fuente": "Scopen vía Marketing4eCommerce (mayo de 2026)",
+    "enlace": "https://marketing4ecommerce.net/radiografia-salarial-de-las-agencias-creativas-y-de-medios-en-espana/",
+    "origen": "entregas/2026-12-11.md",
+    "etiquetas": [
+      "salario",
+      "variable",
+      "agencias",
+      "españa"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0046",
+      "I0031",
+      "I0012",
+      "I0065",
+      "I0021",
+      "I0062"
+    ]
+  },
+  {
+    "id": "I0058",
+    "fecha": "2026-12-11",
+    "idea": "Comisión de empleado (art. 29.2 ET): se gana cuando el negocio se hace y se paga, se liquida a final de año salvo pacto y la empresa no puede bajar el % sin el procedimiento del art. 41",
+    "detalle": "Jurisprudencia mayoritaria: se cobran las comisiones de operaciones en las que participaste aunque se paguen después de irte (TSJ Navarra 418/2001). Hay que probar que estaban pactadas.",
+    "tema": "Dinero",
+    "fuente": "Economist & Jurist (Marimón Abogados) · Estatuto de los Trabajadores",
+    "enlace": "https://www.economistjurist.es/articulos-juridicos-destacados/las-comisiones-por-ventas-en-la-relacion-laboral-comun",
+    "origen": "entregas/2026-12-11.md",
+    "etiquetas": [
+      "comisiones",
+      "contratos",
+      "estatuto"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0039",
+      "I0007",
+      "I0020",
+      "I0065"
+    ]
+  },
+  {
+    "id": "I0059",
+    "fecha": "2026-12-11",
+    "idea": "Pacto de no competencia post contractual (art. 21.2 ET): máx. 2 años técnicos / 6 meses resto, interés real de la empresa y compensación económica adecuada; sin pago no vale",
+    "detalle": "Si un manager de talento cuenta como técnico es discutible.",
+    "tema": "Gestión de talento",
+    "fuente": "BOE: Estatuto de los Trabajadores (RDL 2/2015)",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430",
+    "origen": "entregas/2026-12-11.md",
+    "etiquetas": [
+      "no competencia",
+      "contratos",
+      "estatuto"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0046",
+      "I0041"
+    ]
+  },
+  {
+    "id": "I0060",
+    "fecha": "2026-12-11",
+    "idea": "Supremo: compensación de no competencia pagada dentro del sueldo = salario (pacto nulo, no se devuelve); 10 % del sueldo por 2 años no es adecuado; la empresa no puede decidir al final si lo aplica",
+    "detalle": "STS 1163/2023, 547/2024 (en ese caso sí hubo que devolver la compensación) y 144/2024.",
+    "tema": "Gestión de talento",
+    "fuente": "Cuatrecasas: criterios del Tribunal Supremo sobre el pacto de no competencia",
+    "enlace": "https://www.cuatrecasas.com/es/spain/laboral/art/pacto-no-competencia-post-contractual-tribunal-supremo",
+    "origen": "entregas/2026-12-11.md",
+    "etiquetas": [
+      "no competencia",
+      "jurisprudencia",
+      "contratos"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0046"
+    ]
+  },
+  {
+    "id": "I0061",
+    "fecha": "2026-12-11",
+    "idea": "Sin pacto de no competencia puedes trabajar en el mismo sector al irte, pero no usar la base de clientes ni información sensible de la agencia (Ley 1/2019) ni inducir a romper contratos vigentes",
+    "detalle": "",
+    "tema": "Gestión de talento",
+    "fuente": "Legálitas: robo de clientes y competencia desleal (julio de 2026)",
+    "enlace": "https://www.legalitas.com/actualidad/robo-de-clientes-competencia-desleal",
+    "origen": "entregas/2026-12-11.md",
+    "etiquetas": [
+      "competencia desleal",
+      "secretos",
+      "salida"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0046",
+      "I0041"
+    ]
+  },
+  {
+    "id": "I0062",
+    "fecha": "2026-12-11",
+    "idea": "El software que un empleado crea en el ejercicio de sus funciones es de la empresa (art. 97.4 LPI): deja constancia de fecha y medios propios del Radar de Talentos y pacta por escrito si la agencia lo usa",
+    "detalle": "",
+    "tema": "Software al mundo físico",
+    "fuente": "Ley de Propiedad Intelectual, art. 97.4 (síntesis del agente)",
+    "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930",
+    "origen": "entregas/2026-12-11.md",
+    "etiquetas": [
+      "propiedad intelectual",
+      "radar",
+      "contratos"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0002",
+      "I0017",
+      "I0046",
+      "I0057"
+    ]
+  },
+  {
+    "id": "I0063",
+    "fecha": "2026-12-11",
+    "idea": "Stake deja EE. UU. y Kick pierde su gran patrocinador: los streamers que dependen de un solo patrocinador (y de apuestas) se quedan sin ingresos de golpe",
+    "detalle": "",
+    "tema": "Gestión de talento",
+    "fuente": "Garbage Day: The stinky guys just lost their biggest sponsor",
+    "enlace": "https://www.garbageday.email/p/the-stinky-guys-just-lost-their-biggest-sponsor",
+    "origen": "entregas/2026-12-11.md",
+    "etiquetas": [
+      "kick",
+      "patrocinios",
+      "riesgo"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0034",
+      "I0014",
+      "I0055",
+      "I0003"
+    ]
+  },
+  {
+    "id": "I0064",
+    "fecha": "2026-12-11",
+    "idea": "Sonoro (exdirectivo de Disney, 2020) genera más de 100 M de descargas al mes con pódcast y vídeo en español y usa los pódcast como semilla de franquicias",
+    "detalle": "",
+    "tema": "Dinero",
+    "fuente": "Simon Owens: This former Disney exec's podcast company",
+    "enlace": "https://simonowens.substack.com/p/this-former-disney-execs-podcast-be2",
+    "origen": "entregas/2026-12-11.md",
+    "etiquetas": [
+      "pódcast",
+      "latam",
+      "licencias"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0045",
+      "I0048",
+      "I0056"
+    ]
+  },
+  {
+    "id": "I0065",
+    "fecha": "2026-12-13",
+    "idea": "Pide comisión pactada sobre lo que traes, no un bonus por objetivos: la comisión está protegida por el art. 29 ET (no te la pueden bajar sin el art. 41 y se cobra aunque te vayas); el bonus depende de la agencia",
+    "detalle": "En las agencias españolas lo normal es solo fijo o bonus por objetivos (I0057). Una comisión pactada por escrito se gana al cerrarse y pagarse la operación, se cobra aunque te hayas ido si participaste y la empresa no puede reducirla por su cuenta (I0058). Combinada con la comisión escalonada (I0021, más % sobre lo que traes tú) es la forma más segura de convertir tu cartera en dinero sin ser socio todavía. Es una síntesis, no asesoramiento jurídico.",
+    "tema": "Dinero",
+    "fuente": "Síntesis del Estratega",
+    "enlace": "",
+    "origen": "plan.md",
+    "etiquetas": [
+      "comisión",
+      "contrato",
+      "agencia",
+      "variable"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0057",
+      "I0058",
+      "I0021",
+      "I0046"
+    ]
+  },
+  {
+    "id": "I0066",
+    "fecha": "2026-12-13",
+    "idea": "Si las agencias ya buscan y contactan creadores con agentes de IA, el Radar solo es ventaja si mide lo que ellos no miran (rendimiento frente a su propia media) y si tú llegas antes con trato humano",
+    "detalle": "Dentsu, Later o Creo eligen creadores con IA (I0052) y Nectar automatiza la búsqueda y el primer mensaje (I0053). Buscar 'creadores sin agencia' deja de ser escaso; lo escaso es el criterio propio (I0001, gráfica de MrBeast) y una relación de confianza (I0054). Encaja con la regla de Wilkinson (I0026): el Radar debe mejorar cuando la IA mejora, no ser algo que la IA copie.",
+    "tema": "IA para ganar dinero",
+    "fuente": "Síntesis del Estratega",
+    "enlace": "",
+    "origen": "plan.md",
+    "etiquetas": [
+      "radar",
+      "scouting",
+      "ia",
+      "ventaja"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0052",
+      "I0053",
+      "I0001",
+      "I0054",
+      "I0026",
+      "I0002",
+      "I0068",
+      "I0072"
+    ]
+  },
+  {
+    "id": "I0067",
+    "fecha": "2026-12-13",
+    "idea": "Con un creador pequeño, el manager no vende dinero inmediato sino oportunidades que solo no tendría: 'cualquiera cierra un trato que le llega solo'",
+    "detalle": "You Know Who (Giunta y Doherty, 17 creadores) ficha por dedicación y voz propia, no por seguidores, y lleva a sus creadores a reuniones con marcas y paneles sea cual sea su tamaño; tienen creadores que pasaron de 100.000 a 2 millones.",
+    "tema": "Gestión de talento",
+    "fuente": "Tubefilter: Reign Maker Group picks up You Know Who (marzo de 2026)",
+    "enlace": "https://www.tubefilter.com/2026/03/24/reign-maker-group-picks-up-boutique-talent-firm-you-know-who/",
+    "origen": "entregas/2026-12-13.md",
+    "etiquetas": [
+      "fichar",
+      "creadores pequeños",
+      "scouting"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0001",
+      "I0002",
+      "I0031"
+    ]
+  },
+  {
+    "id": "I0068",
+    "fecha": "2026-12-13",
+    "idea": "Las recomendaciones de tus propios creadores son una vía de fichaje: You Know Who firmó a una creadora de 10.000 seguidores por recomendación de una clienta",
+    "detalle": "Pregunta a tu cartera a quién ven con futuro: el radar dice quién rinde y ellos quién es de fiar; evita el contacto en frío.",
+    "tema": "Gestión de talento",
+    "fuente": "Tubefilter: Reign Maker Group picks up You Know Who (marzo de 2026)",
+    "enlace": "https://www.tubefilter.com/2026/03/24/reign-maker-group-picks-up-boutique-talent-firm-you-know-who/",
+    "origen": "entregas/2026-12-13.md",
+    "etiquetas": [
+      "fichar",
+      "recomendaciones"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0054",
+      "I0066"
+    ]
+  },
+  {
+    "id": "I0069",
+    "fecha": "2026-12-13",
+    "idea": "Periodo de prueba de 3 meses en todos los fichajes: sirve para comprobar el encaje personal, no para sacar campañas rápidas",
+    "detalle": "INTHEKNOW Global (Jessica Erickson) lo aplica a todo creador nuevo; si las personalidades chocan, ningún volumen de ofertas salva la relación.",
+    "tema": "Gestión de talento",
+    "fuente": "Influencity: entrevista a Jessica Erickson (2026)",
+    "enlace": "https://influencity.com/blog/en/industry-voices-editorial-interview-with-jessica-erickson-talent-manager-influencer-specialist",
+    "origen": "entregas/2026-12-13.md",
+    "etiquetas": [
+      "contratos",
+      "periodo de prueba",
+      "fichar"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0020",
+      "I0042"
+    ]
+  },
+  {
+    "id": "I0070",
+    "fecha": "2026-12-13",
+    "idea": "Para ganar la confianza de un creador nuevo, comunica de más: reenvíale cada propuesta y cada duda de una marca hasta que él diga que ya no hace falta",
+    "detalle": "Práctica de Jessica Erickson; además, cobros a 30 días como estándar razonable y 'no' a derechos de uso a perpetuidad.",
+    "tema": "Gestión de talento",
+    "fuente": "Influencity: entrevista a Jessica Erickson (2026)",
+    "enlace": "https://influencity.com/blog/en/industry-voices-editorial-interview-with-jessica-erickson-talent-manager-influencer-specialist",
+    "origen": "entregas/2026-12-13.md",
+    "etiquetas": [
+      "confianza",
+      "comunicación",
+      "cobros"
+    ],
+    "accionable": true,
+    "conexiones": []
+  },
+  {
+    "id": "I0071",
+    "fecha": "2026-12-13",
+    "idea": "Un manager ficha cuando la comisión compensa el tiempo: señales son ofertas que ya llegan solas, campañas repetidas y que el creador cobre de menos (10-20 % de comisión habitual)",
+    "detalle": "Guía para creadores de CreatorsJet; Johanna Voss aceptó a su primera clienta con 19.000 seguidores. Lo que preguntará el creador: bruto o neto, comisión sobre marcas previas, renovación automática, cola tras salir, exclusividad 360 y quién cobra.",
+    "tema": "Gestión de talento",
+    "fuente": "CreatorsJet: How to Get a Talent Manager (noviembre de 2026)",
+    "enlace": "https://www.creatorsjet.com/blog/how-to-get-a-talent-manager",
+    "origen": "entregas/2026-12-13.md",
+    "etiquetas": [
+      "fichar",
+      "comisiones",
+      "contratos"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0006",
+      "I0022",
+      "I0007",
+      "I0020"
+    ]
+  },
+  {
+    "id": "I0072",
+    "fecha": "2026-12-13",
+    "idea": "Primer mensaje a un creador pequeño: un diagnóstico gratis de su rendimiento frente a su propia media y 3 marcas que le encajan, no 'quieres que te represente'",
+    "detalle": "Síntesis del agente aplicando la ecuación de valor (sube la probabilidad percibida y baja el esfuerzo) y la idea de lo gratis como imán de clientes (HARO).",
+    "tema": "Gestión de talento",
+    "fuente": "Síntesis del agente",
+    "enlace": "",
+    "origen": "entregas/2026-12-13.md",
+    "etiquetas": [
+      "fichar",
+      "oferta",
+      "radar"
+    ],
+    "accionable": true,
+    "conexiones": [
+      "I0018",
+      "I0001",
+      "I0066",
+      "I0051"
+    ]
+  },
+  {
+    "id": "I0073",
+    "fecha": "2026-12-13",
+    "idea": "Kai Cenat firma en exclusiva con Amazon (Twitch + Prime Video; Wondery vende patrocinios, MGM produce): la plataforma actúa como socio operador",
+    "detalle": "Según Variety puede ser el mayor contrato de un streamer (ICYMI cita unos 125 M$). Casi el 70 % de los usuarios de Twitch tiene 18-34 años.",
+    "tema": "Gestión de talento",
+    "fuente": "Garbage Day · ICYMI (Lia Haberman), diciembre de 2026",
+    "enlace": "https://liahaberman.substack.com/p/icymi-chat-is-2027-the-year-we-need",
+    "origen": "entregas/2026-12-13.md",
+    "etiquetas": [
+      "twitch",
+      "exclusiva",
+      "plataformas"
+    ],
+    "accionable": false,
+    "conexiones": [
+      "I0028",
+      "I0003",
+      "I0014"
+    ]
+  }
+]

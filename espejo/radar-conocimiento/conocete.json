@@ -1,0 +1,176 @@
+{
+  "bigfive": [
+    {
+      "fecha": "2026-12-02T16:03:42",
+      "respuestas": [
+        2,
+        4,
+        2,
+        2,
+        2,
+        4,
+        2,
+        4,
+        3,
+        1,
+        2,
+        3,
+        4,
+        3,
+        2,
+        4,
+        4,
+        4,
+        2,
+        3
+      ],
+      "puntuaciones": {
+        "E": 2,
+        "A": 3.3,
+        "C": 2.5,
+        "N": 3,
+        "O": 3.5
+      }
+    }
+  ],
+  "cuadrantes": [
+    {
+      "fecha": "2026-12-02T16:08:38",
+      "tareas": [
+        {
+          "nombre": "Negociar con marcas",
+          "horas": 6,
+          "bien": 4,
+          "gusta": 5
+        },
+        {
+          "nombre": "Buscar marcas y enviar propuestas",
+          "horas": 4,
+          "bien": 2,
+          "gusta": 4
+        },
+        {
+          "nombre": "Scouting de creadores nuevos",
+          "horas": 10,
+          "bien": 4,
+          "gusta": 2
+        },
+        {
+          "nombre": "Llamadas de estrategia con mis creadores",
+          "horas": 5,
+          "bien": 2,
+          "gusta": 4
+        },
+        {
+          "nombre": "Revisar contratos",
+          "horas": 6,
+          "bien": 4,
+          "gusta": 1
+        },
+        {
+          "nombre": "Facturación y cobros",
+          "horas": 5,
+          "bien": 3,
+          "gusta": 1
+        },
+        {
+          "nombre": "Informes de métricas para marcas",
+          "horas": 0.5,
+          "bien": 2,
+          "gusta": 1
+        },
+        {
+          "nombre": "Coordinar entregas y fechas",
+          "horas": 5,
+          "bien": 4,
+          "gusta": 2
+        },
+        {
+          "nombre": "Responder correos y WhatsApp",
+          "horas": 10,
+          "bien": 4,
+          "gusta": 4
+        },
+        {
+          "nombre": "Pensar formatos e ideas de contenido",
+          "horas": 4,
+          "bien": 1,
+          "gusta": 4
+        },
+        {
+          "nombre": "Eventos y networking",
+          "horas": 5,
+          "bien": 3,
+          "gusta": 5
+        },
+        {
+          "nombre": "Apagar fuegos y crisis",
+          "horas": 3,
+          "bien": 3,
+          "gusta": 5
+        }
+      ],
+      "nota": "Tema de contratos, metricas y facturacion,  me lo suele hacer todo la ia"
+    }
+  ],
+  "riesgo": [
+    {
+      "fecha": "2026-12-02T16:11:17",
+      "respuestas": [
+        4,
+        2,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        2
+      ],
+      "puntuaciones": {
+        "R": 4,
+        "A": 3.5,
+        "T": 3.5
+      }
+    }
+  ],
+  "valores": [
+    {
+      "fecha": "2026-12-02T16:14:43",
+      "orden": [
+        "Dinero",
+        "Familia",
+        "Reconocimiento",
+        "Tranquilidad",
+        "Independencia"
+      ],
+      "notas": {
+        "Dinero": "Seguridad y comodidad",
+        "Familia": "Lo es todo, todas las demas no sirven si no puedo disfrutar de mi familia",
+        "Reconocimiento": "Es algo que creo que siempre he buscado, se que es egolatra pero gusta que te reconozcan por quien eres",
+        "Tranquilidad": "He pasado ansiedad, por lo que valoro mucho la tranquilidad",
+        "Independencia": "Quiero poder actuar sin consecuencias, solo me ata mi pareja y mi familia"
+      }
+    }
+  ],
+  "rueda": [
+    {
+      "fecha": "2026-12-02T16:16:16",
+      "puntos": [
+        1,
+        5,
+        8,
+        10,
+        10,
+        8,
+        6,
+        7
+      ],
+      "subir": "Dinero",
+      "accion": "empiezo a trabajar en una nueva agencia con mas sueldo y vista a montar nuevas cosas"
+    }
+  ]
+}

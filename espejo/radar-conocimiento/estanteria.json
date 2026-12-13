@@ -1,0 +1,594 @@
+{
+  "actualizado": "2026-12-02",
+  "nota": "Fichas escritas en castellano a partir de las fuentes enlazadas. Para la versión completa explicada, pulsa «Quiero la versión completa».",
+  "recursos": [
+    {
+      "id": "E01",
+      "tema": "Gestión de talento",
+      "prioridad": 1,
+      "tipo": "Documento",
+      "titulo": "El manual interno de MrBeast: cómo se hace un vídeo que funciona",
+      "original": "How to Succeed in MrBeast Production (documento filtrado, 2024)",
+      "fuente": "Fast Company · Simon Willison",
+      "enlace": "https://www.fastcompany.com/91193170/7-key-takeaways-mrbeast-leaked-hr-document",
+      "enlaces_extra": [
+        "https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/"
+      ],
+      "por_que": "Es la misma lógica de la idea I0001 (CTR × retención) contada desde dentro. Te sirve para hablar con tus creadores el idioma de los datos.",
+      "resumen": "Documento de 36 páginas para los nuevos empleados de la productora de MrBeast, filtrado en 2024. Explica cómo piensan las miniaturas, el CTR y la retención, y la obsesión por entender la cultura consumiendo todo lo que pasa en redes. También ha recibido críticas por promover una cultura de trabajo extrema.",
+      "ideas": [
+        "Cada vídeo se diseña pensando primero en la miniatura y el título, y después en mantener la retención minuto a minuto.",
+        "Se pide a los empleados estar empapados de lo que pasa en redes para entender la cultura.",
+        "Las críticas al documento recuerdan que la exigencia extrema tiene costes en el equipo."
+      ]
+    },
+    {
+      "id": "E02",
+      "tema": "Gestión de talento",
+      "prioridad": 1,
+      "tipo": "Artículo",
+      "titulo": "MrBeast gana más con chocolate que con YouTube",
+      "original": "YouTube's biggest star MrBeast makes more money from chocolate than videos",
+      "fuente": "Fortune (a partir de Bloomberg), marzo de 2025",
+      "enlace": "https://fortune.com/2025/03/11/youtube-biggest-star-mrbeast-makes-more-money-chocolate-videos/",
+      "enlaces_extra": [
+        "https://www.bloomberg.com/news/articles/2025-03-10/mrbeast-makes-more-money-from-feastables-chocolate-than-youtube"
+      ],
+      "por_que": "Es la prueba más clara de que el dinero grande de un creador está en su producto propio, no en los vídeos. Conecta con tu palanca 2 (participación en negocios del creador).",
+      "resumen": "Según documentos enviados a inversores, Feastables (la marca de chocolate de MrBeast) facturó unos 250 millones de dólares en 2024 con más de 20 millones de beneficio, mientras la parte de medios facturó una cifra parecida pero perdió dinero. La audiencia hace de canal de marketing casi gratis, y la entrada en supermercados como Walmart multiplicó las ventas.",
+      "ideas": [
+        "Feastables: ~250 M$ de ventas y +20 M$ de beneficio en 2024; los vídeos, con ventas similares, perdían dinero.",
+        "La audiencia del creador abarata el marketing del producto.",
+        "El salto llegó con la distribución física (supermercados), no solo con la venta online."
+      ]
+    },
+    {
+      "id": "E03",
+      "tema": "Gestión de talento",
+      "prioridad": 1,
+      "tipo": "Artículo + entrevista",
+      "titulo": "Cómo gana dinero la Kings League",
+      "original": "Kings League turns tables on football revenue mix · Interview with Djamel Agaoua, CEO of the Kings League",
+      "fuente": "SportBusiness · Calcio e Finanza (marzo de 2025)",
+      "enlace": "https://www.sportbusiness.com/news/kings-league-turns-tables-on-football-revenue-mix/",
+      "enlaces_extra": [
+        "https://www.calcioefinanza.it/2025/03/08/djamel-agaoua-interview-kings-league-football-affairs"
+      ],
+      "por_que": "Es el ejemplo español de creadores (Ibai y compañía) convertidos en socios de un formato propio de directo. Encaja con la idea I0003 del directo producido.",
+      "resumen": "Al contrario que el fútbol tradicional, que vive de los derechos de televisión, la Kings League emite gratis a través de los canales de los streamers presidentes y vive sobre todo de patrocinios (entre el 60 y el 70 % de sus ingresos según la dirección). Los derechos audiovisuales suponen menos del 5 %. También ingresa por entradas, merchandising y venta de datos.",
+      "ideas": [
+        "Kings League: 60-70 % de ingresos por patrocinio y menos del 5 % por derechos de emisión.",
+        "Los streamers presidentes aportan la distribución gratuita a cambio de visibilidad, no de un pago directo.",
+        "Producir mucho contenido entre partidos es lo que hace atractivo el patrocinio."
+      ]
+    },
+    {
+      "id": "E04",
+      "tema": "Gestión de talento",
+      "prioridad": 2,
+      "tipo": "Artículo",
+      "titulo": "El récord de Kai Cenat en Twitch: lo bueno y lo malo para la plataforma",
+      "original": "Why Kai Cenat's record-breaking subathon was a double-edged sword for Twitch",
+      "fuente": "Digiday",
+      "enlace": "https://digiday.com/marketing/why-kai-cenats-record-breaking-subathon-was-a-double-edged-sword-for-twitch",
+      "enlaces_extra": [
+        "https://www.nbcdfw.com/news/business/money-report/streamer-kai-cenat-earns-millions-breaks-twitch-subscriber-record-during-30-day-livestream/3709938/"
+      ],
+      "por_que": "Twitch es tu plataforma favorita. Entender cómo se monetiza un evento de directo (subathon) te da ideas para tus streamers.",
+      "resumen": "Durante su maratón de directo de noviembre de 2024, Kai Cenat superó los 700.000 suscriptores simultáneos. Los streamers se quedan entre el 50 y el 70 % de cada suscripción, lo que pudo suponer varios millones de dólares solo en suscripciones. Su modelo apila suscripciones, donaciones, anuncios, merchandising y marcas, aunque la dependencia de grandes creadores crea riesgos de imagen para la plataforma.",
+      "ideas": [
+        "Los streamers de Twitch se quedan entre el 50 y el 70 % de cada suscripción.",
+        "Un evento-espectáculo en directo (subathon) concentra ingresos de suscripción, donaciones y marcas a la vez.",
+        "El modelo de Kai Cenat apila cinco fuentes: suscripciones, donaciones, anuncios, merchandising y marcas."
+      ]
+    },
+    {
+      "id": "E05",
+      "tema": "Gestión de talento",
+      "prioridad": 1,
+      "tipo": "Artículo (en castellano)",
+      "titulo": "El negocio de las agencias de influencers en España",
+      "original": "El negocio de 250 millones detrás de los influencers: así mueven los hilos las agencias",
+      "fuente": "Que.es (julio de 2026) · Maldita.es",
+      "enlace": "https://www.que.es/2026/07/23/mercado-influencers-250-millones/",
+      "enlaces_extra": [
+        "https://maldita.es/malditatecnologia/20231130/como-funcionan-agencias-influencers-que-perfiles-buscan/",
+        "https://www.modaes.com/back-stage/contratos-precios-y-agencias-como-se-contrata-a-un-influencer"
+      ],
+      "por_que": "Es tu mercado directo: cuánto se mueve en España, cuánto cobran las agencias y cómo se firman los contratos.",
+      "resumen": "En España se invirtieron unos 245 millones de euros en marketing de influencers en 2025, el triple que en 2023. Las agencias cobran en torno a un 20 % de cada campaña, aunque a veces se negocia una tarifa fija más una parte variable por ventas. Con los creadores grandes, lo habitual es un contrato mercantil de prestación de servicios.",
+      "ideas": [
+        "Mercado español de influencers: ~245 M€ en 2025, el triple que en 2023.",
+        "Las agencias españolas cobran alrededor del 20 % de cada campaña.",
+        "En los creadores grandes, el contrato habitual es mercantil de prestación de servicios."
+      ]
+    },
+    {
+      "id": "E06",
+      "tema": "Dinero",
+      "prioridad": 1,
+      "tipo": "Guía",
+      "titulo": "Cómo poner precio a una campaña con un creador",
+      "original": "Influencer Pay: Five Checks to Price Any Creator Deal · Influencer rate card",
+      "fuente": "Collabstr · Sprout Social",
+      "enlace": "https://collabstr.com/blog/influencer-pay",
+      "enlaces_extra": [
+        "https://sproutsocial.com/insights/influencer-rate-card/"
+      ],
+      "por_que": "Negociar precios es el centro de tu trabajo. Saber justificar una tarifa con datos es dinero directo para ti y tus creadores.",
+      "resumen": "No existe una tarifa estándar: dos creadores parecidos pueden cobrar muy distinto. El CPM (precio por cada 1.000 visitas) sirve como suelo para no aceptar ofertas bajas, pero no como techo, porque no tiene en cuenta quién es la audiencia. Los derechos de uso, la exclusividad y las entregas urgentes se cobran aparte, y los paquetes de varios vídeos suelen cerrar acuerdos más grandes.",
+      "ideas": [
+        "El CPM sirve como precio mínimo defendible, no como precio máximo.",
+        "Derechos de uso, exclusividad y urgencia se cobran como extras.",
+        "Los paquetes de varias piezas cierran acuerdos mayores que las piezas sueltas."
+      ]
+    },
+    {
+      "id": "E07",
+      "tema": "Gestión de talento",
+      "prioridad": 2,
+      "tipo": "Artículo",
+      "titulo": "Colin y Samir: de casi dejarlo a montar su propia empresa de medios",
+      "original": "How YouTube stars Colin and Samir went from nearly quitting to creating their own media company",
+      "fuente": "Digiday",
+      "enlace": "https://digiday.com/future-of-tv/how-youtube-stars-colin-and-samir-went-from-nearly-quitting-to-creating-their-own-media-company",
+      "enlaces_extra": [
+        "https://corporate.visa.com/en/sites/visa-perspectives/trends-insights/money-travels-colin-samir-youtube.html"
+      ],
+      "por_que": "Son la referencia mundial en contar el negocio de los creadores. Su visión de 'el creador como empresa' te ayuda a hablar con tus representados de largo plazo.",
+      "resumen": "Colin y Samir estuvieron a punto de abandonar YouTube y vivían de encargos de producción hasta que convirtieron su canal sobre la economía de creadores en una empresa de medios. Defienden que un negocio de creador se construye al revés que uno tradicional: primero la audiencia, luego los productos para ella. Su primer pilar es saber exactamente a quién sirves.",
+      "ideas": [
+        "El emprendimiento de creador va al revés: primero la audiencia, luego el producto.",
+        "El primer pilar de un negocio de creador es saber exactamente a quién sirves."
+      ]
+    },
+    {
+      "id": "E08",
+      "tema": "Gestión de talento",
+      "prioridad": 3,
+      "tipo": "Informe",
+      "titulo": "La economía de creadores podría rozar el medio billón de dólares",
+      "original": "The creator economy could approach half a trillion dollars by 2027",
+      "fuente": "Goldman Sachs (2023)",
+      "enlace": "https://www.goldmansachs.com/insights/articles/the-creator-economy-could-approach-half-a-trillion-dollars-by-2027",
+      "enlaces_extra": [],
+      "por_que": "Para entender el tamaño y el crecimiento del mercado en el que trabajas y tener cifras cuando hables con marcas o socios.",
+      "resumen": "Goldman Sachs calculó en 2023 que el mercado potencial de la economía de creadores pasaría de unos 250.000 millones de dólares a unos 480.000 millones en 2027, impulsado por el marketing de influencers, los pagos de las plataformas y la publicidad en vídeo corto. Es una previsión de 2023; estimaciones posteriores con otras definiciones dan cifras menores.",
+      "ideas": [
+        "Goldman Sachs (2023): la economía de creadores pasaría de ~250.000 M$ a ~480.000 M$ en 2027."
+      ]
+    },
+    {
+      "id": "E09",
+      "tema": "Gestión de talento",
+      "prioridad": 1,
+      "tipo": "Podcast",
+      "titulo": "Trapital con Troy Carter: el negocio de la música y la gestión de artistas",
+      "original": "Trapital podcast — episodio con Troy Carter (SXSW, abril de 2026)",
+      "fuente": "Trapital (Dan Runcie)",
+      "enlace": "https://podcasts.apple.com/us/podcast/trapital/id1470003061",
+      "enlaces_extra": [],
+      "por_que": "Troy Carter fue el manager de Lady Gaga. Es exactamente lo que pediste: cómo piensan los managers de música top.",
+      "resumen": "Dan Runcie, autor de Trapital (análisis del negocio del hip-hop y la música), entrevista a Troy Carter en el SXSW. Hablan del papel de la IA musical, de la situación de las discográficas, de la gestión de artistas, de la venta de catálogos y de la gestión de legados. Busca el episodio de Troy Carter en el listado del podcast.",
+      "ideas": [
+        "Los managers de música top piensan en catálogo y legado, no solo en la próxima gira."
+      ]
+    },
+    {
+      "id": "E10",
+      "tema": "Gestión de talento",
+      "prioridad": 2,
+      "tipo": "Podcast",
+      "titulo": "Consejos de gestión de artistas con el manager Dave Rose",
+      "original": "Music Career Therapy — Artist management advice with Dave Rose",
+      "fuente": "Music Career Therapy (ArtistManagers.io)",
+      "enlace": "https://shows.acast.com/music-career-therapy/episodes/artist-management-advice-with-dave-rose",
+      "enlaces_extra": [
+        "https://shows.acast.com/music-career-therapy"
+      ],
+      "por_que": "Un manager en activo explicando cómo encuentra un artista a su manager y cómo se gana dinero: aplicable a creadores.",
+      "resumen": "Podcast de Michael Winger centrado en sobrevivir en la industria musical sin destrozarse la salud mental. En este episodio, el manager Dave Rose explica cómo un artista encuentra manager y cómo se gana dinero como compositor. El resto del programa entrevista a managers, editoriales y productores.",
+      "ideas": [
+        "La relación manager-artista funciona mejor con límites claros desde el principio."
+      ]
+    },
+    {
+      "id": "E11",
+      "tema": "IA para ganar dinero",
+      "prioridad": 2,
+      "tipo": "Paper",
+      "titulo": "La IA generativa en el trabajo: +14 % de productividad (y +34 % en novatos)",
+      "original": "Generative AI at Work (Brynjolfsson, Li y Raymond)",
+      "fuente": "NBER / Quarterly Journal of Economics (2025)",
+      "enlace": "https://www.nber.org/papers/w31161",
+      "enlaces_extra": [
+        "https://www.nber.org/digest/20236/measuring-productivity-impact-generative-ai"
+      ],
+      "por_que": "Es el estudio más citado sobre cuánto mejora la IA el trabajo real. Te da argumentos para automatizar tareas de tu agencia.",
+      "resumen": "Estudio con más de 5.000 agentes de atención al cliente de una gran empresa de software. Con un asistente de IA resolvieron un 14 % más de casos por hora de media, y los menos experimentados mejoraron un 34 %, mientras los más expertos apenas mejoraron. También subió la satisfacción de los clientes y bajó la rotación de empleados.",
+      "ideas": [
+        "Con un asistente de IA, la productividad subió un 14 % de media y un 34 % en los menos experimentados.",
+        "La IA ayuda sobre todo a quien empieza: copia lo que hacen los mejores."
+      ]
+    },
+    {
+      "id": "E12",
+      "tema": "IA para ganar dinero",
+      "prioridad": 1,
+      "tipo": "Artículo",
+      "titulo": "Empresas de una a tres personas con agentes de IA",
+      "original": "Meet the AI founders using agents to build instantly profitable 3-person companies",
+      "fuente": "Fortune (abril de 2026)",
+      "enlace": "https://fortune.com/2026/04/18/ai-layoff-became-founder-team-of-3-instant-profit/",
+      "enlaces_extra": [
+        "https://finance.yahoo.com/sectors/technology/articles/openai-called-one-person-ai-141500230.html"
+      ],
+      "por_que": "Es tu situación: una persona con buenas herramientas de IA puede tener la capacidad de una agencia pequeña.",
+      "resumen": "Reportaje sobre fundadores que montan empresas rentables desde el principio con equipos mínimos y agentes de IA haciendo el trabajo repetitivo. El porcentaje de startups con un solo fundador ha pasado del 24 % al 36 % entre 2019 y 2025. Ojo: muchas cifras de 'empresas de una persona' que circulan no están verificadas, y la mayoría de proyectos de agentes en empresas no pasan de la fase de prueba.",
+      "ideas": [
+        "Las startups con un solo fundador pasaron del 24 % al 36 % entre 2019 y 2025.",
+        "Con agentes de IA, equipos de 1 a 3 personas pueden ser rentables desde el principio, pero muchas cifras que circulan no están verificadas."
+      ]
+    },
+    {
+      "id": "E13",
+      "tema": "Software al mundo físico",
+      "prioridad": 2,
+      "tipo": "Caso de estudio",
+      "titulo": "Recepcionistas de IA para negocios locales",
+      "original": "How an AI Receptionist for Small Business Helped Capture 700+ Qualified Leads",
+      "fuente": "Vendasta (caso de proveedor) · prueba independiente de 30 días",
+      "enlace": "https://www.vendasta.com/blog/ai-receptionist-for-small-business/",
+      "enlaces_extra": [
+        "https://www.lilachbullock.com/ai-phone-receptionist-30-day-test/"
+      ],
+      "por_que": "Es un ejemplo claro de llevar software fácil de montar a negocios físicos (talleres, clínicas, alquileres) y cobrar por ello.",
+      "resumen": "Muchos negocios pequeños pierden clientes porque no cogen el teléfono: según varios estudios, entre un 28 % y un 62 % de llamadas no las atiende una persona. Un recepcionista de IA contesta, filtra y agenda. El caso del proveedor habla de 778 contactos cualificados en 4 meses para un alquiler de coches; una prueba independiente en Reino Unido sacó 21 trabajos pagados con un gasto de 172 libras. Las cifras de proveedores son marketing: hay que pedir datos.",
+      "ideas": [
+        "Muchos negocios locales pierden ventas por llamadas no atendidas: es un problema que se puede vender resuelto.",
+        "Un servicio de recepcionista de IA cuesta en torno a 50-300 libras al mes más el uso."
+      ]
+    },
+    {
+      "id": "E14",
+      "tema": "Software al mundo físico",
+      "prioridad": 2,
+      "tipo": "Podcast",
+      "titulo": "Codie Sanchez: comprar negocios 'aburridos' que dan dinero",
+      "original": "BiggerPockets Money 416 — Codie Sanchez: These 'Boring Businesses' Will Make You Rich",
+      "fuente": "BiggerPockets Money",
+      "enlace": "https://biggerpockets.com/blog/money-416",
+      "enlaces_extra": [
+        "https://www.biggerpockets.com/blog/real-estate-802"
+      ],
+      "por_que": "Combina dos cosas que te interesan: negocios físicos y modernizarlos con tecnología. Ideal para pensar en tu 'plan B' de ingresos.",
+      "resumen": "Codie Sanchez compra negocios poco glamurosos (lavanderías, lavaderos de coches, productoras de vídeo) que generan caja cada mes. En el episodio explica cómo comprar uno de principio a fin, qué tipos evitar y cómo financiarlo, incluido el pago aplazado al vendedor. Su lema: comprar realidades, no sueños.",
+      "ideas": [
+        "Los negocios 'aburridos' con caja estable pueden reemplazar un sueldo.",
+        "La financiación por el propio vendedor permite comprar negocios con poco dinero inicial."
+      ]
+    },
+    {
+      "id": "E15",
+      "tema": "Dinero",
+      "prioridad": 1,
+      "tipo": "Ensayo + podcast",
+      "titulo": "Naval: cómo hacerse rico sin depender de la suerte",
+      "original": "How to Get Rich (without getting lucky)",
+      "fuente": "Naval Ravikant (nav.al)",
+      "enlace": "https://nav.al/rich",
+      "enlaces_extra": [],
+      "por_que": "Es el marco mental más útil para tu objetivo: por qué un sueldo nunca te llevará a 100k fácilmente y qué hacer en su lugar.",
+      "resumen": "Hilo de 2018 que Naval amplió en un podcast de unas 3 horas y media. Sus ideas centrales: la riqueza viene de tener activos que ganan mientras duermes; hay que encontrar tu 'conocimiento específico' (lo que sabes hacer y no se puede enseñar fácilmente); y usar apalancamiento: personas, capital, y sobre todo código y contenido, que se copian sin coste.",
+      "ideas": [
+        "La riqueza son activos que ganan dinero mientras duermes; un sueldo no lo es.",
+        "El código y el contenido son apalancamiento sin permiso: se multiplican sin coste.",
+        "Tu 'conocimiento específico' es lo que sabes hacer y es difícil de enseñar: ahí está tu ventaja."
+      ]
+    },
+    {
+      "id": "E16",
+      "tema": "Dinero",
+      "prioridad": 2,
+      "tipo": "Ensayo",
+      "titulo": "Paul Graham: cómo se crea riqueza",
+      "original": "How to Make Wealth (2004)",
+      "fuente": "Paul Graham (paulgraham.com)",
+      "enlace": "https://paulgraham.com/wealth.html",
+      "enlaces_extra": [],
+      "por_que": "Un clásico para entender la diferencia entre dinero y riqueza, y por qué crear algo que la gente quiere escala más que trabajar por horas.",
+      "resumen": "El fundador de Y Combinator explica que el dinero solo es una forma de intercambio y que la riqueza es lo que la gente quiere. La riqueza no es una tarta fija que se reparte: se puede crear. Las startups funcionan porque comprimen toda una vida laboral en pocos años al medir y apalancar mucho más el trabajo.",
+      "ideas": [
+        "La riqueza no es una tarta fija: se crea haciendo cosas que la gente quiere.",
+        "Para ganar mucho necesitas que tu trabajo sea medible y apalancado."
+      ]
+    },
+    {
+      "id": "E17",
+      "tema": "Dinero",
+      "prioridad": 1,
+      "tipo": "Resumen de libro",
+      "titulo": "Hormozi: ofertas tan buenas que da vergüenza decir que no",
+      "original": "$100M Offers (Alex Hormozi) — resumen",
+      "fuente": "Readingraphics",
+      "enlace": "https://readingraphics.com/book-summary-100m-offers-alex-hormozi/",
+      "enlaces_extra": [],
+      "por_que": "Te enseña a empaquetar lo que ofreces (a creadores y a marcas) para poder cobrar más sin competir en precio.",
+      "resumen": "Hormozi propone medir el valor de una oferta con una ecuación: el valor sube cuanto mayor es el resultado soñado y la probabilidad de conseguirlo, y baja cuanto más tiempo y esfuerzo requiere. Con eso se construye una 'Grand Slam Offer': garantía fuerte, extras, urgencia y precio según el valor del resultado, no según tu coste.",
+      "ideas": [
+        "Valor = (resultado soñado × probabilidad de lograrlo) ÷ (tiempo de espera × esfuerzo).",
+        "Pon precio según el valor del resultado para el cliente, no según lo que te cuesta a ti."
+      ]
+    },
+    {
+      "id": "E18",
+      "tema": "Dinero",
+      "prioridad": 2,
+      "tipo": "Podcast",
+      "titulo": "Morgan Housel: la psicología del dinero",
+      "original": "The Tim Ferriss Show — Morgan Housel, The Psychology of Money",
+      "fuente": "Tim Ferriss (con transcripción)",
+      "enlace": "https://tim.blog/2022/03/01/morgan-housel-the-psychology-of-money/",
+      "enlaces_extra": [
+        "https://tim.blog/2022/03/05/morgan-housel-the-psychology-of-money-transcript/"
+      ],
+      "por_que": "Ganar 100k no sirve de mucho si no se convierte en estabilidad. Housel explica por qué el comportamiento importa más que el conocimiento financiero.",
+      "resumen": "Housel, autor de un libro con más de 3 millones de ejemplares vendidos (nació de un ensayo de 2018), defiende que manejar bien el dinero depende más de cómo te comportas que de lo que sabes. Habla de la diferencia entre ser rico y parecerlo, del poder del interés compuesto a largo plazo y de lo importante que es tener margen para los imprevistos.",
+      "ideas": [
+        "Gestionar bien el dinero depende más del comportamiento que del conocimiento.",
+        "Ser rico (lo que no gastas) no es lo mismo que parecerlo (lo que gastas)."
+      ]
+    },
+    {
+      "id": "E19",
+      "tema": "Dinero",
+      "prioridad": 1,
+      "tipo": "Podcast",
+      "titulo": "Chris Voss: negociar como un negociador de rehenes del FBI",
+      "original": "Huberman Lab — Chris Voss: How to Succeed at Hard Conversations",
+      "fuente": "Huberman Lab · The Knowledge Project",
+      "enlace": "https://www.hubermanlab.com/episode/chris-voss-how-to-succeed-at-hard-conversations",
+      "enlaces_extra": [
+        "https://fs.blog/knowledge-project/chris-voss/"
+      ],
+      "por_que": "Negocias a diario con marcas y creadores. Las técnicas de Voss se aplican desde mañana mismo.",
+      "resumen": "El exnegociador del FBI y autor de 'Rompe la barrera del no' explica la 'empatía táctica': entender por completo la posición del otro sin necesidad de darle la razón. Técnicas clave: repetir las últimas palabras del otro para que siga hablando (espejo), poner nombre a sus emociones y hacer preguntas abiertas que le hagan pensar en tu problema.",
+      "ideas": [
+        "Repetir las últimas palabras del otro (espejo) le hace abrirse y darte más información.",
+        "Empatía táctica: entender del todo al otro sin darle la razón.",
+        "Negociar bien es escuchar más que imponer."
+      ]
+    },
+    {
+      "id": "E20",
+      "tema": "Crecimiento personal",
+      "prioridad": 2,
+      "tipo": "Podcast (con transcripción)",
+      "titulo": "Cal Newport: productividad lenta y trabajo profundo",
+      "original": "The Tim Ferriss Show — Cal Newport, Slow Productivity",
+      "fuente": "Tim Ferriss",
+      "enlace": "https://tim.blog/2024/02/24/cal-newport-slow-productivity-transcript/",
+      "enlaces_extra": [
+        "https://www.artofmanliness.com/career-wealth/career/slow-productivity-cal-newport/"
+      ],
+      "por_que": "Para avanzar en tus proyectos (radares, ideas de negocio) necesitas bloques de foco reales, no días llenos de mensajes.",
+      "resumen": "Newport defiende hacer menos cosas a la vez, trabajar a un ritmo natural y obsesionarse con la calidad. Critica la 'pseudoproductividad': parecer ocupado (correos, mensajes, reuniones) en lugar de producir. Defiende que la capacidad de concentrarse se entrena y que el trabajo profundo es lo que de verdad genera valor.",
+      "ideas": [
+        "La 'pseudoproductividad' (estar ocupado) no es producir valor.",
+        "La concentración se entrena: protege bloques de trabajo profundo."
+      ]
+    },
+    {
+      "id": "E21",
+      "tema": "Crecimiento personal",
+      "prioridad": 1,
+      "tipo": "Libro (resumen)",
+      "perfil": true,
+      "titulo": "Recompra tu tiempo: la matriz DRIP para decidir qué delegar",
+      "original": "Buy Back Your Time (Dan Martell, 2023)",
+      "fuente": "Readingraphics · Supersummary · Samuel Thomas Davies",
+      "enlace": "https://readingraphics.com/book-summary-buy-back-your-time/",
+      "enlaces_extra": [
+        "https://samuelthomasdavies.com/the-drip-matrix",
+        "https://www.supersummary.com/buy-back-your-time/summary/"
+      ],
+      "por_que": "Es la continuación natural de tus cuatro cuadrantes. Tienes 21 h a la semana en la «trampa de la competencia» (scouting 10 h, contratos 6 h, entregas 5 h): cosas que haces bien pero no te gustan. Este libro explica cómo «recomprar» ese tiempo con dinero y personas.",
+      "resumen": "Martell propone cruzar cada tarea por dos ejes: cuánto dinero genera y cuánta energía te da. Salen cuatro cuadrantes (delegar, reemplazar, invertir y producir). Empieza con una auditoría de dos semanas apuntando en qué se te va el tiempo, y después delegas de abajo arriba: primero lo que ni da dinero ni energía.",
+      "ideas": [
+        "Antes de delegar, audita: apunta durante dos semanas en qué gastas el tiempo y cómo te deja cada tarea.",
+        "Lo que te quita energía aunque dé dinero también hay que soltarlo: te quema sin que lo notes.",
+        "Calcula cuánto vale tu hora y delega todo lo que otra persona (o la IA) haga por menos."
+      ]
+    },
+    {
+      "id": "E22",
+      "tema": "Crecimiento personal",
+      "prioridad": 1,
+      "tipo": "Charla TED",
+      "perfil": true,
+      "titulo": "Define tus miedos en vez de tus metas (fear-setting)",
+      "original": "Why you should define your fears instead of your goals (Tim Ferriss, TED 2017)",
+      "fuente": "TED (con subtítulos en castellano) · blog de Tim Ferriss",
+      "enlace": "https://www.ted.com/talks/tim_ferriss_why_you_should_define_your_fears_instead_of_your_goals/transcript",
+      "enlaces_extra": [
+        "https://tim.blog/fear-setting/"
+      ],
+      "por_que": "Tu test de riesgo sale alto (4/5), pero valoras mucho la tranquilidad y has pasado ansiedad. Este ejercicio de tres páginas sirve justo para eso: tomar decisiones arriesgadas (como la nueva agencia o pedir participación) sin que el miedo decida por ti.",
+      "resumen": "Ferriss cuenta cómo un ejercicio escrito inspirado en el estoicismo le ayudó a salir de una mala racha y a tomar sus mejores decisiones. Escribes qué es lo peor que podría pasar, cómo lo evitarías y cómo lo arreglarías; qué ganarías con intentarlo; y cuánto te cuesta no hacer nada en 6 meses, 1 año y 3 años. Él lo repite cada trimestre.",
+      "ideas": [
+        "Pon el miedo por escrito: lo que está difuso asusta más de lo que es.",
+        "Para cada miedo escribe cómo evitarlo y cómo repararlo si pasa.",
+        "Calcula también el coste de no hacer nada: quedarse quieto también tiene riesgo."
+      ]
+    },
+    {
+      "id": "E23",
+      "tema": "Gestión de talento",
+      "prioridad": 1,
+      "tipo": "Libro (resumen)",
+      "perfil": true,
+      "titulo": "Tus primeros 90 días en un trabajo nuevo",
+      "original": "The First 90 Days (Michael Watkins, Harvard Business Review Press)",
+      "fuente": "Harvard Business School Working Knowledge · Mind Tools",
+      "enlace": "https://www.library.hbs.edu/working-knowledge/a-fast-start-on-your-new-job",
+      "enlaces_extra": [
+        "https://www.mindtools.com/ac2gss8/the-first-90-days"
+      ],
+      "por_que": "En la rueda de la vida dijiste que empiezas en una agencia nueva con más sueldo y la vista puesta en montar cosas nuevas. Los primeros tres meses deciden qué papel te dan, y si luego te dejarán liderar proyectos o tener participación.",
+      "resumen": "Watkins, profesor de Harvard, defiende que lo que haces, los resultados que logras y las relaciones que construyes en los primeros 90 días marcan tu éxito posterior. Propone aprender rápido cómo funciona la empresa y su cultura, pactar expectativas con tu jefe, conseguir victorias tempranas visibles y crear alianzas.",
+      "ideas": [
+        "Pacta con tu jefe qué significa «hacerlo bien» en 90 días: no lo adivines.",
+        "Busca una o dos victorias rápidas y visibles en los primeros meses.",
+        "Construye alianzas pronto: quién decide, quién influye y quién puede ayudarte."
+      ]
+    },
+    {
+      "id": "E24",
+      "tema": "Gestión de talento",
+      "prioridad": 1,
+      "tipo": "Podcast",
+      "perfil": true,
+      "titulo": "Paddy Galloway: las nuevas reglas de YouTube",
+      "original": "The New Rules of YouTube (Colin and Samir) · entrevistas en Creator Science",
+      "fuente": "Colin and Samir · Creator Science (Jay Clouse)",
+      "enlace": "https://www.colinandsamir.com/resources/the-new-rules-of-youtube-from-paddy-galloway",
+      "enlaces_extra": [
+        "https://podcast.creatorscience.com/paddy-galloway-2/",
+        "https://thetranscriptdesk.substack.com/p/the-new-rules-of-youtube-2025-edited"
+      ],
+      "por_que": "En tus cuadrantes, pensar formatos (bien 1, gusta 4) y las llamadas de estrategia con tus creadores (bien 2, gusta 4) son cosas que te gustan pero aún no dominas. Galloway es el estratega de YouTube de referencia (MrBeast, Ryan Trahan) y te da el idioma para esas conversaciones.",
+      "resumen": "Galloway defiende que YouTube va menos de producción y más de claridad, curiosidad y formatos que se puedan repetir. La idea y el empaquetado (título y miniatura) se deciden antes de grabar, y un título o una miniatura algo mejores multiplican las visitas. Según él, cualquier nicho puede hacerse viral con la estrategia adecuada.",
+      "ideas": [
+        "Primero la idea y el empaquetado (título y miniatura); después se graba.",
+        "Busca formatos repetibles: un buen formato vale más que un vídeo suelto viral.",
+        "Cualquier nicho puede crecer si el concepto se entiende en un segundo."
+      ]
+    },
+    {
+      "id": "E25",
+      "tema": "Gestión de talento",
+      "prioridad": 2,
+      "tipo": "Guía",
+      "perfil": true,
+      "titulo": "Cómo preparan los managers propuestas que cierran acuerdos con marcas",
+      "original": "How talent managers can craft pitches that actually land brand deals (Foam) · Sponsorship expert advice (Entrepreneur)",
+      "fuente": "Foam · Entrepreneur · Toptal",
+      "enlace": "https://www.foam.io/blog/how-talent-managers-can-craft-pitches-that-actually-land-brand-deals-for-creators",
+      "enlaces_extra": [
+        "https://www.entrepreneur.com/growing-a-business/sponsorship-expert-shares-advice-for-creators/489127",
+        "https://www.toptal.com/creator/post/how-to-pitch-to-brands"
+      ],
+      "por_que": "Negociar con marcas es tu zona genio (bien 4, gusta 5), pero buscar marcas y enviar propuestas lo tienes en bien 2. Si mejoras la parte de abrir puertas, llegarán más negociaciones, que es justo donde brillas.",
+      "resumen": "Las guías coinciden: la propuesta genérica no funciona. Los mejores managers llegan con datos actualizados del creador, adaptan cada propuesta a la marca y hablan de resultados (impacto y ventas), no solo de seguidores. El momento también cuenta: las marcas buscan creadores uno o dos meses antes de un lanzamiento. Son fuentes de empresas del sector: tómalo como consejo práctico, no como estudio.",
+      "ideas": [
+        "Cada propuesta, adaptada a la marca y a su objetivo; nada de copiar y pegar.",
+        "Lleva datos del creador y habla de impacto, no solo de alcance.",
+        "Llama antes de los lanzamientos de la marca, no cuando ya han repartido el presupuesto."
+      ]
+    },
+    {
+      "id": "E26",
+      "tema": "Dinero",
+      "prioridad": 2,
+      "tipo": "Guía",
+      "perfil": true,
+      "titulo": "Cómo plantear una participación o reparto de beneficios dentro de una agencia",
+      "original": "An agency guide to equity partnerships (AgencyAnalytics) · Creative deals (Corey Haines)",
+      "fuente": "AgencyAnalytics · Corey Haines · Sakas & Company",
+      "enlace": "https://agencyanalytics.com/blog/an-agency-guide-to-equity-partnerships",
+      "enlaces_extra": [
+        "https://corey.co/blog/creative-deals",
+        "https://sakasandcompany.com/employee-ownership-risks/"
+      ],
+      "por_que": "Tu tolerancia al riesgo es alta (4/5), valoras la independencia y entras en una agencia nueva «con vista a montar nuevas cosas». Si en unos meses quieres pedir una parte de lo que ayudes a crear, te conviene saber cómo lo ve el dueño y qué estructuras existen.",
+      "resumen": "Para el dueño de una agencia, dar participación es como un matrimonio de negocios, así que la petición debe basarse en el valor que aportas. Hay opciones intermedias: reparto de beneficios sin acciones, participación pequeña ahora y más según resultados, o un porcentaje de cada línea nueva que lances tú. Lo clave es dejar por escrito qué cuenta como beneficio, quién decide qué y qué pasa si te vas. Para temas fiscales o legales concretos, consulta con un profesional.",
+      "ideas": [
+        "Negocia por separado el dinero (cuánto te llevas) y el poder (qué decides).",
+        "Una fórmula fácil de aceptar: un porcentaje de lo nuevo que tú traigas o montes.",
+        "Por escrito: definición de beneficio, derechos de decisión y qué pasa si sales."
+      ]
+    },
+    {
+      "id": "E27",
+      "tema": "Crecimiento personal",
+      "prioridad": 2,
+      "tipo": "Artículo",
+      "perfil": true,
+      "titulo": "Por qué los introvertidos pueden ser grandes negociadores",
+      "original": "Are introverts more effective negotiators? (Psychology Today) · ideas de Susan Cain (Quiet)",
+      "fuente": "Psychology Today · Oprah.com (Susan Cain)",
+      "enlace": "https://psychologytoday.com/nz/blog/life-negotiation/202106/are-introverts-more-effective-negotiators",
+      "enlaces_extra": [
+        "https://www.oprah.com/inspiration/how-to-quietly-get-your-way"
+      ],
+      "por_que": "Tu extraversión sale baja (2/5) y, aun así, negociar es tu zona genio. No es casualidad: escuchar y prepararse son ventajas en una negociación. Este artículo te ayuda a apoyarte en tu forma de ser en vez de imitar al negociador charlatán.",
+      "resumen": "Susan Cain, autora de «Quiet» (El poder de los introvertidos), cuenta cómo en su etapa de abogada sacó adelante una negociación difícil haciendo preguntas sencillas y escuchando. Como su tono era tranquilo, podía mantener una postura firme y seguir pareciendo razonable. El artículo añade que los introvertidos suelen escuchar mejor y prepararse más. Es comentario de expertos, no un estudio concluyente.",
+      "ideas": [
+        "Pregunta y escucha: la información que te dan vale más que tu discurso.",
+        "Un tono tranquilo te permite mantener posturas firmes sin romper la relación.",
+        "Si te viene mejor, cierra detalles por escrito: decides con calma y no bajo presión."
+      ]
+    },
+    {
+      "id": "E28",
+      "tema": "Crecimiento personal",
+      "prioridad": 2,
+      "tipo": "Artículo",
+      "perfil": true,
+      "titulo": "Networking para introvertidos: menos sala llena, más conversaciones a solas",
+      "original": "How Introverts Can Learn to Love Networking (Kellogg Insight) · How introverts can learn to network effectively (Wharton)",
+      "fuente": "Kellogg School of Management · Wharton",
+      "enlace": "https://insight.kellogg.northwestern.edu/article/how-introverts-can-learn-to-love-networking",
+      "enlaces_extra": [
+        "https://knowledge.wharton.upenn.edu/article/how-introverts-can-learn-to-network-effectively/"
+      ],
+      "por_que": "Los eventos y el networking te encantan (gusta 5), pero solo se te dan regular (bien 3) y tu extraversión es baja. Es el típico «por aprender»: con pocas técnicas adaptadas a tu forma de ser puede pasar a zona genio.",
+      "resumen": "Las escuelas de negocio recomiendan a los introvertidos no intentar «trabajar la sala» entera, sino invertir en conversaciones a solas o en grupos pequeños, preparar a quién quieren ver y tomarse en serio el tiempo de recuperación después, igual que un deportista.",
+      "ideas": [
+        "Antes del evento, elige a 2 o 3 personas concretas con las que hablar.",
+        "Mejor una conversación de verdad que veinte tarjetas.",
+        "Reserva tiempo para recargar después: no es debilidad, es tu forma de funcionar."
+      ]
+    },
+    {
+      "id": "E29",
+      "tema": "Crecimiento personal",
+      "prioridad": 2,
+      "tipo": "Artículo",
+      "perfil": true,
+      "titulo": "Olvida las metas: céntrate en tus sistemas",
+      "original": "Forget About Setting Goals. Focus on This Instead (James Clear)",
+      "fuente": "jamesclear.com",
+      "enlace": "https://jamesclear.com/goals-systems",
+      "enlaces_extra": [],
+      "por_que": "Tu responsabilidad (orden y disciplina) sale en 2,5/5: lo rutinario te cuesta. No necesitas más fuerza de voluntad, sino sistemas que trabajen por ti. Ya lo haces con la IA para contratos, métricas y facturación; este artículo te da el marco para extenderlo.",
+      "resumen": "James Clear, autor de «Hábitos atómicos», explica que las metas sirven para marcar la dirección, pero lo que produce el progreso son los sistemas: lo que haces cada día. Su ejemplo es el entrenador que se centra en hacer buenos entrenamientos en vez de obsesionarse con ganar el campeonato.",
+      "ideas": [
+        "Las metas dan dirección; los sistemas dan resultados.",
+        "Si te cuesta la disciplina, diseña el entorno (plantillas, recordatorios, IA) para no depender de ella.",
+        "Ganar no es llegar a una cifra, es seguir jugando y mejorando el proceso."
+      ]
+    },
+    {
+      "id": "E30",
+      "tema": "Gestión de talento",
+      "prioridad": 3,
+      "tipo": "Libro (resumen)",
+      "perfil": true,
+      "titulo": "Enseña tu trabajo: hazte un nombre sin venderte",
+      "original": "Show Your Work! (Austin Kleon, 2014)",
+      "fuente": "Notas de Ali Abdaal · Shortform",
+      "enlace": "https://aliabdaal.com/book-notes/show-your-work/",
+      "enlaces_extra": [
+        "https://www.shortform.com/summary/show-your-work-summary-austin-kleon"
+      ],
+      "por_que": "El reconocimiento es tu tercer valor, y lo dices sin rodeos. Un manager con nombre propio consigue mejores creadores y mejores tratos (Reed Duchscher es el ejemplo). Este libro corto enseña a ganar visibilidad compartiendo lo que haces, algo que encaja con alguien introvertido porque se hace por escrito y a tu ritmo.",
+      "resumen": "Kleon propone que la mejor forma de promocionarse no es venderse, sino compartir el proceso públicamente: lo que aprendes, cómo trabajas, lo que descubres. Lo organiza en 10 consejos e insiste en la constancia, que es lo que separa a quien lo consigue de quien lo deja.",
+      "ideas": [
+        "Comparte el proceso, no solo el resultado final.",
+        "Enseña lo que sabes: explicar tu oficio te convierte en referencia.",
+        "La constancia pesa más que el talento a la hora de ganar visibilidad."
+      ]
+    }
+  ]
+}

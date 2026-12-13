@@ -1,0 +1,9 @@
+# Bandeja de Santi
+
+> Escribe aquí lo que quieras que haga la empresa, una línea por petición, debajo de «Nuevo».
+> No hace falta decir a quién va: Santi·2 lo reparte en su próxima ronda y lo mueve a «Repartido».
+> Ejemplos: «quiero saber cuánto cobra un manager en una agencia grande de Madrid», «el Radar debería avisarme cuando un creador de mi cartera haga un directo con más de 1.000 personas», «prepárame un guion para la reunión del jueves con mi jefe».
+
+## Nuevo
+
+## Repartido
