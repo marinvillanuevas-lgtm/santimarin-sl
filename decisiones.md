@@ -11,3 +11,5 @@
 - 2026-12-13 · Copia fechada del código del Radar de Talentos en copias/ (sin config.json ni datos) como prueba de autoría (I0062).
 - 2026-12-13 · Ronda de domingo: bandeja vacía. Tareas de hoy: Variable del contrato, copia del Radar, decir sí a Nuevos negocios. La pregunta de marca personal pasa a «pregunta para ti» (sigue pendiente en santi.md). Revisión de vacantes: se propone Nuevos negocios; encargo a construcción.
 - 2026-12-13 · Santi dice SÍ a probar la newsletter (N006 pasa a «probando»). Esqueleto del número 0 en borradores/; evaluación el miércoles 16/12 por Nuevos negocios.
+
+- 2026-12-13 · Santi corrige el estudio de negocios: fuera construcción, inmobiliario, concursos públicos y ser director comercial de la empresa de sus hermanos (es su negocio, nuevo y les está costando). Se queda solo «la fábrica como serie» (N008). Nuevo foco: negocios donde capital + red de creadores sean barrera de entrada frente a cualquiera con IA en casa. N009 y N010 descartadas.

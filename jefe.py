@@ -297,6 +297,31 @@ def estado_negocios() -> dict:
     }
 
 
+def estado_oportunidades() -> dict:
+    d = BASE / "oportunidades"
+    try:
+        ops = json.loads(leer(d / "radar.json") or "{}").get("oportunidades", [])
+    except json.JSONDecodeError:
+        return {"semaforo": "rojo", "avisos": ["oportunidades/radar.json está roto."]}
+    informes = sorted((d / "informes").glob("*.md"))
+    ultimo = dt.date.fromisoformat(informes[-1].stem[:10]) if informes else None
+    dias = dias_desde(ultimo)
+    vivas = [o for o in ops if o.get("estado") not in ("descartada", "pasada a negocios")]
+    top = sorted((o for o in vivas if isinstance(o.get("puntuacion"), (int, float))), key=lambda o: -o["puntuacion"])
+    avisos = []
+    if ultimo is None:
+        avisos.append("Aún no hay ninguna ronda del Ojeador (lunes, miércoles y viernes).")
+    elif dias > 4:
+        avisos.append(f"La última ronda del Ojeador es de hace {dias} días (debería ir 3 veces por semana).")
+    return {
+        "semaforo": "verde" if ultimo is None or dias <= 4 else ("ambar" if dias <= 8 else "rojo"),
+        "oportunidades_vivas": len(vivas),
+        "mejor": f"{top[0]['id']} {top[0]['nombre']} ({top[0]['puntuacion']})" if top else None,
+        "ultima_ronda": ultimo.isoformat() if ultimo else None,
+        "avisos": avisos,
+    }
+
+
 def estado_bandeja() -> list[str]:
     return [l[2:].strip() for l in seccion(leer(BASE / "bandeja.md"), "Nuevo").splitlines() if l.startswith("- ")]
 
@@ -324,6 +349,7 @@ def calcular_estado() -> dict:
         "conocimiento": estado_conocimiento,
         "estrategia": estado_estrategia,
         "negocios": estado_negocios,
+        "oportunidades": estado_oportunidades,
         "fichajes": desde_pc("fichajes") if NUBE else estado_fichajes,
         "suelo": desde_pc("suelo") if NUBE else estado_suelo,
     }
@@ -518,6 +544,8 @@ def exportar(est: dict) -> Path:
             "cartera": cargar(BASE / "negocios" / "cartera.json", {}).get("ideas", []),
             "informes": mds(BASE / "negocios" / "informes", 6),
             "fichas": mds(BASE / "negocios" / "fichas", 20),
+            "oportunidades": cargar(BASE / "oportunidades" / "radar.json", {}).get("oportunidades", []),
+            "rondas_ojeador": mds(BASE / "oportunidades" / "informes", 9),
         },
         "borradores": mds(BASE / "borradores", 10),
         "entregas": mds(rc / "entregas", 10),

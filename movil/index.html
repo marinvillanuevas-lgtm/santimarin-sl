@@ -54,7 +54,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
 
 <section id="areas" hidden><div class="band"><h2>Áreas</h2><div id="lista-areas"></div><h3>Por crear</h3><div id="vacantes"></div><h3>Tu bandeja</h3><div id="bandeja" class="card"></div></div></section>
 
-<section id="negocios" hidden><div class="band"><h2>Nuevos negocios</h2><div id="cartera"></div><h3>Informes</h3><div id="informes"></div><h3>Estudios a fondo</h3><div id="fichas"></div></div></section>
+<section id="negocios" hidden><div class="band"><h2>Nuevos negocios</h2><div id="cartera"></div><h3>Informes</h3><div id="informes"></div><h3>Estudios a fondo</h3><div id="fichas"></div><h3>Ojeador de oportunidades</h3><div id="ojeador"></div></div></section>
 
 <section id="cerebro" hidden><div class="band"><h2>Cerebro</h2>
   <div class="filters"><input id="q" type="search" placeholder="Buscar en tus ideas" aria-label="Buscar en tus ideas"><select id="tema" aria-label="Tema"><option value="">Todos</option></select></div>
@@ -187,6 +187,11 @@ function pintar(D) {
   const inf = $("informes"); inf.textContent = "";
   (D.negocios.informes || []).forEach((x, k) => inf.append(plegable(fechaBonita(x.nombre), x.texto, k === 0)));
   if (!(D.negocios.informes || []).length) inf.append(el("p", "El primer informe llega el miércoles.", "sub"));
+  const oj = $("ojeador"); oj.textContent = "";
+  const ops = (D.negocios.oportunidades || []).filter(o => !["descartada", "pasada a negocios"].includes(o.estado)).sort((a, b) => (b.puntuacion || 0) - (a.puntuacion || 0)).slice(0, 10);
+  if (ops.length) oj.append(plegable(`Las ${ops.length} mejores oportunidades`, ops.map(o => `- **${o.nombre}** (${o.puntuacion ?? "?"}/100 · ${o.tipo || ""}) — ${o.por_que_nosotros || o.que_es || ""}`).join("\n"), true));
+  (D.negocios.rondas_ojeador || []).forEach(x => oj.append(plegable("Ronda del " + x.nombre.slice(0, 10), x.texto)));
+  if (!ops.length && !(D.negocios.rondas_ojeador || []).length) oj.append(el("p", "La primera ronda llega pronto (lunes, miércoles y viernes).", "sub"));
   const fi = $("fichas"); fi.textContent = "";
   (D.negocios.fichas || []).forEach(x => { const t = (x.texto.match(/^#\s+(.*)/m) || [, x.nombre])[1]; fi.append(plegable(t, x.texto)); });
 
