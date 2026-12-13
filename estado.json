@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-13T12:13",
+  "fecha": "2026-12-13T12:16",
   "donde": "pc",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
       "partes_guardados": 1,
       "ultimo_parte": "2026-12-13",
-      "decisiones_apuntadas": 7,
+      "decisiones_apuntadas": 8,
       "ideas_en_cerebro": 73,
       "avisos": [],
       "ordenes_pendientes": [],
@@ -91,6 +91,22 @@
       "ordenes_pendientes": [],
       "ordenes_hechas": 0
     },
+    "negocios": {
+      "semaforo": "verde",
+      "ideas_por_estado": {
+        "idea": 6
+      },
+      "mejor_idea": null,
+      "fichas_hechas": 0,
+      "ultimo_informe": null,
+      "avisos": [
+        "Aún no hay ningún informe semanal (el primero, el miércoles)."
+      ],
+      "ordenes_pendientes": [
+        "2026-12-13 · Primera semana: puntúa las 6 ideas de la cartera (N001–N006) con el sistema de tus instrucciones, estudia a fondo la de mejor puntuación (ficha completa) y escribe tu primer informe."
+      ],
+      "ordenes_hechas": 0
+    },
     "suelo": {
       "semaforo": "verde",
       "ultima_exportacion": "2026-12-01",
@@ -111,12 +127,9 @@
   "para_santi": [
     "2026-12-13 · Contesta las 2 preguntas que quedan sobre tu figura (en el chat o al final de ADN.md): ¿marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? ¿Santimarín SL debería ser algún día una sociedad real? 5 min. Desbloquea la vacante de Marca personal.",
     "2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\\copias\\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).",
-    "2026-12-13 · Abre la entrega del 11 de diciembre (panel http://localhost:8780) y rellena solo la fila «Variable» de la tabla con lo que diga tu contrato. 10 min. La palanca 1 (contrato, +5.000 a +20.000 €/año) lleva 2 semanas parada por este dato.",
-    "2026-12-13 · Di «sí» (en el chat o en bandeja.md) a crear el departamento de Nuevos negocios. 1 min. Es la vacante nº1 y no depende de nada; el Radar ya tiene el encargo de buscar casos baratos de probar."
+    "2026-12-13 · Abre la entrega del 11 de diciembre (panel http://localhost:8780) y rellena solo la fila «Variable» de la tabla con lo que diga tu contrato. 10 min. La palanca 1 (contrato, +5.000 a +20.000 €/año) lleva 2 semanas parada por este dato."
   ],
-  "construccion": [
-    "2026-12-13 · Preparar el departamento «Nuevos negocios» (vacante nº1, solo si Santi dice sí): un agente diario/semanal como el Radar de Conocimiento que mantenga una lista corta de ideas de negocio propias (de lo que lee, de su trabajo o de cero), con coste, potencial en €/año y el primer paso barato (≤1 semana, 0 €) para probar cada una. Solo borradores y análisis; nunca contacta con nadie ni gasta dinero. Entregable: carpeta propia con INSTRUCCIONES-AGENTE.md, ideas.md y entrada en organigrama.json (sustituyendo la vacante), tarea programada semanal. Reglas: ADN.md (gratis y legal, nadie habla por Santi)."
-  ],
+  "construccion": [],
   "bandeja": [],
   "ultimo_parte": "2026-12-13"
 }

@@ -1,12 +1,11 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-13 a las 12:13 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-13 a las 12:16 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Contesta las 2 preguntas que quedan sobre tu figura (en el chat o al final de ADN.md): ¿marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? ¿Santimarín SL debería ser algún día una sociedad real? 5 min. Desbloquea la vacante de Marca personal.
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
 - 2026-12-13 · Abre la entrega del 11 de diciembre (panel http://localhost:8780) y rellena solo la fila «Variable» de la tabla con lo que diga tu contrato. 10 min. La palanca 1 (contrato, +5.000 a +20.000 €/año) lleva 2 semanas parada por este dato.
-- 2026-12-13 · Di «sí» (en el chat o en bandeja.md) a crear el departamento de Nuevos negocios. 1 min. Es la vacante nº1 y no depende de nada; el Radar ya tiene el encargo de buscar casos baratos de probar.
 
 ## Áreas
 - 🟢 **Memoria** — Santi·2 (el propio director)
@@ -17,6 +16,9 @@ Estado del 2026-12-13 a las 12:13 (medido en el PC). Para pedir algo, edita [ban
   - Orden pendiente: 2026-12-13 · Desde el 13/12 existe Santimarín SL (ver C:\Users\santy\CLAUDE\santimarin-sl\ADN.md, sección «Las áreas de Santi»). El plan hacia los 100k no debe girar solo alrededor de la gestión de talento: añade una palanca de **nuevos negocios propios** (aunque sea en «Explorando») y ten en cuenta las finanzas personales. Santi lleva sin abrir entregas desde el 2/12: pide menos cosas y más cortas.
 - 🟢 **Carrera** — Radar de Talentos (herramienta de tu trabajo actual)
   - ⚠️ Las últimas tareas registraron errores (p. ej. sin conexión a internet).
+- 🟢 **Nuevos negocios** — Agente de Nuevos negocios
+  - ⚠️ Aún no hay ningún informe semanal (el primero, el miércoles).
+  - Orden pendiente: 2026-12-13 · Primera semana: puntúa las 6 ideas de la cartera (N001–N006) con el sistema de tus instrucciones, estudia a fondo la de mejor puntuación (ficha completa) y escribe tu primer informe.
 - 🟢 **Familia** — Radar de Suelo (constructora familiar)
 - ⚪ **Tiempo libre** — Lector de Pokémon Añil
 
@@ -24,10 +26,9 @@ Estado del 2026-12-13 a las 12:13 (medido en el PC). Para pedir algo, edita [ban
 - Vacía.
 
 ## Vacantes por cubrir
-1. **Nuevos negocios**: Recoger, filtrar y estudiar ideas y oportunidades de negocio propias (de lo que lee, de su trabajo o de cero): cuánto cuestan, cuánto pueden dar y el primer paso barato para probarlas.
-2. **Finanzas personales**: Llevar el marcador de los 100.000 €/año: ingresos y gastos por mes y de dónde salen. Sin consejos de inversión personalizados y sin datos bancarios.
-3. **Secretaría (correo y WhatsApp)**: Clasificar mensajes y preparar borradores para recuperar parte de las 10 h/semana que se van en correos y WhatsApp.
-4. **Marca personal**: Que se conozca a Santi por quien es: qué contar, dónde y cuándo. Prepara borradores; Santi publica.
+1. **Finanzas personales**: Llevar el marcador de los 100.000 €/año: ingresos y gastos por mes y de dónde salen. Sin consejos de inversión personalizados y sin datos bancarios.
+2. **Secretaría (correo y WhatsApp)**: Clasificar mensajes y preparar borradores para recuperar parte de las 10 h/semana que se van en correos y WhatsApp.
+3. **Marca personal**: Que se conozca a Santi por quien es: qué contar, dónde y cuándo. Prepara borradores; Santi publica.
 
 ---
 
