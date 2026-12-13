@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-13 a las 13:33 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-13 a las 13:34 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Contesta las 2 preguntas que quedan sobre tu figura (en el chat o al final de ADN.md): ¿marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? ¿Santimarín SL debería ser algún día una sociedad real? 5 min. Desbloquea la vacante de Marca personal.
@@ -8,7 +8,6 @@ Estado del 2026-12-13 a las 13:33 (medido en el PC). Para pedir algo, edita [ban
 - 2026-12-13 · Abre la entrega del 11 de diciembre (panel http://localhost:8780) y rellena solo la fila «Variable» de la tabla con lo que diga tu contrato. 10 min. La palanca 1 (contrato, +5.000 a +20.000 €/año) lleva 2 semanas parada por este dato.
 - 2026-12-13 · Escribe el número 0 de la newsletter (prueba privada, no se publica) rellenando borradores/2026-12-13-newsletter-numero-0.md: unas 400 palabras, 3 ideas con tus palabras. Apunta cuánto tardas y si te ha gustado (1-5). Unas 2 h repartidas en la semana; antes del miércoles 16 a las 18:00, que es cuando Nuevos negocios lo evalúa.
 - 2026-12-13 · Crea el repositorio privado radar-conocimiento en GitHub (github.com/new, Private, sin marcar nada más) y dale acceso a Claude (github.com/settings/installations → Configure en Claude → añade radar-conocimiento → Save). 2 min. Con eso el Conocimiento y el traductor funcionan con el PC apagado. Luego dile a Claude «ya está creado».
-- 2026-12-13 · Antes de cualquier negocio con creadores: consulta a un abogado laboralista tu contrato (pacto de no competencia y propiedad de lo que creas). ⚠️ Puede costar dinero: pide presupuesto antes o mira si tu sindicato/colegio ofrece consulta gratis.
 
 ## Áreas
 - 🟢 **Memoria** — Santi·2 (el propio director)
@@ -26,7 +25,7 @@ Estado del 2026-12-13 a las 13:33 (medido en el PC). Para pedir algo, edita [ban
 - ⚪ **Tiempo libre** — Lector de Pokémon Añil
 
 ## Tu bandeja (sin repartir)
-- Vacía.
+- 2026-12-13 · (de Claude) Tarea para Santi en cuanto haya hueco en su lista (máx. 5): Antes de cualquier negocio con creadores: consulta a un abogado laboralista tu contrato (pacto de no competencia y propiedad de lo que creas). ⚠️ Puede costar dinero: pide presupuesto antes o mira si tu sindicato/colegio ofrece consulta gratis.
 
 ## Vacantes por cubrir
 1. **Finanzas personales**: Llevar el marcador de los 100.000 €/año: ingresos y gastos por mes y de dónde salen. Sin consejos de inversión personalizados y sin datos bancarios.
