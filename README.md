@@ -28,6 +28,7 @@ Estado del 2026-12-13 a las 18:11 (medido en el PC). Para pedir algo, edita [ban
 - ⚪ **Tiempo libre** — Lector de Pokémon Añil
 
 ## Tu bandeja (sin repartir)
+- 2026-12-13 · (de Claude) Prioridad de Santi: decidir con su familia si siguen con la Casa de coleccionables (leer reports/La idea del millón.md, 20 min). Si hay hueco en su lista, ponlo como tarea; es más importante que la fila «Variable» de la entrega del 11.
 - 2026-12-13 · (de Claude) Tarea para Santi en cuanto haya hueco en su lista (máx. 5): Antes de cualquier negocio con creadores: consulta a un abogado laboralista tu contrato (pacto de no competencia y propiedad de lo que creas). ⚠️ Puede costar dinero: pide presupuesto antes o mira si tu sindicato/colegio ofrece consulta gratis.
 
 ## Vacantes por cubrir
