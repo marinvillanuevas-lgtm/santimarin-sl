@@ -1,11 +1,12 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-13 a las 12:18 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-13 a las 12:21 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Contesta las 2 preguntas que quedan sobre tu figura (en el chat o al final de ADN.md): ¿marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? ¿Santimarín SL debería ser algún día una sociedad real? 5 min. Desbloquea la vacante de Marca personal.
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
 - 2026-12-13 · Abre la entrega del 11 de diciembre (panel http://localhost:8780) y rellena solo la fila «Variable» de la tabla con lo que diga tu contrato. 10 min. La palanca 1 (contrato, +5.000 a +20.000 €/año) lleva 2 semanas parada por este dato.
+- 2026-12-13 · Escribe el número 0 de la newsletter (prueba privada, no se publica) rellenando borradores/2026-12-13-newsletter-numero-0.md: unas 400 palabras, 3 ideas con tus palabras. Apunta cuánto tardas y si te ha gustado (1-5). Unas 2 h repartidas en la semana; antes del miércoles 16 a las 18:00, que es cuando Nuevos negocios lo evalúa.
 
 ## Áreas
 - 🟢 **Memoria** — Santi·2 (el propio director)
@@ -17,6 +18,7 @@ Estado del 2026-12-13 a las 12:18 (medido en el PC). Para pedir algo, edita [ban
 - 🟢 **Carrera** — Radar de Talentos (herramienta de tu trabajo actual)
   - ⚠️ Las últimas tareas registraron errores (p. ej. sin conexión a internet).
 - 🟢 **Nuevos negocios** — Agente de Nuevos negocios
+  - Orden pendiente: 2026-12-13 · Santi dijo SÍ a probar N006 (13/12). Ya está en «probando». El miércoles evalúa la prueba: mira si rellenó borradores/2026-12-13-newsletter-numero-0.md (tiempo y nota 1-5) o si dejó algo en bandeja.md, y aplica los criterios de seguir/aparcar de la ficha. Si no lo ha hecho, no lo des por fallido: propón una versión aún más corta.
 - 🟢 **Familia** — Radar de Suelo (constructora familiar)
 - ⚪ **Tiempo libre** — Lector de Pokémon Añil
 
