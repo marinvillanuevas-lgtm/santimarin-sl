@@ -175,6 +175,38 @@
                       "estado":  "descartada",
                       "puntuacion":  72,
                       "actualizado":  "2026-12-13"
+                  },
+                  {
+                      "id":  "N011",
+                      "nombre":  "Tienda de cartas coleccionables con cuenta mayorista",
+                      "que_es":  "Tienda (online + Cardmarket, y quizá local en Valencia) de cartas Pokémon/One Piece con cuenta de distribuidor oficial: el foso es el acceso a stock a precio mayorista y el capital para inventario y graduación, no el código.",
+                      "de_donde":  [
+                                       "Estudio «capital como barrera» 13/12/2026 (negocios/informes/2026-12-13-capital-como-barrera.md)"
+                                   ],
+                      "para_quien":  "Coleccionistas y jugadores en España y Europa (Cardmarket: España es su 3.º país).",
+                      "coste_para_empezar":  "0 € para estudiar requisitos de distribuidor; el inventario exige capital ⚠️💶.",
+                      "potencial_eur_ano":  "Ver estudio (est.)",
+                      "riesgos":  "Burbuja/reimpresiones que bajan el producto sellado; falsificaciones; IVA (REBU no aplica a producto nuevo) ⚠️; «card breaks» en directo podrían ser juego ⚠️; con creadores de la agencia, conflicto ⚠️.",
+                      "primer_paso":  "Pedir a 2 distribuidores oficiales en España sus requisitos para abrir cuenta de tienda (solo información).",
+                      "estado":  "idea",
+                      "puntuacion":  75,
+                      "actualizado":  "2026-12-13"
+                  },
+                  {
+                      "id":  "N012",
+                      "nombre":  "Compra de catálogos musicales maduros",
+                      "que_es":  "Comprar derechos de canciones con años de royalties estables (Royalty Exchange y similares); ingresos desde el primer mes. El foso es solo el capital y el criterio.",
+                      "de_donde":  [
+                                       "Estudio «capital como barrera» 13/12/2026 (negocios/informes/2026-12-13-capital-como-barrera.md)"
+                                   ],
+                      "para_quien":  "Cobran las sociedades de gestión y plataformas; vendedores: autores y editoriales.",
+                      "coste_para_empezar":  "0 € para analizar operaciones públicas; comprar exige capital ⚠️💶 (operación media ~83.000 $).",
+                      "potencial_eur_ano":  "Rendimiento implícito ~7–12 % anual sobre lo invertido (est.)",
+                      "riesgos":  "Pagar un múltiplo alto; caída de escuchas; no compite con la agencia. Es una inversión: decisión de la familia, no consejo personalizado.",
+                      "primer_paso":  "Seguir 10 operaciones cerradas en Royalty Exchange y anotar múltiplo y antigüedad.",
+                      "estado":  "idea",
+                      "puntuacion":  67,
+                      "actualizado":  "2026-12-13"
                   }
               ]
 }
