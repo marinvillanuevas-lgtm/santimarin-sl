@@ -13,3 +13,5 @@
 - 2026-12-13 · Santi dice SÍ a probar la newsletter (N006 pasa a «probando»). Esqueleto del número 0 en borradores/; evaluación el miércoles 16/12 por Nuevos negocios.
 
 - 2026-12-13 · Santi corrige el estudio de negocios: fuera construcción, inmobiliario, concursos públicos y ser director comercial de la empresa de sus hermanos (es su negocio, nuevo y les está costando). Se queda solo «la fábrica como serie» (N008). Nuevo foco: negocios donde capital + red de creadores sean barrera de entrada frente a cualquiera con IA en casa. N009 y N010 descartadas.
+
+- 2026-12-13 · «La idea del millón»: tras 3 investigaciones (cartas coleccionables, gradeo/máquinas/directos y abogado del diablo) se elige la Casa de coleccionables (N011 → probando, 82). Clave: el millón sale de las máquinas de sobres sellados y el cupo sale de tener tienda con torneos; vía preferente, comprar o asociarse con una tienda existente. Comprar una pyme cualquiera tiene más probabilidad pero encaja peor. Pendiente: que Santi y su familia decidan si siguen (inversión: decisión suya).

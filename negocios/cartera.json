@@ -178,18 +178,19 @@
                   },
                   {
                       "id":  "N011",
-                      "nombre":  "Tienda de cartas coleccionables con cuenta mayorista",
-                      "que_es":  "Tienda (online + Cardmarket, y quizá local en Valencia) de cartas Pokémon/One Piece con cuenta de distribuidor oficial: el foso es el acceso a stock a precio mayorista y el capital para inventario y graduación, no el código.",
+                      "nombre":  "Casa de coleccionables (la idea del millón)",
+                      "que_es":  "Negocio de cartas coleccionables (Pokémon, One Piece) en la Comunitat Valenciana: tienda con torneos (da acceso al cupo oficial de Bandai), red de 40–55 máquinas de sobres SELLADOS a precio fijo en centros comerciales (motor de escala), venta online + Cardmarket, importación legal de producto japonés y servicio de gradeo. Contenido con creadores de fuera de la agencia.",
                       "de_donde":  [
-                                       "Estudio «capital como barrera» 13/12/2026 (negocios/informes/2026-12-13-capital-como-barrera.md)"
+                                       "reports/La idea del millón.md (13/12/2026)",
+                                       "negocios/casa-coleccionables/"
                                    ],
                       "para_quien":  "Coleccionistas y jugadores en España y Europa (Cardmarket: España es su 3.º país).",
-                      "coste_para_empezar":  "0 € para estudiar requisitos de distribuidor; el inventario exige capital ⚠️💶.",
-                      "potencial_eur_ano":  "Ver estudio (est.)",
-                      "riesgos":  "Burbuja/reimpresiones que bajan el producto sellado; falsificaciones; IVA (REBU no aplica a producto nuevo) ⚠️; «card breaks» en directo podrían ser juego ⚠️; con creadores de la agencia, conflicto ⚠️.",
-                      "primer_paso":  "Pedir a 2 distribuidores oficiales en España sus requisitos para abrir cuenta de tienda (solo información).",
-                      "estado":  "idea",
-                      "puntuacion":  75,
+                      "coste_para_empezar":  "Fase 1: 100–220k € (est.) ⚠️💶; primer mes de preparación 0–1.800 € (est.).",
+                      "potencial_eur_ano":  "Escenario base ~1,15 M€ de facturación y ~110k €/año de resultado en los meses 13–24 (est.); prudente ~495k €, bueno ~2,1 M€.",
+                      "riesgos":  "Cupo de producto (Bandai prioriza tiendas con eventos); competencia en máquinas (Olevending, SobriX); reimpresiones/burbuja; ⚠️ pacto de no competencia de Santi; ⚠️ breaks/sobres misterio pueden ser juego: solo sellado a precio fijo; aduanas e IVA en regla.",
+                      "primer_paso":  "Semana 1: Santi y la familia leen el estudio y deciden si siguen; visitar El Friki Bunker y Sweet Cards; pedir presupuesto de 5 máquinas piloto (borradores listos en negocios/casa-coleccionables/).",
+                      "estado":  "probando",
+                      "puntuacion":  82,
                       "actualizado":  "2026-12-13"
                   },
                   {
