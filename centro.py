@@ -198,7 +198,12 @@ if __name__ == "__main__":
     srv = ThreadingHTTPServer(("127.0.0.1", PUERTO), H)
     print(f"Centro de mando en http://localhost:{PUERTO}  (Ctrl+C para cerrar)")
     if "--no-abrir" not in sys.argv:
-        webbrowser.open(f"http://localhost:{PUERTO}")
+        url = f"http://localhost:{PUERTO}"
+        try:  # ventana propia tipo aplicación (Edge viene con Windows); si falla, pestaña normal
+            import subprocess
+            subprocess.Popen(["cmd", "/c", "start", "", "msedge", f"--app={url}"]) if sys.platform == "win32" else webbrowser.open(url)
+        except Exception:  # noqa: BLE001
+            webbrowser.open(url)
     try:
         srv.serve_forever()
     except KeyboardInterrupt:
