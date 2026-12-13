@@ -109,6 +109,17 @@
       ],
       "ordenes_hechas": 1
     },
+    "oportunidades": {
+      "semaforo": "verde",
+      "oportunidades_vivas": 0,
+      "mejor": null,
+      "ultima_ronda": null,
+      "avisos": [
+        "Aún no hay ninguna ronda del Ojeador (lunes, miércoles y viernes)."
+      ],
+      "ordenes_pendientes": [],
+      "ordenes_hechas": 0
+    },
     "suelo": {
       "semaforo": "verde",
       "ultima_exportacion": "2026-12-01",
