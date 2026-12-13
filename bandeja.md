@@ -7,3 +7,5 @@
 ## Nuevo
 
 ## Repartido
+
+- 2026-12-13 · Para Santi cuando haya hueco (máx. 5 pendientes): Antes de cualquier negocio con creadores: consulta a un abogado laboralista tu contrato (pacto de no competencia y propiedad de lo que creas). ⚠️ Puede costar dinero: pide presupuesto antes o mira si tu sindicato/colegio ofrece consulta gratis.
