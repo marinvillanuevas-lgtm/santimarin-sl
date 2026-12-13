@@ -24,7 +24,7 @@ textarea,select,button.p{font:inherit;padding:8px;border-radius:8px;border:1px s
 button.p{background:var(--ac);color:#fff;border:0;cursor:pointer}a{color:var(--ac)}
 .warn{border-left:3px solid var(--am);padding:6px 10px;background:var(--bg);margin:8px 0;font-size:13px}
 </style></head><body>
-<header><h1>Centro de mando · Santimarín SL</h1><nav id="nav"></nav><span class="mu" id="fecha" style="margin-left:auto"></span></header>
+<header><h1>Centro de mando · Santimarín SL</h1><nav id="nav"></nav><span style="margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="mu" id="fecha"></span><button class="p" id="refr" title="Vuelve a calcular el estado de todos los agentes (python jefe.py estado)">Actualizar estado</button></span></header>
 <main id="m">Cargando…</main>
 <aside id="drawer"></aside>
 <script>
@@ -35,12 +35,16 @@ let D,V,tab="resumen";
 const TABS=[["resumen","Resumen"],["agentes","Agentes"],["oportunidades","Oportunidades"],["mercado","Mercado y datos"],["mundo","EE. UU. y China"],["cartera","Nuevos negocios"]];
 $("#nav").innerHTML=TABS.map(([k,n])=>`<button data-k="${k}">${n}</button>`).join("");
 $("#nav").onclick=e=>{if(e.target.dataset.k){tab=e.target.dataset.k;draw()}};
-async function init(){D=await (await fetch("/api/resumen")).json();$("#fecha").textContent="Estado: "+(D.fecha||"sin datos (ejecuta python jefe.py estado)");draw()}
+async function init(){try{D=await (await fetch("/api/resumen")).json()}catch(e){$("#m").innerHTML='<div class="warn">No se pudo hablar con el Centro de mando. ¿Sigue abierta la ventana negra? Ciérrala y vuelve a abrir abrir-centro.bat.</div>';return}
+ $("#fecha").textContent="Estado: "+(D.fecha?D.fecha.replace("T"," "):"sin datos");draw()}
+$("#refr").onclick=async()=>{const b=$("#refr");b.disabled=true;b.textContent="Actualizando…";try{const r=await (await fetch("/api/refrescar",{method:"POST"})).json();if(!r.ok)alert("No se pudo actualizar: "+r.error)}catch(e){}b.disabled=false;b.textContent="Actualizar estado";init()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("#drawer").classList.remove("on")});
+const viejo=()=>{if(!D||!D.fecha)return true;return (Date.now()-new Date(D.fecha).getTime())>36e5*26}
 function draw(){document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.k===tab));
  ({resumen,agentes,oportunidades,mercado,mundo,cartera})[tab]()}
 const sem=s=>`<span class="dot ${esc(s)}"></span>`;
 function resumen(){const o=[...D.oportunidades].sort((a,b)=>b.puntuacion-a.puntuacion).slice(0,3);
- $("#m").innerHTML=`<h2>Para Santi (máx. 5 tareas)</h2><div class="card"><ol>${D.para_santi.map(t=>`<li>${esc(t)}</li>`).join("")||"<li>Nada pendiente.</li>"}</ol></div>
+ $("#m").innerHTML=`${viejo()?'<div class="warn">El estado tiene más de un día. Pulsa «Actualizar estado» (arriba a la derecha) para ver lo último.</div>':""}<h2>Para Santi (máx. 5 tareas)</h2><div class="card"><ol>${D.para_santi.map(t=>`<li>${esc(t)}</li>`).join("")||"<li>Nada pendiente.</li>"}</ol></div>
  <h2>Agentes</h2><div class="grid">${D.departamentos.map(card).join("")}</div>
  <h2>Las 3 mejores oportunidades ahora</h2><div class="grid">${o.map(oc).join("")||'<p class="mu">Aún no hay oportunidades.</p>'}</div>`;bind()}
 const card=d=>`<div class="card click" data-a="${esc(d.id)}"><h3>${sem(d.semaforo)}${esc(d.nombre)}</h3><div class="mu">${esc(d.agente)}</div>
@@ -57,8 +61,8 @@ async function abrir(id){const d=D.departamentos.find(x=>x.id===id);const x=awai
  <h3>Órdenes</h3><pre>${esc(x.ordenes)||"Sin órdenes."}</pre>
  <h3>Dale una orden</h3><textarea id="ot" rows="3" style="width:100%" placeholder="Qué quieres que haga (queda en ordenes/${esc(id)}.md; el agente la lee en su próxima ronda)"></textarea>
  <p><button class="p" id="ob">Guardar orden</button> <span id="om" class="mu"></span></p>
- ${x.informe?`<h3>Último informe · ${esc(x.informe_nombre)}</h3><pre>${esc(x.informe)}</pre>`:""}`;
- $("#ob").onclick=async()=>{const r=await fetch("/api/orden",{method:"POST",body:JSON.stringify({area:id,texto:$("#ot").value})});$("#om").textContent=(await r.json()).ok?"Guardada. Haz commit y push para que la nube la vea.":"No se pudo guardar."}}
+ ${x.informe?`<h3>Último informe · ${esc(x.informe_nombre)}</h3><pre>${esc(x.informe)}</pre>`:'<p class="mu">Este agente aún no tiene informe visible desde aquí (o lo guarda en su propio panel).</p>'}`;
+ $("#ob").onclick=async()=>{const r=await fetch("/api/orden",{method:"POST",body:JSON.stringify({area:id,texto:$("#ot").value})});const j=await r.json();$("#om").textContent=j.ok?"Guardada. Se sincronizará con la nube en la próxima sincronización (cada 30 min).":"No se pudo guardar: "+(j.error||"")}}
 function oportunidades(){const L=[...D.oportunidades].sort((a,b)=>b.puntuacion-a.puntuacion);
  $("#m").innerHTML=`<div class="warn">Las puntuaciones son <b>criterio del Ojeador</b> (5 criterios de 0 a 20), no probabilidades de éxito. No hay datos para calcular probabilidades reales de un negocio concreto; lo que sí puedes ver es qué parte de cada cifra tiene fuente.</div>
  <table><tr><th>Id</th><th>Oportunidad</th><th>Tipo</th><th>Puntos</th><th>Capital</th><th>Estado</th></tr>${L.map((o,i)=>`<tr data-i="${i}" style="cursor:pointer"><td>${esc(o.id)}</td><td><b>${esc(o.nombre)}</b></td><td><span class="tag">${esc(o.tipo)}</span></td>
@@ -68,15 +72,21 @@ function oportunidades(){const L=[...D.oportunidades].sort((a,b)=>b.puntuacion-a
  ${[["Por qué nosotros","por_que_nosotros"],["Cómo se gana","como_se_gana"],["Riesgos","riesgos"],["Primer paso (0 €)","primer_paso"]].map(([t,k])=>`<h3>${t}</h3><p>${esc(o[k])}</p>`).join("")}
  <h3>Fuentes</h3><ul>${(o.de_donde||[]).map(u=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join("")}</ul>`})}
 function barras(items,val,lab){const mx=Math.max(...items.map(val),1);return items.map(i=>`<div style="margin:6px 0"><div>${esc(lab(i))}</div><div class="bar"><i style="width:${val(i)/mx*100}%"></i></div></div>`).join("")}
-function linea(series){const cols=["var(--ac)","var(--am)"];const all=Object.values(series).flat().map(p=>p[1]);if(!all.length)return"";
- const mn=Math.min(...all),mx=Math.max(...all),W=560,H=160;let s=`<svg viewBox="0 0 ${W} ${H+20}" width="100%">`;
- Object.entries(series).forEach(([k,pts],j)=>{const d=pts.map((p,i)=>`${i?"L":"M"}${i/(Math.max(pts.length-1,1))*W},${H-(p[1]-mn)/((mx-mn)||1)*H}`).join("");
- s+=`<path d="${d}" fill="none" stroke="${cols[j%2]}" stroke-width="2"/><text x="4" y="${14+j*14}" fill="${cols[j%2]}" font-size="12">${esc(k)}: ${esc(pts.at(-1)?.[0])} = ${esc(pts.at(-1)?.[1])}</text>`});return s+"</svg>"}
+function linea(series){const cols=["var(--ac)","var(--am)"];const ent=Object.entries(series).filter(([,p])=>p.length);if(!ent.length)return'<p class="mu">Sin datos en este periodo.</p>';
+ const all=ent.flatMap(([,p])=>p.map(q=>q[1]));const mn=Math.min(...all),mx=Math.max(...all),W=560,H=150,L=44;
+ const y=v=>10+(H-10)-(v-mn)/((mx-mn)||1)*(H-10);let s=`<svg viewBox="0 0 ${W+L} ${H+40}" width="100%" role="img">`;
+ s+=`<line x1="${L}" x2="${W+L}" y1="${y(mn)}" y2="${y(mn)}" stroke="var(--bd)"/><line x1="${L}" x2="${W+L}" y1="${y(mx)}" y2="${y(mx)}" stroke="var(--bd)"/>
+ <text x="0" y="${y(mx)+4}" font-size="11" fill="var(--mu)">${mx.toFixed(1)}</text><text x="0" y="${y(mn)+4}" font-size="11" fill="var(--mu)">${mn.toFixed(1)}</text>`;
+ const ref=ent.reduce((a,b)=>b[1].length>a[1].length?b:a)[1];
+ s+=`<text x="${L}" y="${H+18}" font-size="11" fill="var(--mu)">${esc(ref[0][0])}</text><text x="${W+L}" y="${H+18}" font-size="11" text-anchor="end" fill="var(--mu)">${esc(ref.at(-1)[0])}</text>`;
+ ent.forEach(([k,pts],j)=>{const n=Math.max(pts.length-1,1);const d=pts.map((p,i)=>`${i?"L":"M"}${L+i/n*W},${y(p[1])}`).join("");
+ s+=`<path d="${d}" fill="none" stroke="${cols[j%2]}" stroke-width="2"/><circle cx="${L+W}" cy="${y(pts.at(-1)[1])}" r="3.5" fill="${cols[j%2]}"/>
+ <text x="${L+8+j*190}" y="${H+34}" fill="${cols[j%2]}" font-size="12">● ${esc(k)}: ${esc(pts.at(-1)[1])} (${esc(pts.at(-1)[0])})</text>`});return s+"</svg>"}
 async function mercado(){const M=D.mercado;$("#m").innerHTML=`<h2>Startups españolas: mayores rondas 2026</h2><div class="card">${barras(M.startups_espana||[],s=>s.importe_meur,s=>`${s.nombre} · ${s.importe_meur} M€ · ${s.sector}`)}
  <p class="mu">${esc(M.startups_espana_total?.texto)} ${link(M.startups_espana_total?.fuente)}</p><p class="mu">Todo de prensa secundaria (sin verificar con el informe original).</p></div>
- <h2>Datos en vivo desde tu PC</h2><div id="viv" class="mu">Descargando de Eurostat, INE y Google Trends…</div>
+ <h2>Datos en vivo desde tu PC <button class="p" id="rv" style="font-size:12px;padding:4px 10px">Recargar</button></h2><div id="viv" class="mu">Descargando de Eurostat, INE y Google Trends…</div>
  <h2>Pendiente</h2><ul>${(M.pendiente||[]).map(p=>`<li class="mu">${esc(p)}</li>`).join("")}</ul>`;
- V=V||await (await fetch("/api/vivo")).json();const b=[];
+ $("#rv").onclick=async()=>{V=null;mercado()};V=V||await (await fetch("/api/vivo"+(V===null?"?forzar=1":""))).json();const b=[];
  for(const [k,c] of Object.entries(V)){if(!c.ok){b.push(`<div class="card"><b>${esc(k)}</b><div class="warn">No se pudo descargar: ${esc(c.error)}. (Si ejecutas esto fuera de tu PC, la red puede estar bloqueada.)</div></div>`);continue}
   const d=c.dato;b.push(`<div class="card"><h3>${esc(d.titulo)}</h3>${d.series?linea(d.series):""}${d.items?`<ol>${d.items.map(i=>`<li>${esc(i.busqueda)} <span class="mu">${esc(i.trafico)}</span></li>`).join("")}</ol>`:""}
   ${d.aviso?`<div class="warn">${esc(d.aviso)}</div>`:""}<div class="mu">${link(d.fuente)} · bajado ${new Date(c.t*1000).toLocaleString("es-ES")}</div></div>`)}
