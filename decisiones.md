@@ -10,3 +10,4 @@
 - 2026-12-13 · Santi dice sí: se crea el área de **Nuevos negocios** (carpeta negocios/, agente en la nube los miércoles a las 18:00). Cartera inicial de 6 ideas sacadas del cerebro (N001–N006). Siguiente vacante: Finanzas personales.
 - 2026-12-13 · Copia fechada del código del Radar de Talentos en copias/ (sin config.json ni datos) como prueba de autoría (I0062).
 - 2026-12-13 · Ronda de domingo: bandeja vacía. Tareas de hoy: Variable del contrato, copia del Radar, decir sí a Nuevos negocios. La pregunta de marca personal pasa a «pregunta para ti» (sigue pendiente en santi.md). Revisión de vacantes: se propone Nuevos negocios; encargo a construcción.
+- 2026-12-13 · Santi dice SÍ a probar la newsletter (N006 pasa a «probando»). Esqueleto del número 0 en borradores/; evaluación el miércoles 16/12 por Nuevos negocios.
