@@ -8,3 +8,4 @@
 - 2026-12-13 · ~~Santi quiere ser conocido por descubrir talento~~ → corregido por Santi minutos después: **no** quiere centrarse en fichar ni en ser representante. La figura abarca todo: memoria, inquietudes y lecturas, finanzas, carrera, nuevos negocios y familia. Organigrama rehecho por áreas; vacante prioritaria: Nuevos negocios.
 - 2026-12-13 · Santi quiere que Santimarín SL sea un programa aparte, suyo y que funcione por internet. Pendiente de elegir cómo.
 - 2026-12-13 · Copia fechada del código del Radar de Talentos en copias/ (sin config.json ni datos) como prueba de autoría (I0062).
+- 2026-12-13 · Ronda de domingo: bandeja vacía. Tareas de hoy: Variable del contrato, copia del Radar, decir sí a Nuevos negocios. La pregunta de marca personal pasa a «pregunta para ti» (sigue pendiente en santi.md). Revisión de vacantes: se propone Nuevos negocios; encargo a construcción.
