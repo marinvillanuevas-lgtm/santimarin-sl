@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-13T11:11",
-  "donde": "nube",
+  "fecha": "2026-12-13T12:13",
+  "donde": "pc",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
@@ -27,7 +27,7 @@
       ],
       "enlaces_por_traducir": 0,
       "ideas_en_cerebro": 73,
-      "panel_encendido": null,
+      "panel_encendido": true,
       "avisos": [
         "Hay 5 entregas que Santi no ha abierto ni votado."
       ],
@@ -82,15 +82,14 @@
         "observacion": 19
       },
       "canales_youtube": 3996,
-      "canales_twitch": 80416,
+      "canales_twitch": 80532,
       "ultima_recogida_diaria": "2026-12-12 15:33",
       "semaforo": "verde",
       "ultima_foto_de_datos": "2026-12-12",
       "dias_sin_datos": 1,
       "panel_encendido": true,
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0,
-      "medido_en_el_pc": "2026-12-13T12:05"
+      "ordenes_hechas": 0
     },
     "suelo": {
       "semaforo": "verde",
@@ -100,8 +99,7 @@
       "panel_encendido": false,
       "avisos": [],
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0,
-      "medido_en_el_pc": "2026-12-13T12:05"
+      "ordenes_hechas": 0
     },
     "ocio": {
       "semaforo": "gris",
