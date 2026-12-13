@@ -95,6 +95,7 @@ def medir_estado() -> None:
     (BASE / "estado.json").write_text(json.dumps(est, ensure_ascii=False, indent=2), encoding="utf-8")
     jefe.hacer_sede(est)
     jefe.hacer_portada(est)
+    jefe.exportar(est)
     pc = {"fecha": est["fecha"], "departamentos": {k: est["departamentos"][k] for k in ("fichajes", "suelo")}}
     (ESPEJO / "estado_pc.json").write_text(json.dumps(pc, ensure_ascii=False, indent=2), encoding="utf-8")
 

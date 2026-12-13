@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Santimarín SL</title>
+<meta name="claude:search" content="Panel personal de una empresa de agentes de IA: tareas del día, parte del director, estado de cada área con semáforo, cartera de ideas de negocio, cerebro de ideas aprendidas con buscador, lecturas diarias y memoria. Se usa sobre todo desde el móvil, con pestañas abajo. Diseño en blanco, negro y bermellón, como la portada de un informe anual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f2eeec);--sub:light-dark(#5d5956,#a9a29e);--line:light-dark(#e6e2df,#2c2421);--red:#ff4a1c;--card:light-dark(#f6f4f2,#1c1512);--ok:light-dark(#1f8a4c,#4cc283);--warn:light-dark(#b37700,#f0b43c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,10vw,56px)}h2{font-size:clamp(28px,6vw,38px);margin-bottom:12px}h3{font-size:22px;margin:22px 0 8px}
+a{color:var(--red)}
+.band{padding:22px max(5vw,16px,env(safe-area-inset-left,0px)) 22px max(5vw,16px,env(safe-area-inset-right,0px));max-width:1000px;margin:0 auto}
+header.band{padding-top:max(22px,env(safe-area-inset-top,0px))}
+.meta{color:var(--sub);font-size:14px;margin-top:6px}
+.hero{background:var(--red);color:#fff;padding:22px max(5vw,16px);margin-top:8px}
+.hero h2{color:#fff}.hero ol{margin:0;padding-left:1.3em;font-size:17px}.hero li{margin:10px 0}.hero small{display:block;opacity:.85;font-size:14px}
+.card{background:var(--card);border-radius:14px;padding:16px;margin:12px 0}
+.row{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;background:#999;align-self:center}
+.verde{background:var(--ok)}.ambar{background:var(--warn)}.rojo{background:var(--red)}
+.sub{color:var(--sub);font-size:14px}
+.warn{color:var(--red);font-size:14px;margin:6px 0 0}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:4px 4px env(safe-area-inset-bottom,0px);z-index:5}
+nav a{flex:1;text-align:center;color:var(--sub);text-decoration:none;font-size:13px;padding:12px 2px;min-height:44px;font-weight:600}
+nav a[aria-current]{color:var(--red)}
+section[hidden]{display:none}
+.md p{margin:8px 0}.md ul,.md ol{padding-left:1.3em;margin:8px 0}.md li{margin:4px 0}.md blockquote{margin:10px 0;padding-left:12px;border-left:3px solid var(--red);color:var(--sub)}
+.md h3,.md h4{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800}.md h4{font-size:18px;margin:16px 0 6px}
+.md code{font-size:14px;background:var(--line);padding:1px 4px;border-radius:4px;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:6px 8px 6px 0;text-align:left;vertical-align:top}
+input,select{font:16px "Instrument Sans",sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px}
+input{width:100%}.filters{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-bottom:8px}
+details{border-top:1px solid var(--line);padding:12px 0}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+.bar{height:8px;background:var(--line);border-radius:4px;margin-top:6px}.bar i{display:block;height:100%;background:var(--red);border-radius:4px}
+.tag{display:inline-block;font-size:13px;padding:1px 8px;border-radius:99px;background:var(--line);margin-right:4px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+</style>
+</head>
+<body>
+<header class="band"><h1>Santimarín SL</h1><p class="meta" id="fecha">Cargando datos…</p></header>
+
+<section id="hoy">
+  <div class="hero"><h2>Te toca a ti</h2><ol id="tareas"><li>Cargando…</li></ol></div>
+  <div class="band"><div id="parte" class="md"></div></div>
+</section>
+
+<section id="areas" hidden><div class="band"><h2>Áreas</h2><div id="lista-areas"></div><h3>Por crear</h3><div id="vacantes"></div><h3>Tu bandeja</h3><div id="bandeja" class="card"></div></div></section>
+
+<section id="negocios" hidden><div class="band"><h2>Nuevos negocios</h2><div id="cartera"></div><h3>Informes</h3><div id="informes"></div><h3>Estudios a fondo</h3><div id="fichas"></div></div></section>
+
+<section id="cerebro" hidden><div class="band"><h2>Cerebro</h2>
+  <div class="filters"><input id="q" type="search" placeholder="Buscar en tus ideas" aria-label="Buscar en tus ideas"><select id="tema" aria-label="Tema"><option value="">Todos</option></select></div>
+  <p class="sub" id="cuenta"></p><div id="ideas"></div></div></section>
+
+<section id="lecturas" hidden><div class="band"><h2>Lecturas</h2><div id="entregas"></div><h3>Borradores para ti</h3><div id="borradores"></div></div></section>
+
+<section id="memoria" hidden><div class="band"><h2>Memoria</h2>
+  <details><summary>Plan hacia los 100k</summary><div id="plan" class="md"></div></details>
+  <details><summary>Partes anteriores</summary><div id="partes"></div></details>
+  <details><summary>Decisiones</summary><div id="decisiones" class="md"></div></details>
+  <details><summary>ADN de la empresa</summary><div id="adn" class="md"></div></details>
+  <details><summary>Lo que Claude recuerda de ti</summary><div id="recuerdos"></div></details>
+</div></section>
+
+<nav aria-label="Secciones">
+  <a href="#hoy">Hoy</a><a href="#areas">Áreas</a><a href="#negocios">Negocios</a><a href="#cerebro">Cerebro</a><a href="#lecturas">Lecturas</a><a href="#memoria">Memoria</a>
+</nav>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = String(text); if (cls) e.className = cls; return e; };
+const vistas = ["hoy","areas","negocios","cerebro","lecturas","memoria"];
+
+function inline(parent, text) {
+  const re = /(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\([^)\s]+\))/g;
+  let last = 0, m;
+  while ((m = re.exec(text))) {
+    if (m.index > last) parent.append(text.slice(last, m.index));
+    const t = m[0];
+    if (t.startsWith("**")) parent.append(el("b", t.slice(2, -2)));
+    else if (t.startsWith("`")) parent.append(el("code", t.slice(1, -1)));
+    else {
+      const mm = t.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+      if (mm && mm[2].startsWith("https://")) { const a = el("a", mm[1]); a.href = mm[2]; a.target = "_blank"; a.rel = "noopener"; parent.append(a); }
+      else parent.append(mm ? mm[1] : t);
+    }
+    last = re.lastIndex;
+  }
+  if (last < text.length) parent.append(text.slice(last));
+}
+
+function md(text, root) {
+  root.textContent = "";
+  text = (text || "").replace(/^---\n[\s\S]*?\n---\n/, "");
+  const lines = text.split(/\r?\n/);
+  let list = null, table = null;
+  const close = () => { list = null; table = null; };
+  for (const raw of lines) {
+    const l = raw.trimEnd();
+    if (!l.trim()) { close(); continue; }
+    if (/^\s*\|/.test(l)) {
+      if (/^\s*\|[\s:|-]+\|\s*$/.test(l)) continue;
+      if (!table) { const w = el("div", null, "scroll"); table = el("table"); w.append(table); root.append(w); list = null; }
+      const tr = el("tr");
+      l.trim().replace(/^\||\|$/g, "").split("|").forEach(c => { const td = el(table.rows.length ? "td" : "th"); inline(td, c.trim()); tr.append(td); });
+      table.append(tr); continue;
+    }
+    table = null;
+    let m;
+    if ((m = l.match(/^(#{1,4})\s+(.*)/))) { close(); const h = el(m[1].length <= 2 ? "h3" : "h4"); inline(h, m[2]); root.append(h); continue; }
+    if ((m = l.match(/^\s*(?:[-*]|\d+\.)\s+(.*)/))) {
+      const ord = /^\s*\d+\./.test(l);
+      if (!list || list.tagName !== (ord ? "OL" : "UL")) { list = el(ord ? "ol" : "ul"); root.append(list); }
+      const li = el("li"); inline(li, m[1].replace(/^\[( |x)\]\s*/i, (s, x) => x.trim() ? "✓ " : "")); list.append(li); continue;
+    }
+    list = null;
+    if (l.startsWith(">")) { const q = el("blockquote"); inline(q, l.replace(/^>\s?/, "")); root.append(q); continue; }
+    if (/^-{3,}$/.test(l.trim())) continue;
+    const p = el("p"); inline(p, l); root.append(p);
+  }
+  return root;
+}
+
+function plegable(titulo, texto, abierto) {
+  const d = el("details"); if (abierto) d.open = true;
+  d.append(el("summary", titulo));
+  const c = el("div", null, "md"); d.append(c);
+  let hecho = false;
+  const pintar = () => { if (!hecho) { md(texto, c); hecho = true; } };
+  if (abierto) pintar(); else d.addEventListener("toggle", pintar);
+  return d;
+}
+
+function fechaBonita(s) {
+  if (!s) return "";
+  const [d, h] = s.split("T");
+  const [y, mo, da] = d.split("-").map(Number);
+  const f = new Date(y, mo - 1, da).toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" });
+  return h ? `${f}, ${h}` : f;
+}
+
+function pintar(D) {
+  const E = D.estado || {};
+  $("fecha").textContent = `Actualizado el ${fechaBonita(D.generado)}`;
+
+  const tareas = $("tareas"); tareas.textContent = "";
+  const pend = E.para_santi || [];
+  if (!pend.length) tareas.append(el("li", "Nada pendiente. Buen trabajo."));
+  pend.forEach(t => { const li = el("li"); const m = t.match(/^(\d{4}-\d{2}-\d{2}) · (.*)$/); li.append(m ? m[2] : t); if (m) li.append(el("small", `Desde el ${fechaBonita(m[1])}`)); tareas.append(li); });
+  if (D.partes && D.partes[0]) md(D.partes[0].texto, $("parte")); else $("parte").textContent = "Aún no hay parte.";
+
+  const deps = (D.organigrama.departamentos || []);
+  const la = $("lista-areas"); la.textContent = "";
+  deps.forEach(dep => {
+    const s = (E.departamentos || {})[dep.id] || {};
+    const c = el("div", null, "card");
+    const r = el("div", null, "row"); r.append(el("span", null, "dot " + (s.semaforo || "")), el("b", dep.nombre)); c.append(r);
+    c.append(el("div", dep.agente, "sub"));
+    (s.avisos || []).forEach(a => c.append(el("p", a, "warn")));
+    (s.ordenes_pendientes || []).forEach(o => c.append(el("p", "Orden pendiente: " + o.replace(/^\d{4}-\d{2}-\d{2} · /, ""), "sub")));
+    la.append(c);
+  });
+  const vac = $("vacantes"); vac.textContent = "";
+  (D.organigrama.vacantes || []).sort((a, b) => a.prioridad - b.prioridad).forEach(v => { const c = el("div", null, "card"); c.append(el("b", v.nombre), el("p", v.para_que), el("div", "Falta: " + v.depende_de, "sub")); vac.append(c); });
+  const bj = $("bandeja"); bj.textContent = "";
+  const b = E.bandeja || [];
+  bj.append(el("p", b.length ? b.join(" · ") : "Vacía. Para pedir algo, escribe una línea en bandeja.md (desde GitHub o tu PC)."));
+
+  const car = $("cartera"); car.textContent = "";
+  (D.negocios.cartera || []).slice().sort((a, b) => (b.puntuacion || 0) - (a.puntuacion || 0)).forEach(n => {
+    const c = el("div", null, "card");
+    const r = el("div", null, "row"); r.append(el("b", `${n.nombre}`), el("span", (n.estado || "").replace("_", " "), "tag")); c.append(r);
+    if (typeof n.puntuacion === "number") { c.append(el("div", `Puntuación ${n.puntuacion} de 100`, "sub")); const bar = el("div", null, "bar"); const i = el("i"); i.style.width = Math.max(0, Math.min(100, n.puntuacion)) + "%"; bar.append(i); c.append(bar); }
+    c.append(el("p", n.que_es));
+    c.append(el("div", "Siguiente paso: " + (n.primer_paso || "—"), "sub"));
+    car.append(c);
+  });
+  const inf = $("informes"); inf.textContent = "";
+  (D.negocios.informes || []).forEach((x, k) => inf.append(plegable(fechaBonita(x.nombre), x.texto, k === 0)));
+  if (!(D.negocios.informes || []).length) inf.append(el("p", "El primer informe llega el miércoles.", "sub"));
+  const fi = $("fichas"); fi.textContent = "";
+  (D.negocios.fichas || []).forEach(x => { const t = (x.texto.match(/^#\s+(.*)/m) || [, x.nombre])[1]; fi.append(plegable(t, x.texto)); });
+
+  const temas = [...new Set((D.ideas || []).map(i => i.tema).filter(Boolean))].sort();
+  const sel = $("tema"); temas.forEach(t => { const o = el("option", t); o.value = t; sel.append(o); });
+  const ideas = (D.ideas || []).slice().reverse();
+  const filtrar = () => {
+    const q = $("q").value.toLowerCase().trim(), t = sel.value;
+    const box = $("ideas"); box.textContent = "";
+    const hit = ideas.filter(i => (!t || i.tema === t) && (!q || [i.idea, i.detalle, i.fuente, (i.etiquetas || []).join(" ")].join(" ").toLowerCase().includes(q)));
+    $("cuenta").textContent = `${hit.length} de ${ideas.length} ideas`;
+    hit.slice(0, 150).forEach(i => {
+      const c = el("div", null, "card");
+      const m = i.marca || {};
+      const r = el("div", null, "row");
+      r.append(el("b", (m.estrella ? "★ " : "") + i.idea));
+      c.append(r);
+      if (m.aplicada || m.hecha) c.append(el("span", "Aplicada", "tag"));
+      if (i.detalle) c.append(el("p", i.detalle));
+      const s = el("div", null, "sub"); s.append(`${i.id} · ${i.tema || ""} · `);
+      if (i.enlace && String(i.enlace).startsWith("https://")) { const a = el("a", i.fuente || "fuente"); a.href = i.enlace; a.target = "_blank"; a.rel = "noopener"; s.append(a); } else s.append(i.fuente || "");
+      c.append(s); box.append(c);
+    });
+  };
+  $("q").addEventListener("input", filtrar); sel.addEventListener("change", filtrar); filtrar();
+
+  const en = $("entregas"); en.textContent = "";
+  (D.entregas || []).forEach((x, k) => en.append(plegable("Entrega del " + fechaBonita(x.nombre), x.texto, k === 0)));
+  const bo = $("borradores"); bo.textContent = "";
+  (D.borradores || []).forEach(x => { const t = (x.texto.match(/^#\s+(.*)/m) || [, x.nombre])[1]; bo.append(plegable(t, x.texto)); });
+  if (!(D.borradores || []).length) bo.append(el("p", "No hay borradores.", "sub"));
+
+  md(D.plan, $("plan")); md(D.decisiones, $("decisiones")); md(D.adn, $("adn"));
+  const pa = $("partes"); pa.textContent = ""; (D.partes || []).forEach(x => pa.append(plegable(fechaBonita(x.nombre), x.texto)));
+  const re = $("recuerdos"); re.textContent = ""; (D.memoria || []).filter(x => x.nombre !== "MEMORY").forEach(x => { const t = (x.texto.match(/^description:\s*"?(.*?)"?\s*$/m) || [, x.nombre])[1]; re.append(plegable(t, x.texto)); });
+}
+
+function ir() {
+  const v = vistas.includes(location.hash.slice(1)) ? location.hash.slice(1) : "hoy";
+  vistas.forEach(n => { $(n).hidden = n !== v; });
+  document.querySelectorAll("nav a").forEach(a => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + v));
+  window.scrollTo(0, 0);
+}
+addEventListener("hashchange", ir); ir();
+
+fetch("datos.json", { cache: "no-store" })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(pintar)
+  .catch(() => { $("fecha").textContent = "No he podido cargar los datos. Prueba a recargar la página."; $("tareas").textContent = ""; });
+}
+</script>
+</body>
+</html>

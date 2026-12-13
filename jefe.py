@@ -474,6 +474,49 @@ def hacer_portada(est: dict) -> Path:
     return destino
 
 
+def exportar(est: dict) -> Path:
+    """movil/datos.json: todo lo que enseña la página del móvil (sede, áreas, negocios, cerebro y memoria)."""
+    rc = RAIZ / "radar-conocimiento"
+    def cargar(p: Path, defecto):
+        try:
+            return json.loads(leer(p) or "null") or defecto
+        except json.JSONDecodeError:
+            return defecto
+    marcas = cargar(rc / "ideas_marcas.json", {})
+    ideas = []
+    for i in cargar(rc / "ideas.json", []):
+        m = marcas.get(i.get("id"), {}) if isinstance(marcas, dict) else {}
+        ideas.append({k: i.get(k) for k in ("id", "fecha", "idea", "detalle", "tema", "fuente", "enlace", "etiquetas", "accionable")}
+                     | {"marca": m if isinstance(m, (dict, str)) else None})
+    def mds(carpeta: Path, n: int) -> list[dict]:
+        fs = sorted(carpeta.glob("*.md"))[-n:]
+        return [{"nombre": f.stem, "texto": leer(f)} for f in reversed(fs)]
+    org = cargar(BASE / "organigrama.json", {})
+    datos = {
+        "generado": dt.datetime.now().isoformat(timespec="minutes"),
+        "estado": est,
+        "organigrama": org,
+        "partes": mds(BASE / "partes", 14),
+        "decisiones": leer(BASE / "decisiones.md"),
+        "adn": leer(BASE / "ADN.md"),
+        "plan": leer(rc / "plan.md"),
+        "negocios": {
+            "cartera": cargar(BASE / "negocios" / "cartera.json", {}).get("ideas", []),
+            "informes": mds(BASE / "negocios" / "informes", 6),
+            "fichas": mds(BASE / "negocios" / "fichas", 20),
+        },
+        "borradores": mds(BASE / "borradores", 10),
+        "entregas": mds(rc / "entregas", 10),
+        "ideas": ideas,
+        "memoria": mds(ESPEJO / "memoria-claude" if NUBE or not (Path.home() / ".claude").exists() else
+                       Path.home() / ".claude" / "projects" / "C--Users-santy-CLAUDE" / "memory", 40),
+    }
+    destino = BASE / "movil" / "datos.json"
+    destino.parent.mkdir(exist_ok=True)
+    destino.write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return destino
+
+
 def main(argv: list[str]) -> None:
     cmd = argv[1] if len(argv) > 1 else "estado"
     if cmd == "estado":
@@ -481,6 +524,7 @@ def main(argv: list[str]) -> None:
         (BASE / "estado.json").write_text(json.dumps(est, ensure_ascii=False, indent=2), encoding="utf-8")
         hacer_sede(est)
         hacer_portada(est)
+        exportar(est)
         print(json.dumps(est, ensure_ascii=False, indent=2))
     elif cmd == "sede":
         est = json.loads(leer(BASE / "estado.json") or "null") or calcular_estado()
