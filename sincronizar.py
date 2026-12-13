@@ -46,23 +46,38 @@ def log(msg: str) -> None:
         f.write(linea + "\n")
 
 
-def git(*args: str, ok_si_falla: bool = False) -> subprocess.CompletedProcess:
-    r = subprocess.run([GIT, *args], cwd=BASE, capture_output=True, text=True, encoding="utf-8", errors="replace")
+CONOCIMIENTO = RAIZ / "radar-conocimiento"  # segundo repositorio (radar-conocimiento en GitHub)
+
+
+def git(*args: str, ok_si_falla: bool = False, cwd: Path = BASE) -> subprocess.CompletedProcess:
+    r = subprocess.run([GIT, *args], cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode != 0 and not ok_si_falla:
-        raise RuntimeError(f"git {' '.join(args)}: {r.stderr.strip() or r.stdout.strip()}")
+        raise RuntimeError(f"git {' '.join(args)} ({cwd.name}): {r.stderr.strip() or r.stdout.strip()}")
     return r
 
 
-def guardar_cambios(mensaje: str) -> None:
-    git("add", "-A")
-    if git("diff", "--cached", "--quiet", ok_si_falla=True).returncode != 0:
-        git("commit", "-m", mensaje)
+def guardar_cambios(mensaje: str, cwd: Path = BASE) -> None:
+    git("add", "-A", cwd=cwd)
+    if git("diff", "--cached", "--quiet", ok_si_falla=True, cwd=cwd).returncode != 0:
+        git("commit", "-m", mensaje, cwd=cwd)
 
 
-def bajar() -> None:
+def bajar(cwd: Path = BASE) -> None:
     # -X theirs: si choca algo, gana la versión del PC que se está reaplicando
     # (en la práctica solo chocan estado.json y README.md, que se regeneran igualmente).
-    git("pull", "--rebase", "-X", "theirs", "origin", "main")
+    git("pull", "--rebase", "-X", "theirs", "origin", "main", cwd=cwd)
+
+
+def sincronizar_conocimiento() -> None:
+    """El Radar de Conocimiento vive en su propio repositorio: el agente diario escribe en la nube
+    y el panel del PC (votos, marcas) escribe aquí. Se suben y bajan los cambios de los dos lados."""
+    if not (CONOCIMIENTO / ".git").exists() or not git("remote", ok_si_falla=True, cwd=CONOCIMIENTO).stdout.strip():
+        return
+    guardar_cambios("PC: cambios del panel de Conocimiento", CONOCIMIENTO)
+    bajar(CONOCIMIENTO)
+    subprocess.run([sys.executable, "indice.py"], cwd=CONOCIMIENTO, capture_output=True)
+    guardar_cambios("PC: índice", CONOCIMIENTO)
+    git("push", "origin", "HEAD:main", cwd=CONOCIMIENTO)
 
 
 def copiar_espejo() -> None:
@@ -104,6 +119,10 @@ def main() -> None:
     subir = "--sin-subir" not in sys.argv
     try:
         if subir:
+            try:
+                sincronizar_conocimiento()
+            except Exception as e:  # que un fallo aquí no pare la empresa
+                log(f"AVISO Conocimiento: {e}")
             guardar_cambios("PC: cambios de los agentes locales")
             bajar()
         copiar_espejo()

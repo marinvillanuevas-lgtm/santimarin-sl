@@ -20,11 +20,17 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 RAIZ = BASE.parent
 ESPEJO = BASE / "espejo"
-# En la nube no existen las carpetas de los otros departamentos: se lee la copia
-# que sube el PC (sincronizar.py) a espejo/, con la misma estructura de carpetas.
-NUBE = not (RAIZ / "radar-conocimiento").exists()
+# En la nube no existen las carpetas del PC: se lee la copia que sube el PC
+# (sincronizar.py) a espejo/, con la misma estructura de carpetas. El Radar de
+# Conocimiento tiene su propio repositorio: si está clonado al lado, se usa ese (más fresco).
+NUBE = not (RAIZ / "radar-talentos").exists()
+RC = RAIZ / "radar-conocimiento"
 if NUBE:
     RAIZ = ESPEJO
+    if not (RC / "ideas.json").exists():
+        candidatos = [p.parent for p in BASE.parent.parent.glob("*/radar-conocimiento/ideas.json")] + \
+                     [p.parent for p in BASE.parent.glob("*/ideas.json") if p.parent.name == "radar-conocimiento"]
+        RC = candidatos[0] if candidatos else ESPEJO / "radar-conocimiento"
 HOY = dt.date.today()
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -48,12 +54,20 @@ def dias_desde(fecha) -> int | None:
 
 def mtime(p: Path):
     if NUBE:
-        # git no conserva las fechas de los archivos: las apunta el PC en espejo/fechas.json
+        # git no conserva las fechas de los archivos: las de espejo/ las apunta el PC en
+        # espejo/fechas.json; las de un repositorio clonado salen de su último commit.
         try:
             fechas = json.loads(leer(ESPEJO / "fechas.json") or "{}")
             v = fechas.get(p.relative_to(ESPEJO).as_posix())
             return dt.datetime.fromisoformat(v) if v else None
         except ValueError:
+            pass
+        try:
+            import subprocess
+            r = subprocess.run(["git", "log", "-1", "--format=%cI", "--", p.name], cwd=p.parent,
+                               capture_output=True, text=True, timeout=20)
+            return dt.datetime.fromisoformat(r.stdout.strip()).replace(tzinfo=None) if r.stdout.strip() else None
+        except Exception:
             return None
     try:
         return dt.datetime.fromtimestamp(p.stat().st_mtime)
@@ -120,7 +134,7 @@ def dar_orden(depto: str, texto: str) -> None:
 # ---------------------------------------------------------------- estado por departamento
 
 def estado_conocimiento() -> dict:
-    d = RAIZ / "radar-conocimiento"
+    d = RC
     fechas = sorted(
         dt.date.fromisoformat(p.stem) for p in (d / "entregas").glob("*.md") if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.stem)
     )
@@ -159,7 +173,7 @@ def estado_conocimiento() -> dict:
 
 
 def estado_estrategia() -> dict:
-    d = RAIZ / "radar-conocimiento"
+    d = RC
     plan = leer(d / "plan.md")
     m = re.search(r"^Actualizado:\s*(.+?)(?:·|$)", plan, re.M)
     mod = mtime(d / "plan.md")
@@ -240,7 +254,7 @@ def estado_memoria() -> dict:
     partes = sorted((BASE / "partes").glob("*.md"))
     decisiones = [l for l in leer(BASE / "decisiones.md").splitlines() if l.startswith("- ")]
     try:
-        n_ideas = len(json.loads(leer(RAIZ / "radar-conocimiento" / "ideas.json") or "[]"))
+        n_ideas = len(json.loads(leer(RC / "ideas.json") or "[]"))
     except json.JSONDecodeError:
         n_ideas = None
     ultimo = dt.date.fromisoformat(partes[-1].stem) if partes else None
@@ -476,7 +490,7 @@ def hacer_portada(est: dict) -> Path:
 
 def exportar(est: dict) -> Path:
     """movil/datos.json: todo lo que enseña la página del móvil (sede, áreas, negocios, cerebro y memoria)."""
-    rc = RAIZ / "radar-conocimiento"
+    rc = RC
     def cargar(p: Path, defecto):
         try:
             return json.loads(leer(p) or "null") or defecto
@@ -507,6 +521,8 @@ def exportar(est: dict) -> Path:
         },
         "borradores": mds(BASE / "borradores", 10),
         "entregas": mds(rc / "entregas", 10),
+        "biblioteca": [x | {"tipo": sub} for sub in ("podcasts", "articulos", "papers")
+                       for x in mds(rc / "biblioteca" / sub, 30)],
         "ideas": ideas,
         "memoria": mds(ESPEJO / "memoria-claude" if NUBE or not (Path.home() / ".claude").exists() else
                        Path.home() / ".claude" / "projects" / "C--Users-santy-CLAUDE" / "memory", 40),

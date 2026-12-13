@@ -60,7 +60,7 @@ summary{cursor:pointer;font-weight:600;min-height:28px}
   <div class="filters"><input id="q" type="search" placeholder="Buscar en tus ideas" aria-label="Buscar en tus ideas"><select id="tema" aria-label="Tema"><option value="">Todos</option></select></div>
   <p class="sub" id="cuenta"></p><div id="ideas"></div></div></section>
 
-<section id="lecturas" hidden><div class="band"><h2>Lecturas</h2><div id="entregas"></div><h3>Borradores para ti</h3><div id="borradores"></div></div></section>
+<section id="lecturas" hidden><div class="band"><h2>Lecturas</h2><div id="entregas"></div><h3>Biblioteca</h3><div id="biblio"></div><h3>Borradores para ti</h3><div id="borradores"></div></div></section>
 
 <section id="memoria" hidden><div class="band"><h2>Memoria</h2>
   <details><summary>Plan hacia los 100k</summary><div id="plan" class="md"></div></details>
@@ -215,6 +215,10 @@ function pintar(D) {
 
   const en = $("entregas"); en.textContent = "";
   (D.entregas || []).forEach((x, k) => en.append(plegable("Entrega del " + fechaBonita(x.nombre), x.texto, k === 0)));
+  const bi = $("biblio"); bi.textContent = "";
+  const tipos = { podcasts: "Pódcast", articulos: "Artículo", papers: "Paper" };
+  (D.biblioteca || []).sort((a, b) => b.nombre.localeCompare(a.nombre)).forEach(x => { const t = (x.texto.match(/^#\s+(.*)/m) || [, x.nombre])[1]; bi.append(plegable(`${tipos[x.tipo] || ""} · ${t}`, x.texto)); });
+  if (!(D.biblioteca || []).length) bi.append(el("p", "Aún no hay traducciones.", "sub"));
   const bo = $("borradores"); bo.textContent = "";
   (D.borradores || []).forEach(x => { const t = (x.texto.match(/^#\s+(.*)/m) || [, x.nombre])[1]; bo.append(plegable(t, x.texto)); });
   if (!(D.borradores || []).length) bo.append(el("p", "No hay borradores.", "sub"));
