@@ -55,3 +55,6 @@ Descarta sin piedad lo que no pase de 50. Prefiere **modelos copiables a España
 
 ## Al terminar
 Ejecuta `python3 jefe.py estado`, y luego haz commit y push **directamente a `main`** con el mensaje `Ojeador: ronda AAAA-MM-DD`. Si el push falla, `git pull --rebase origin main` y reintenta. Termina con un resumen de 3 líneas.
+
+## Datos para el Centro de mando (`oportunidades/mercado.json`)
+Además del informe, actualiza `oportunidades/mercado.json` (lo muestra `centro.py`): lunes → `startups_espana`, `estados_unidos`, `china`; miércoles → `indices_consumo`, `tendencias_busqueda`; viernes → resumen de M&A. Cada dato con `fuente` (enlace) y `verificado` (false si viene de prensa secundaria). Si no hay dato fiable, déjalo vacío: nunca inventes cifras ni probabilidades.

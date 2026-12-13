@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Centro de mando · Santimarín SL</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#161a22;--mu:#667085;--bd:#e3e6ec;--ac:#2f5bea;--ok:#1a9d5b;--am:#e0a100;--ro:#d6402f}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1218;--card:#181c25;--tx:#e8ebf2;--mu:#98a2b3;--bd:#2a303c;--ac:#6b8cff}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+header{display:flex;gap:16px;align-items:center;padding:12px 20px;border-bottom:1px solid var(--bd);background:var(--card);position:sticky;top:0;z-index:5;flex-wrap:wrap}
+h1{font-size:17px;margin:0 12px 0 0}nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{border:0;background:none;color:var(--mu);padding:8px 12px;border-radius:8px;font:inherit;cursor:pointer}
+nav button.on{background:var(--ac);color:#fff}main{max-width:1200px;margin:0 auto;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 16px}
+.card.click{cursor:pointer}.card.click:hover{border-color:var(--ac)}
+h2{font-size:16px;margin:24px 0 10px}h3{font-size:15px;margin:0 0 4px}.mu{color:var(--mu);font-size:13px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--mu)}
+.verde{background:var(--ok)}.ambar{background:var(--am)}.rojo{background:var(--ro)}
+table{width:100%;border-collapse:collapse}td,th{padding:8px 6px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top;font-size:14px}
+.bar{height:8px;border-radius:4px;background:var(--bd);min-width:80px}.bar i{display:block;height:100%;border-radius:4px;background:var(--ac)}
+.tag{font-size:12px;padding:2px 8px;border-radius:99px;background:var(--bd);color:var(--mu)}
+#drawer{position:fixed;top:0;right:0;width:min(640px,100%);height:100%;background:var(--card);border-left:1px solid var(--bd);padding:20px;overflow:auto;transform:translateX(100%);transition:.2s;z-index:10}
+#drawer.on{transform:none}pre{white-space:pre-wrap;font:13px/1.5 ui-monospace,monospace;background:var(--bg);padding:12px;border-radius:8px;max-height:45vh;overflow:auto}
+textarea,select,button.p{font:inherit;padding:8px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+button.p{background:var(--ac);color:#fff;border:0;cursor:pointer}a{color:var(--ac)}
+.warn{border-left:3px solid var(--am);padding:6px 10px;background:var(--bg);margin:8px 0;font-size:13px}
+</style></head><body>
+<header><h1>Centro de mando · Santimarín SL</h1><nav id="nav"></nav><span class="mu" id="fecha" style="margin-left:auto"></span></header>
+<main id="m">Cargando…</main>
+<aside id="drawer"></aside>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const link=u=>/^https?:\/\//.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">fuente</a>`:"";
+let D,V,tab="resumen";
+const TABS=[["resumen","Resumen"],["agentes","Agentes"],["oportunidades","Oportunidades"],["mercado","Mercado y datos"],["mundo","EE. UU. y China"],["cartera","Nuevos negocios"]];
+$("#nav").innerHTML=TABS.map(([k,n])=>`<button data-k="${k}">${n}</button>`).join("");
+$("#nav").onclick=e=>{if(e.target.dataset.k){tab=e.target.dataset.k;draw()}};
+async function init(){D=await (await fetch("/api/resumen")).json();$("#fecha").textContent="Estado: "+(D.fecha||"sin datos (ejecuta python jefe.py estado)");draw()}
+function draw(){document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.k===tab));
+ ({resumen,agentes,oportunidades,mercado,mundo,cartera})[tab]()}
+const sem=s=>`<span class="dot ${esc(s)}"></span>`;
+function resumen(){const o=[...D.oportunidades].sort((a,b)=>b.puntuacion-a.puntuacion).slice(0,3);
+ $("#m").innerHTML=`<h2>Para Santi (máx. 5 tareas)</h2><div class="card"><ol>${D.para_santi.map(t=>`<li>${esc(t)}</li>`).join("")||"<li>Nada pendiente.</li>"}</ol></div>
+ <h2>Agentes</h2><div class="grid">${D.departamentos.map(card).join("")}</div>
+ <h2>Las 3 mejores oportunidades ahora</h2><div class="grid">${o.map(oc).join("")||'<p class="mu">Aún no hay oportunidades.</p>'}</div>`;bind()}
+const card=d=>`<div class="card click" data-a="${esc(d.id)}"><h3>${sem(d.semaforo)}${esc(d.nombre)}</h3><div class="mu">${esc(d.agente)}</div>
+ <div class="mu">${d.ordenes_pendientes.length} órdenes pendientes · ${d.avisos.length} avisos</div>${d.avisos.slice(0,1).map(a=>`<div class="warn">${esc(a)}</div>`).join("")}</div>`;
+const oc=o=>`<div class="card"><h3>${esc(o.id)} · ${esc(o.nombre)}</h3><div class="bar"><i style="width:${+o.puntuacion||0}%"></i></div><div class="mu">${esc(o.puntuacion)}/100 · ${esc(o.tipo)} · ${esc(o.estado)}</div></div>`;
+function bind(){document.querySelectorAll("[data-a]").forEach(c=>c.onclick=()=>abrir(c.dataset.a))}
+function agentes(){$("#m").innerHTML=`<div class="grid">${D.departamentos.map(card).join("")}</div>`;bind()}
+async function abrir(id){const d=D.departamentos.find(x=>x.id===id);const x=await (await fetch("/api/agente/"+id)).json();
+ const dr=$("#drawer");dr.classList.add("on");
+ dr.innerHTML=`<button class="p" onclick="$('#drawer').classList.remove('on')">Cerrar</button><h2>${sem(d.semaforo)}${esc(d.nombre)}</h2><div class="mu">${esc(d.agente)} · ${esc(d.tipo)}</div>
+ <p>${esc(d.como_trabaja)}</p>${d.panel?`<p><a href="${esc(d.panel)}" target="_blank">Abrir su panel propio</a> <span class="mu">(solo en tu PC)</span></p>`:""}
+ ${d.avisos.map(a=>`<div class="warn">${esc(a)}</div>`).join("")}
+ <h3>Estado</h3><pre>${esc(JSON.stringify(Object.fromEntries(Object.entries(d.estado).filter(([k])=>k!="avisos")),null,1))}</pre>
+ <h3>Órdenes</h3><pre>${esc(x.ordenes)||"Sin órdenes."}</pre>
+ <h3>Dale una orden</h3><textarea id="ot" rows="3" style="width:100%" placeholder="Qué quieres que haga (queda en ordenes/${esc(id)}.md; el agente la lee en su próxima ronda)"></textarea>
+ <p><button class="p" id="ob">Guardar orden</button> <span id="om" class="mu"></span></p>
+ ${x.informe?`<h3>Último informe · ${esc(x.informe_nombre)}</h3><pre>${esc(x.informe)}</pre>`:""}`;
+ $("#ob").onclick=async()=>{const r=await fetch("/api/orden",{method:"POST",body:JSON.stringify({area:id,texto:$("#ot").value})});$("#om").textContent=(await r.json()).ok?"Guardada. Haz commit y push para que la nube la vea.":"No se pudo guardar."}}
+function oportunidades(){const L=[...D.oportunidades].sort((a,b)=>b.puntuacion-a.puntuacion);
+ $("#m").innerHTML=`<div class="warn">Las puntuaciones son <b>criterio del Ojeador</b> (5 criterios de 0 a 20), no probabilidades de éxito. No hay datos para calcular probabilidades reales de un negocio concreto; lo que sí puedes ver es qué parte de cada cifra tiene fuente.</div>
+ <table><tr><th>Id</th><th>Oportunidad</th><th>Tipo</th><th>Puntos</th><th>Capital</th><th>Estado</th></tr>${L.map((o,i)=>`<tr data-i="${i}" style="cursor:pointer"><td>${esc(o.id)}</td><td><b>${esc(o.nombre)}</b></td><td><span class="tag">${esc(o.tipo)}</span></td>
+ <td><div class="bar"><i style="width:${+o.puntuacion||0}%"></i></div>${esc(o.puntuacion)}</td><td class="mu">${esc(o.capital_estimado)}</td><td>${esc(o.estado)}</td></tr>`).join("")}</table>`;
+ document.querySelectorAll("tr[data-i]").forEach(r=>r.onclick=()=>{const o=L[r.dataset.i];const dr=$("#drawer");dr.classList.add("on");
+ dr.innerHTML=`<button class="p" onclick="$('#drawer').classList.remove('on')">Cerrar</button><h2>${esc(o.id)} · ${esc(o.nombre)}</h2><p>${esc(o.que_es)}</p>
+ ${[["Por qué nosotros","por_que_nosotros"],["Cómo se gana","como_se_gana"],["Riesgos","riesgos"],["Primer paso (0 €)","primer_paso"]].map(([t,k])=>`<h3>${t}</h3><p>${esc(o[k])}</p>`).join("")}
+ <h3>Fuentes</h3><ul>${(o.de_donde||[]).map(u=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join("")}</ul>`})}
+function barras(items,val,lab){const mx=Math.max(...items.map(val),1);return items.map(i=>`<div style="margin:6px 0"><div>${esc(lab(i))}</div><div class="bar"><i style="width:${val(i)/mx*100}%"></i></div></div>`).join("")}
+function linea(series){const cols=["var(--ac)","var(--am)"];const all=Object.values(series).flat().map(p=>p[1]);if(!all.length)return"";
+ const mn=Math.min(...all),mx=Math.max(...all),W=560,H=160;let s=`<svg viewBox="0 0 ${W} ${H+20}" width="100%">`;
+ Object.entries(series).forEach(([k,pts],j)=>{const d=pts.map((p,i)=>`${i?"L":"M"}${i/(Math.max(pts.length-1,1))*W},${H-(p[1]-mn)/((mx-mn)||1)*H}`).join("");
+ s+=`<path d="${d}" fill="none" stroke="${cols[j%2]}" stroke-width="2"/><text x="4" y="${14+j*14}" fill="${cols[j%2]}" font-size="12">${esc(k)}: ${esc(pts.at(-1)?.[0])} = ${esc(pts.at(-1)?.[1])}</text>`});return s+"</svg>"}
+async function mercado(){const M=D.mercado;$("#m").innerHTML=`<h2>Startups españolas: mayores rondas 2026</h2><div class="card">${barras(M.startups_espana||[],s=>s.importe_meur,s=>`${s.nombre} · ${s.importe_meur} M€ · ${s.sector}`)}
+ <p class="mu">${esc(M.startups_espana_total?.texto)} ${link(M.startups_espana_total?.fuente)}</p><p class="mu">Todo de prensa secundaria (sin verificar con el informe original).</p></div>
+ <h2>Datos en vivo desde tu PC</h2><div id="viv" class="mu">Descargando de Eurostat, INE y Google Trends…</div>
+ <h2>Pendiente</h2><ul>${(M.pendiente||[]).map(p=>`<li class="mu">${esc(p)}</li>`).join("")}</ul>`;
+ V=V||await (await fetch("/api/vivo")).json();const b=[];
+ for(const [k,c] of Object.entries(V)){if(!c.ok){b.push(`<div class="card"><b>${esc(k)}</b><div class="warn">No se pudo descargar: ${esc(c.error)}. (Si ejecutas esto fuera de tu PC, la red puede estar bloqueada.)</div></div>`);continue}
+  const d=c.dato;b.push(`<div class="card"><h3>${esc(d.titulo)}</h3>${d.series?linea(d.series):""}${d.items?`<ol>${d.items.map(i=>`<li>${esc(i.busqueda)} <span class="mu">${esc(i.trafico)}</span></li>`).join("")}</ol>`:""}
+  ${d.aviso?`<div class="warn">${esc(d.aviso)}</div>`:""}<div class="mu">${link(d.fuente)} · bajado ${new Date(c.t*1000).toLocaleString("es-ES")}</div></div>`)}
+ const v=$("#viv");if(v)v.innerHTML=`<div class="grid">${b.join("")}</div>`}
+function mundo(){const M=D.mercado;const bl=(t,a)=>`<h2>${t}</h2>${(a||[]).length?a.map(x=>`<div class="card" style="margin:8px 0">${esc(x.tema)} ${link(x.fuente)}${x.verificado===false?' <span class="tag">sin verificar</span>':""}</div>`).join(""):'<p class="mu">Sin datos todavía. El Ojeador los rellena los lunes en oportunidades/mercado.json, solo con fuente.</p>'}`;
+ $("#m").innerHTML=bl("Estados Unidos",M.estados_unidos)+bl("China",M.china)}
+function cartera(){$("#m").innerHTML=`<table><tr><th>Id</th><th>Idea</th><th>Estado</th><th>Puntos</th></tr>${[...D.cartera].sort((a,b)=>b.puntuacion-a.puntuacion).map(i=>`<tr><td>${esc(i.id)}</td><td><b>${esc(i.nombre)}</b><div class="mu">${esc(i.que_es)}</div></td><td>${esc(i.estado)}</td><td>${esc(i.puntuacion)}</td></tr>`).join("")}</table>`}
+init();
+</script></body></html>
