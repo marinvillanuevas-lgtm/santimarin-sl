@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-13 a las 18:05 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-13 a las 18:11 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Contesta las 2 preguntas que quedan sobre tu figura (en el chat o al final de ADN.md): ¿marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? ¿Santimarín SL debería ser algún día una sociedad real? 5 min. Desbloquea la vacante de Marca personal.
@@ -21,7 +21,9 @@ Estado del 2026-12-13 a las 18:05 (medido en el PC). Para pedir algo, edita [ban
 - 🟢 **Nuevos negocios** — Agente de Nuevos negocios
   - Orden pendiente: 2026-12-13 · Santi dijo SÍ a probar N006 (13/12). Ya está en «probando». El miércoles evalúa la prueba: mira si rellenó borradores/2026-12-13-newsletter-numero-0.md (tiempo y nota 1-5) o si dejó algo en bandeja.md, y aplica los criterios de seguir/aparcar de la ficha. Si no lo ha hecho, no lo des por fallido: propón una versión aún más corta.
   - Orden pendiente: 2026-12-13 · Lee negocios/informes/2026-12-13-estudio-a-fondo.md (estudio a fondo pedido por Santi) y haz la ficha a fondo solo de N008 (la fábrica como serie). CORRECCIÓN de Santi: nada de construcción, inmobiliario ni concursos públicos; N009 y N010 descartadas. Espera al estudio «capital como barrera» que llega hoy.
+  - Orden pendiente: 2026-12-13 · Proyecto activo: Casa de coleccionables (N011, estado probando). Cada miércoles, en vez de una idea nueva, avanza este proyecto: revisa negocios/casa-coleccionables/ y reports/La idea del millón.md, comprueba cifras pendientes (precio de máquinas, comisiones de Cardmarket y PSA Europa, requisitos Bandai), actualiza checklist-30-dias.md y deja en el informe qué falta y qué decisión toca a Santi.
 - 🟢 **Ojeador de oportunidades (M&A)** — Ojeador de oportunidades
+  - Orden pendiente: 2026-12-13 · Vigila el mercado de coleccionables en España y Europa (cartas Pokémon/One Piece, máquinas expendedoras de sobres, gradeo, reimpresiones, tiendas TCG en venta o traspaso en la Comunitat Valenciana) y apúntalo en cada ronda con la etiqueta [Casa de coleccionables].
 - 🟢 **Familia** — Radar de Suelo (constructora familiar)
 - ⚪ **Tiempo libre** — Lector de Pokémon Añil
 
