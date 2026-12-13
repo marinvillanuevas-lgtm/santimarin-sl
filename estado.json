@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-13T14:05",
+  "fecha": "2026-12-13T14:07",
   "donde": "pc",
   "departamentos": {
     "memoria": {
@@ -82,7 +82,7 @@
         "observacion": 19
       },
       "canales_youtube": 3996,
-      "canales_twitch": 81065,
+      "canales_twitch": 81181,
       "ultima_recogida_diaria": "2026-12-12 15:33",
       "semaforo": "verde",
       "ultima_foto_de_datos": "2026-12-12",
@@ -94,7 +94,7 @@
     "negocios": {
       "semaforo": "verde",
       "ideas_por_estado": {
-        "idea": 5,
+        "idea": 7,
         "archivada": 2,
         "probando": 1,
         "descartada": 2
