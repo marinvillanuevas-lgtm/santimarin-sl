@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-13T23:35",
+  "fecha": "2026-12-14T00:05",
   "departamentos": {
     "fichajes": {
       "avisos": [
@@ -10,11 +10,11 @@
         "observacion": 19
       },
       "canales_youtube": 3997,
-      "canales_twitch": 85916,
+      "canales_twitch": 86344,
       "ultima_recogida_diaria": "2026-12-13 15:30",
       "semaforo": "verde",
       "ultima_foto_de_datos": "2026-12-13",
-      "dias_sin_datos": 0,
+      "dias_sin_datos": 1,
       "panel_encendido": true,
       "ordenes_pendientes": [],
       "ordenes_hechas": 0
@@ -22,7 +22,7 @@
     "suelo": {
       "semaforo": "verde",
       "ultima_exportacion": "2026-12-01",
-      "dias_desde_exportacion": 12,
+      "dias_desde_exportacion": 13,
       "precios_observados": 0,
       "panel_encendido": false,
       "avisos": [],
