@@ -1,9 +1,9 @@
-# Crea (o quita, con -Quitar) la tarea de Windows que sincroniza Santimarín SL con la nube cada 30 minutos.
+﻿# Crea (o quita, con -Quitar) la tarea de Windows que sincroniza Santimarín SL con la nube cada 30 minutos.
 param([switch]$Quitar)
 
 $ErrorActionPreference = "Stop"
 $dir = Split-Path -Parent $MyInvocation.MyCommand.Path
-$nombre = "Santimarín SL - Sincronizar con la nube"
+$nombre = "Santimarin SL - Sincronizar con la nube"
 
 if ($Quitar) {
     Unregister-ScheduledTask -TaskName $nombre -Confirm:$false -ErrorAction SilentlyContinue
