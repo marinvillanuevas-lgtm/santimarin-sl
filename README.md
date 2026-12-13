@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-13 a las 13:08 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-13 a las 14:35 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Contesta las 2 preguntas que quedan sobre tu figura (en el chat o al final de ADN.md): ¿marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? ¿Santimarín SL debería ser algún día una sociedad real? 5 min. Desbloquea la vacante de Marca personal.
@@ -65,6 +65,3 @@ El Radar de Talentos es a la vez tu mejor argumento para pedir comisión (palanc
 
 ---
 Más: [ADN](ADN.md) · [Partes](partes/) · [Decisiones](decisiones.md) · [Órdenes](ordenes/) · [Memoria](espejo/memoria-claude/)
-
-## Centro de mando (una sola interfaz)
-`python centro.py` → http://localhost:8790. Muestra todos los agentes (entras en cada uno: estado, órdenes, último informe y caja para darle una orden), oportunidades, cartera de negocios, mercado (startups españolas, Eurostat, INE, Google Trends) y EE. UU./China. Los datos en vivo se bajan desde tu PC; la nube no puede alcanzarlos.
