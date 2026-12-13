@@ -13,6 +13,10 @@ Tu empresa de agentes. Existe para una sola cosa: **potenciarte a ti** (más din
 2. **Pide cosas:** escribe una línea en `bandeja.md`, debajo de «Nuevo». Santi·2 la reparte en su siguiente ronda.
 3. **Llama al director cuando quieras:** en Claude, escribe «Santi·2, haz una ronda». Si no, la hace solo cada día a las 10:30 (con el ordenador encendido y la app de Claude abierta).
 
+## En la nube
+Santimarín SL vive en un repositorio privado de GitHub (`santimarin-sl`). Santi·2 hace su ronda allí aunque tu PC esté apagado, y desde el móvil (app de GitHub) ves la portada y escribes en `bandeja.md`.
+Tu PC se sincroniza solo cada 30 minutos (`sincronizar.py`, tarea de Windows «Santimarín SL - Sincronizar con la nube»): sube una copia de lecturas, plan, ideas y memoria a `espejo/` y baja las órdenes del director. Nunca sube claves ni bases de datos. Para quitar la tarea: `programar_sincronizacion.ps1 -Quitar`.
+
 ## Archivos
 | Archivo | Qué es |
 |---|---|
