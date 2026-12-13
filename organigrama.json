@@ -65,6 +65,16 @@
       "sirve_a": ["dinero", "crecimiento"]
     },
     {
+      "id": "oportunidades",
+      "nombre": "Ojeador de oportunidades (M&A)",
+      "agente": "Ojeador de oportunidades",
+      "tipo": "agente IA (en la nube)",
+      "como_trabaja": "Tarea en la nube lunes, miércoles y viernes a las 09:00. Lunes: startups que lo petan (EE. UU., China, Europa). Miércoles: tendencias de consumo y estudios de mercado. Viernes: empresas comprables en España y resumen semanal. Mantiene oportunidades/radar.json y propone a Nuevos negocios lo que pase de 75 puntos. Solo investiga: nunca contacta ni gasta.",
+      "carpeta": "santimarin-sl/oportunidades",
+      "recibe_ordenes": true,
+      "sirve_a": ["dinero", "crecimiento"]
+    },
+    {
       "id": "suelo",
       "nombre": "Familia",
       "agente": "Radar de Suelo (constructora familiar)",
