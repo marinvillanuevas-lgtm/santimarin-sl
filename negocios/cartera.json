@@ -1,0 +1,89 @@
+{
+  "nota": "La mantiene el agente de Nuevos negocios. Estados: idea, estudiando, probando, en_marcha, aparcada, descartada. Puntuación 0-100 (ver INSTRUCCIONES-NEGOCIOS.md). Las cifras de potencial son estimaciones iniciales sin estudiar.",
+  "ideas": [
+    {
+      "id": "N001",
+      "nombre": "Licenciar el Radar de Talentos",
+      "que_es": "Ofrecer el Radar de Talentos (detección de creadores por rendimiento frente a su propia media) como herramienta de pago o a cambio de comisión: a tu agencia o a otras agencias y marcas.",
+      "de_donde": ["I0001", "I0062", "I0066", "plan.md: decisión de la semana"],
+      "para_quien": "Agencias de talento y de marketing de influencers en España.",
+      "coste_para_empezar": "0 € (ya está construido).",
+      "potencial_eur_ano": "2.000–15.000 (estimación sin estudiar)",
+      "riesgos": "Propiedad del software si se mezcla con el trabajo de la agencia (art. 97.4 LPI); pacto de no competencia; datos de terceros (Apify en zona gris).",
+      "primer_paso": "Decidir con quién se hablaría primero (tu agencia u otra) y preparar una demo de 5 minutos con datos públicos.",
+      "estado": "idea",
+      "puntuacion": null,
+      "actualizado": "2026-12-13"
+    },
+    {
+      "id": "N002",
+      "nombre": "Intermediar licencias de catálogo de vídeo",
+      "que_es": "Conectar creadores con vídeos antiguos que siguen sumando visitas con compradores de catálogo (canales FAST, productoras de pódcast/vídeo) y cobrar un % del dinero nuevo que entra.",
+      "de_donde": ["I0045", "I0048", "I0064"],
+      "para_quien": "Creadores con catálogo largo y compradores como canales FAST o productoras en español.",
+      "coste_para_empezar": "0 €.",
+      "potencial_eur_ano": "1.000–10.000 (estimación sin estudiar)",
+      "riesgos": "Que choque con la agencia si son creadores de su cartera; contratos de licencia.",
+      "primer_paso": "Averiguar quién compra catálogo en español y cómo paga (investigación, sin contactar).",
+      "estado": "idea",
+      "puntuacion": null,
+      "actualizado": "2026-12-13"
+    },
+    {
+      "id": "N003",
+      "nombre": "Recepcionista de IA para negocios locales",
+      "que_es": "Servicio que atiende llamadas y mensajes perdidos de negocios locales (talleres, clínicas, inmobiliarias) con IA y les pasa citas y avisos.",
+      "de_donde": ["I0016", "I0026", "I0027"],
+      "para_quien": "Pequeños negocios de tu zona que pierden clientes por no coger el teléfono.",
+      "coste_para_empezar": "0 € para la prueba; las herramientas de voz con IA suelen ser de pago (avisar antes de cualquier gasto).",
+      "potencial_eur_ano": "3.000–20.000 (estimación sin estudiar)",
+      "riesgos": "Protección de datos de los clientes del negocio; coste de las herramientas; soporte técnico.",
+      "primer_paso": "Contar, con 5 negocios conocidos, cuántas llamadas pierden a la semana (preguntando tú en persona).",
+      "estado": "idea",
+      "puntuacion": null,
+      "actualizado": "2026-12-13"
+    },
+    {
+      "id": "N004",
+      "nombre": "Diagnóstico de canal para creadores pequeños",
+      "que_es": "Un informe sencillo, hecho con tus herramientas, sobre cómo rinde un creador frente a su propia media y qué 3 marcas le encajan. Gratis como gancho o de pago como servicio.",
+      "de_donde": ["I0001", "I0072", "I0067"],
+      "para_quien": "Creadores de 10.000–100.000 seguidores sin agencia.",
+      "coste_para_empezar": "0 €.",
+      "potencial_eur_ano": "1.000–6.000 como servicio; más si sirve para fichar (estimación sin estudiar)",
+      "riesgos": "Puede chocar con tu agencia si es su mismo negocio: revisar el contrato.",
+      "primer_paso": "Hacer 1 diagnóstico de prueba con un creador público y medir cuánto tarda.",
+      "estado": "idea",
+      "puntuacion": null,
+      "actualizado": "2026-12-13"
+    },
+    {
+      "id": "N005",
+      "nombre": "Radar de Suelo como servicio para otras constructoras",
+      "que_es": "Ofrecer a constructoras y promotoras pequeñas el buscador de suelo edificable que ya usa la constructora familiar.",
+      "de_donde": ["I0027", "radar-suelo"],
+      "para_quien": "Constructoras y promotoras pequeñas y medianas.",
+      "coste_para_empezar": "0 € (ya está construido).",
+      "potencial_eur_ano": "2.000–15.000 (estimación sin estudiar)",
+      "riesgos": "Que la familia no quiera dar la herramienta a la competencia; licencias de los datos públicos usados.",
+      "primer_paso": "Preguntar a tus hermanos si les parece bien y a quién no se le podría ofrecer.",
+      "estado": "idea",
+      "puntuacion": null,
+      "actualizado": "2026-12-13"
+    },
+    {
+      "id": "N006",
+      "nombre": "Newsletter en castellano sobre el negocio de los creadores",
+      "que_es": "Publicar cada semana lo mejor de lo que aprende el Radar de Conocimiento (traducido y aplicado a España): construye reconocimiento y, con el tiempo, patrocinio o suscripciones.",
+      "de_donde": ["I0017", "I0054", "radar-conocimiento"],
+      "para_quien": "Managers, creadores y gente de marketing en España y Latinoamérica.",
+      "coste_para_empezar": "0 € (Substack o similar es gratis).",
+      "potencial_eur_ano": "0–10.000 a 2 años (estimación sin estudiar); el valor principal es el reconocimiento",
+      "riesgos": "Derechos de autor de lo que se resume (solo resúmenes propios, nunca copias); exponerse en público (pregunta pendiente sobre marca personal).",
+      "primer_paso": "Escribir un número de prueba con 3 ideas del cerebro, sin publicarlo, y ver si te gusta hacerlo.",
+      "estado": "idea",
+      "puntuacion": null,
+      "actualizado": "2026-12-13"
+    }
+  ]
+}

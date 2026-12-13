@@ -255,6 +255,34 @@ def estado_memoria() -> dict:
     }
 
 
+def estado_negocios() -> dict:
+    d = BASE / "negocios"
+    try:
+        ideas = json.loads(leer(d / "cartera.json") or "{}").get("ideas", [])
+    except json.JSONDecodeError:
+        return {"semaforo": "rojo", "avisos": ["negocios/cartera.json está roto."]}
+    por_estado: dict[str, int] = {}
+    for i in ideas:
+        por_estado[i.get("estado", "?")] = por_estado.get(i.get("estado", "?"), 0) + 1
+    puntuadas = sorted((i for i in ideas if isinstance(i.get("puntuacion"), (int, float))), key=lambda i: -i["puntuacion"])
+    informes = sorted((d / "informes").glob("*.md"))
+    ultimo = dt.date.fromisoformat(informes[-1].stem) if informes else None
+    dias = dias_desde(ultimo)
+    avisos = []
+    if ultimo is None:
+        avisos.append("Aún no hay ningún informe semanal (el primero, el miércoles).")
+    elif dias > 8:
+        avisos.append(f"El último informe es de hace {dias} días.")
+    return {
+        "semaforo": "verde" if ultimo is None or dias <= 8 else ("ambar" if dias <= 15 else "rojo"),
+        "ideas_por_estado": por_estado,
+        "mejor_idea": f"{puntuadas[0]['id']} {puntuadas[0]['nombre']} ({puntuadas[0]['puntuacion']})" if puntuadas else None,
+        "fichas_hechas": len(list((d / "fichas").glob("*.md"))),
+        "ultimo_informe": ultimo.isoformat() if ultimo else None,
+        "avisos": avisos,
+    }
+
+
 def estado_bandeja() -> list[str]:
     return [l[2:].strip() for l in seccion(leer(BASE / "bandeja.md"), "Nuevo").splitlines() if l.startswith("- ")]
 
@@ -281,6 +309,7 @@ def calcular_estado() -> dict:
         "memoria": estado_memoria,
         "conocimiento": estado_conocimiento,
         "estrategia": estado_estrategia,
+        "negocios": estado_negocios,
         "fichajes": desde_pc("fichajes") if NUBE else estado_fichajes,
         "suelo": desde_pc("suelo") if NUBE else estado_suelo,
     }

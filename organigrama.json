@@ -55,6 +55,16 @@
       "sirve_a": ["dinero"]
     },
     {
+      "id": "negocios",
+      "nombre": "Nuevos negocios",
+      "agente": "Agente de Nuevos negocios",
+      "tipo": "agente IA (en la nube)",
+      "como_trabaja": "Tarea en la nube cada miércoles a las 18:00. Mantiene una cartera corta de ideas de negocio propias (negocios/cartera.json), estudia una a fondo cada semana con números y propone el primer paso de 7 días a 0 €. Solo análisis y borradores: nunca contacta con nadie ni gasta.",
+      "carpeta": "santimarin-sl/negocios",
+      "recibe_ordenes": true,
+      "sirve_a": ["dinero", "crecimiento"]
+    },
+    {
       "id": "suelo",
       "nombre": "Familia",
       "agente": "Radar de Suelo (constructora familiar)",
@@ -78,31 +88,24 @@
   ],
   "vacantes": [
     {
-      "id": "negocios",
-      "nombre": "Nuevos negocios",
-      "para_que": "Recoger, filtrar y estudiar ideas y oportunidades de negocio propias (de lo que lee, de su trabajo o de cero): cuánto cuestan, cuánto pueden dar y el primer paso barato para probarlas.",
-      "prioridad": 1,
-      "depende_de": "Nada: se puede crear ya."
-    },
-    {
       "id": "finanzas",
       "nombre": "Finanzas personales",
       "para_que": "Llevar el marcador de los 100.000 €/año: ingresos y gastos por mes y de dónde salen. Sin consejos de inversión personalizados y sin datos bancarios.",
-      "prioridad": 2,
+      "prioridad": 1,
       "depende_de": "Que Santi decida qué cifras quiere apuntar (a mano, una vez al mes)."
     },
     {
       "id": "secretaria",
       "nombre": "Secretaría (correo y WhatsApp)",
       "para_que": "Clasificar mensajes y preparar borradores para recuperar parte de las 10 h/semana que se van en correos y WhatsApp.",
-      "prioridad": 3,
+      "prioridad": 2,
       "depende_de": "Decidir qué datos de creadores y marcas pueden pasar por una IA (protección de datos)."
     },
     {
       "id": "marca",
       "nombre": "Marca personal",
       "para_que": "Que se conozca a Santi por quien es: qué contar, dónde y cuándo. Prepara borradores; Santi publica.",
-      "prioridad": 4,
+      "prioridad": 3,
       "depende_de": "Que Santi concrete por qué quiere ser conocido y si quiere marca pública."
     }
   ]

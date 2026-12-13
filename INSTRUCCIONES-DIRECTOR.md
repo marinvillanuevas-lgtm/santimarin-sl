@@ -28,11 +28,12 @@ No uses `$py`, `&` ni `%LOCALAPPDATA%`. En el resto de este documento, `python j
 
 ### 2. Reparte la bandeja
 Para cada línea de la sección «Nuevo» de `bandeja.md`, decide **una** de estas salidas y muévela a «Repartido» con la fecha y a quién fue:
-- **A un departamento con agente** (`conocimiento`, `estrategia`): `python jefe.py orden <depto> "texto concreto"`. El agente la leerá en su próxima ejecución.
-  - `conocimiento` = aprender, investigar, traducir, buscar casos reales. Si es un enlace para traducir, además añádelo tú a `..\radar-conocimiento\pendientes.md` en «Por procesar».
+- **A un departamento con agente** (`conocimiento`, `estrategia`, `negocios`): `python jefe.py orden <depto> "texto concreto"`. El agente la leerá en su próxima ejecución.
+  - `conocimiento` = aprender, investigar, traducir, buscar casos reales. Si es un enlace para traducir, en el PC añádelo además a `..\radar-conocimiento\pendientes.md` en «Por procesar».
   - `estrategia` = replantear palancas, prioridades, decisiones de fondo.
+  - `negocios` = cualquier idea u oportunidad de negocio de Santi, para apuntarla en la cartera y estudiarla (`negocios/cartera.json`, informes los miércoles). Cuando una idea pase a «probando», su primer paso puede ser una de las 3 tareas del día.
 - **A construcción** (cambios en herramientas: nuevos filtros del Radar, nuevas pestañas, un agente nuevo): `python jefe.py orden construccion "…"`. Esto no se ejecuta solo: Santi lo abrirá en una sesión con Claude. Escribe el encargo para que se entienda sin contexto.
-- **A una vacante** (negocios, finanzas, secretaria, marca): `python jefe.py orden <vacante> "…"` y en el parte di que esa petición es una razón para cubrir esa vacante.
+- **A una vacante** (finanzas, secretaria, marca): `python jefe.py orden <vacante> "…"` y en el parte di que esa petición es una razón para cubrir esa vacante.
 - **La haces tú** si cabe en esta ronda, es solo pensar o escribir (un borrador, una lista, un guion) y no rompe ninguna regla. Déjala en `borradores/AAAA-MM-DD-titulo.md`.
 - **A Santi** (`python jefe.py orden santi "…"`) solo si es algo que únicamente él puede hacer o decidir.
 
