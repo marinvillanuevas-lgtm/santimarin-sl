@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-13T12:16",
-  "donde": "pc",
+  "fecha": "2026-12-13T11:18",
+  "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
@@ -27,7 +27,7 @@
       ],
       "enlaces_por_traducir": 0,
       "ideas_en_cerebro": 73,
-      "panel_encendido": true,
+      "panel_encendido": null,
       "avisos": [
         "Hay 5 entregas que Santi no ha abierto ni votado."
       ],
@@ -89,23 +89,21 @@
       "dias_sin_datos": 1,
       "panel_encendido": true,
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-13T12:16"
     },
     "negocios": {
       "semaforo": "verde",
       "ideas_por_estado": {
-        "idea": 6
+        "idea": 6,
+        "estudiando": 1
       },
-      "mejor_idea": null,
-      "fichas_hechas": 0,
-      "ultimo_informe": null,
-      "avisos": [
-        "Aún no hay ningún informe semanal (el primero, el miércoles)."
-      ],
-      "ordenes_pendientes": [
-        "2026-12-13 · Primera semana: puntúa las 6 ideas de la cartera (N001–N006) con el sistema de tus instrucciones, estudia a fondo la de mejor puntuación (ficha completa) y escribe tu primer informe."
-      ],
-      "ordenes_hechas": 0
+      "mejor_idea": "N006 Newsletter en castellano sobre el negocio de los creadores (65)",
+      "fichas_hechas": 1,
+      "ultimo_informe": "2026-12-13",
+      "avisos": [],
+      "ordenes_pendientes": [],
+      "ordenes_hechas": 1
     },
     "suelo": {
       "semaforo": "verde",
@@ -115,7 +113,8 @@
       "panel_encendido": false,
       "avisos": [],
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-13T12:16"
     },
     "ocio": {
       "semaforo": "gris",

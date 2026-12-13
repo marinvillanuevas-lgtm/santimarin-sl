@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-13 a las 12:16 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-13 a las 11:18 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Contesta las 2 preguntas que quedan sobre tu figura (en el chat o al final de ADN.md): ¿marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? ¿Santimarín SL debería ser algún día una sociedad real? 5 min. Desbloquea la vacante de Marca personal.
@@ -17,8 +17,6 @@ Estado del 2026-12-13 a las 12:16 (medido en el PC). Para pedir algo, edita [ban
 - 🟢 **Carrera** — Radar de Talentos (herramienta de tu trabajo actual)
   - ⚠️ Las últimas tareas registraron errores (p. ej. sin conexión a internet).
 - 🟢 **Nuevos negocios** — Agente de Nuevos negocios
-  - ⚠️ Aún no hay ningún informe semanal (el primero, el miércoles).
-  - Orden pendiente: 2026-12-13 · Primera semana: puntúa las 6 ideas de la cartera (N001–N006) con el sistema de tus instrucciones, estudia a fondo la de mejor puntuación (ficha completa) y escribe tu primer informe.
 - 🟢 **Familia** — Radar de Suelo (constructora familiar)
 - ⚪ **Tiempo libre** — Lector de Pokémon Añil
 
