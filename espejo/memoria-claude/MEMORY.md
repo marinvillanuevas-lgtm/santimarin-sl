@@ -4,4 +4,5 @@
 - [Pokémon Añil save reader](pokemon-anil-lector.md) — lector/analizador de partidas Randomlocke, rutas y trampas del formato
 - [Automate fast, not by screenshots](automatizar-rapido-no-capturas.md) — repetitive game/UI tasks → local script bot from the start; Windows/mkxp gotchas
 - [Santimarín SL](santimarin-sl.md) — agent "company" to boost Santi; director Santi·2, departments, orders, sede.html
+- [Family capabilities](familia-capacidades.md) — brother financier + builder, access to sizeable investment; open to any sector
 - [Free and legal rule](regla-gratis-y-legal.md) — everything free; warn first about any payment or legal grey area, never act alone
