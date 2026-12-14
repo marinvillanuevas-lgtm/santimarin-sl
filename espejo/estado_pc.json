@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-14T20:01",
+  "fecha": "2026-12-14T20:05",
   "departamentos": {
     "fichajes": {
       "avisos": [
@@ -10,7 +10,7 @@
         "observacion": 19
       },
       "canales_youtube": 3997,
-      "canales_twitch": 86967,
+      "canales_twitch": 87070,
       "ultima_recogida_diaria": "2026-12-13 15:30",
       "semaforo": "verde",
       "ultima_foto_de_datos": "2026-12-14",
