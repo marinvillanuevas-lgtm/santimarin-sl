@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-14T00:05",
-  "donde": "pc",
+  "fecha": "2026-12-14T08:06",
+  "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
@@ -27,7 +27,7 @@
       ],
       "enlaces_por_traducir": 0,
       "ideas_en_cerebro": 73,
-      "panel_encendido": true,
+      "panel_encendido": null,
       "avisos": [
         "Hay 5 entregas que Santi no ha abierto ni votado."
       ],
@@ -89,7 +89,8 @@
       "dias_sin_datos": 1,
       "panel_encendido": true,
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-14T00:05"
     },
     "negocios": {
       "semaforo": "verde",
@@ -112,14 +113,12 @@
     },
     "oportunidades": {
       "semaforo": "verde",
-      "oportunidades_vivas": 5,
+      "oportunidades_vivas": 7,
       "mejor": "O001 Comprar una pyme valenciana sin relevo (modelo search fund a pequeña escala) (68)",
-      "ultima_ronda": "2026-12-13",
+      "ultima_ronda": "2026-12-14",
       "avisos": [],
-      "ordenes_pendientes": [
-        "2026-12-13 · Vigila el mercado de coleccionables en España y Europa (cartas Pokémon/One Piece, máquinas expendedoras de sobres, gradeo, reimpresiones, tiendas TCG en venta o traspaso en la Comunitat Valenciana) y apúntalo en cada ronda con la etiqueta [Casa de coleccionables]."
-      ],
-      "ordenes_hechas": 0
+      "ordenes_pendientes": [],
+      "ordenes_hechas": 1
     },
     "suelo": {
       "semaforo": "verde",
@@ -129,7 +128,8 @@
       "panel_encendido": false,
       "avisos": [],
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-14T00:05"
     },
     "ocio": {
       "semaforo": "gris",

@@ -1,18 +1,74 @@
 {
   "nota": "Datos de mercado para el Centro de mando. Los rellena el Ojeador (lunes: startups; miércoles: consumo; viernes: M&A) SOLO con datos con enlace. Si no hay dato, se deja vacío: nunca se inventa. Campo 'verificado': false si viene de prensa secundaria.",
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-14",
   "startups_espana": [
-    {"nombre": "Multiverse Computing", "sector": "IA / cuántica", "ronda": "Serie C hasta 500 M€ (valoración previa 1.500 M€)", "importe_meur": 500, "fecha": "2026-07", "fuente": "https://theobjective.com/economia/2026-09-24/las-startups-espanolas-ganan-escala-en-2026-con-grandes-rondas-y-la-entrada-de-inversores/", "verificado": false},
-    {"nombre": "Open Cosmos", "sector": "Espacio", "ronda": "Ronda de 300 M€ (según Merca2)", "importe_meur": 300, "fecha": "2026", "fuente": "https://ecosistemastartup.com/startups-espanolas-2026-2-059me-y-megarrondas-clave/", "verificado": false},
-    {"nombre": "PLD Space", "sector": "Espacio", "ronda": "Ronda de 288 M€ (488 M€ acumulados)", "importe_meur": 288, "fecha": "2026", "fuente": "https://ecosistemastartup.com/startups-espanolas-2026-2-059me-y-megarrondas-clave/", "verificado": false},
-    {"nombre": "Factorial", "sector": "Software de gestión empresarial", "ronda": "Ronda de 129 M€", "importe_meur": 129, "fecha": "2026", "fuente": "https://ecosistemastartup.com/startups-espanolas-2026-2-059me-y-megarrondas-clave/", "verificado": false}
+    {
+      "nombre": "Multiverse Computing",
+      "sector": "IA / cuántica",
+      "ronda": "Serie C hasta 500 M€ (valoración previa 1.500 M€)",
+      "importe_meur": 500,
+      "fecha": "2026-07",
+      "fuente": "https://theobjective.com/economia/2026-09-24/las-startups-espanolas-ganan-escala-en-2026-con-grandes-rondas-y-la-entrada-de-inversores/",
+      "verificado": false
+    },
+    {
+      "nombre": "Open Cosmos",
+      "sector": "Espacio",
+      "ronda": "Ronda de 300 M€ (según Merca2)",
+      "importe_meur": 300,
+      "fecha": "2026",
+      "fuente": "https://ecosistemastartup.com/startups-espanolas-2026-2-059me-y-megarrondas-clave/",
+      "verificado": false
+    },
+    {
+      "nombre": "PLD Space",
+      "sector": "Espacio",
+      "ronda": "Ronda de 288 M€ (488 M€ acumulados)",
+      "importe_meur": 288,
+      "fecha": "2026",
+      "fuente": "https://ecosistemastartup.com/startups-espanolas-2026-2-059me-y-megarrondas-clave/",
+      "verificado": false
+    },
+    {
+      "nombre": "Factorial",
+      "sector": "Software de gestión empresarial",
+      "ronda": "Ronda de 129 M€",
+      "importe_meur": 129,
+      "fecha": "2026",
+      "fuente": "https://ecosistemastartup.com/startups-espanolas-2026-2-059me-y-megarrondas-clave/",
+      "verificado": false
+    }
   ],
-  "startups_espana_total": {"texto": "2.059 M€ captados en 193 operaciones en el primer semestre de 2026 (Observatorio de Startups, Fundación Innovación Bankinter, citado en prensa; las fuentes discrepan en cifras y periodos).", "fuente": "https://ecosistemastartup.com/startups-espanolas-2026-2-059me-y-megarrondas-clave/", "verificado": false},
+  "startups_espana_total": {
+    "texto": "2.059 M€ captados en 193 operaciones en el primer semestre de 2026 (Observatorio de Startups, Fundación Innovación Bankinter, citado en prensa; las fuentes discrepan en cifras y periodos).",
+    "fuente": "https://ecosistemastartup.com/startups-espanolas-2026-2-059me-y-megarrondas-clave/",
+    "verificado": false
+  },
   "estados_unidos": [
-    {"tema": "Y Combinator W26: ≈190 startups; foco en IA para sectores regulados (banca, ciberseguridad, cumplimiento), infraestructura de datos para IA y hardware. «14 empresas con más de 1 M$ de ingresos anualizados antes del Demo Day» es dato autodeclarado de un solo blog.", "fuente": "https://www.forbes.com/sites/dariashunina/2026/03/16/21-most-promising-startups-from-y-combinators-latest-batch/", "verificado": false}
+    {
+      "tema": "Y Combinator W26: ≈190 startups; foco en IA para sectores regulados (banca, ciberseguridad, cumplimiento), infraestructura de datos para IA y hardware. «14 empresas con más de 1 M$ de ingresos anualizados antes del Demo Day» es dato autodeclarado de un solo blog.",
+      "fuente": "https://www.forbes.com/sites/dariashunina/2026/03/16/21-most-promising-startups-from-y-combinators-latest-batch/",
+      "verificado": false
+    },
+    {
+      "tema": "Y Combinator W27: prioridades en IA, seguros, fintech, robótica e infraestructura espacial; el consumo casi desaparece de sus peticiones (agregadores).",
+      "fuente": "https://beinsure.com/news/y-combinators-winter-2027-startup-priorities/",
+      "verificado": false
+    }
   ],
-  "china": [],
+  "china": [
+    {
+      "tema": "Pop Mart: ingresos del T3 2026 caen ≈45–50 % interanual (Europa y otras regiones ≈50–55 %) según prensa; contrastar con el informe de HKEX.",
+      "fuente": "https://www.cnbc.com/2026/10/28/labubu-pop-mart-third-quarter-earnings.html",
+      "verificado": false
+    }
+  ],
   "indices_consumo": [],
   "tendencias_busqueda": [],
-  "pendiente": ["China (36Kr, TechNode, Pandaily): sin datos aún.", "Estados Unidos: a16z Top 100, CB Insights.", "Índices de consumo: el Centro los baja en vivo de Eurostat e INE desde el PC de Santi.", "Google Trends: el Centro lo consulta en vivo desde el PC (⚠️ vía no oficial; si falla, no se muestra nada)."]
+  "pendiente": [
+    "China (36Kr, TechNode, Pandaily): sin datos aún.",
+    "Estados Unidos: a16z Top 100, CB Insights.",
+    "Índices de consumo: el Centro los baja en vivo de Eurostat e INE desde el PC de Santi.",
+    "Google Trends: el Centro lo consulta en vivo desde el PC (⚠️ vía no oficial; si falla, no se muestra nada)."
+  ]
 }
