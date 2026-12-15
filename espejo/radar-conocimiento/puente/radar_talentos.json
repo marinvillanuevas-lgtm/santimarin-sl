@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-14T20:28",
+  "actualizado": "2026-12-15T18:39",
   "criterios": {
     "grafica_mrbeast": {
       "nombre": "Gráfica de MrBeast",
       "idea": "I0001",
       "explicacion": "Creadores que superan su propia línea vídeo a vídeo, arrancan fuerte y cuyos vídeos largos YouTube empuja: huellas públicas de buen CTR y retención.",
       "enlace": "http://localhost:8765/#radar/grafica",
-      "total": 76,
-      "sin_agencia": 73,
+      "total": 73,
+      "sin_agencia": 70,
       "creadores": [
         {
           "nombre": "Plopli",
@@ -20,18 +20,6 @@
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCkgdko07L0CQ0hGFDA8Ugeg"
-        },
-        {
-          "nombre": "polina lynn",
-          "handle": "@polinalynn",
-          "suscriptores": 42800,
-          "puntuacion": 97,
-          "constancia": "6 de 8",
-          "largos": 2.93,
-          "arranque": null,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCYUtp7M8MjF2dZMhPE_oz1A"
         },
         {
           "nombre": "Karolhome ",
@@ -58,22 +46,22 @@
           "enlace": "http://localhost:8765/#canal/UC8nqO3GJ8CcwKZ2UftEvBpw"
         },
         {
-          "nombre": "byMakumba",
-          "handle": "@bymakumba",
-          "suscriptores": 1560,
+          "nombre": "polina lynn",
+          "handle": "@polinalynn",
+          "suscriptores": 42800,
           "puntuacion": 96,
           "constancia": "6 de 8",
-          "largos": 5.51,
-          "arranque": 79.72,
+          "largos": 2.93,
+          "arranque": null,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCd8zsQM1ApnaKUfCbrBidQw"
+          "enlace": "http://localhost:8765/#canal/UCYUtp7M8MjF2dZMhPE_oz1A"
         },
         {
           "nombre": "ONEFLOW 2",
           "handle": "@oneflow2",
           "suscriptores": 276000,
-          "puntuacion": 94,
+          "puntuacion": 95,
           "constancia": "4 de 7",
           "largos": 1.71,
           "arranque": 0.85,
@@ -82,28 +70,28 @@
           "enlace": "http://localhost:8765/#canal/UCNFIYa5Hs-NHcF5QicpSCDw"
         },
         {
-          "nombre": "Blackstar Games",
-          "handle": "@blackstartoki",
-          "suscriptores": 2230,
-          "puntuacion": 94,
-          "constancia": "5 de 8",
-          "largos": 16.67,
-          "arranque": null,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCpGRSUFXCFOy_Pg17XfMveQ"
-        },
-        {
           "nombre": "AlesGames",
           "handle": "@alesgamesgf",
           "suscriptores": 184000,
-          "puntuacion": 93,
+          "puntuacion": 94,
           "constancia": "6 de 8",
           "largos": 0.55,
           "arranque": 1.67,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCmfnA2tPZ-XIbPZmE70_Fhg"
+        },
+        {
+          "nombre": "byMakumba",
+          "handle": "@bymakumba",
+          "suscriptores": 1560,
+          "puntuacion": 94,
+          "constancia": "5 de 8",
+          "largos": 7.78,
+          "arranque": 79.72,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCd8zsQM1ApnaKUfCbrBidQw"
         },
         {
           "nombre": "SoyAngel07",
@@ -118,16 +106,52 @@
           "enlace": "http://localhost:8765/#canal/UCMqwoREinWzcYJOtn0sj_jA"
         },
         {
-          "nombre": "Tiempo Añadido",
-          "handle": "@tiempoanadid10",
-          "suscriptores": 5700,
+          "nombre": "Chess.com ES",
+          "handle": "@chesscomes",
+          "suscriptores": 611000,
           "puntuacion": 93,
           "constancia": "5 de 8",
-          "largos": 8.28,
-          "arranque": 3.88,
+          "largos": 0.36,
+          "arranque": 0.22,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCIwShbeStrx_SczG5_gJRng"
+          "enlace": "http://localhost:8765/#canal/UC3Pi-wg_YPjnd3RSEDQ2V8w"
+        },
+        {
+          "nombre": "Blackstar Games",
+          "handle": "@blackstartoki",
+          "suscriptores": 2230,
+          "puntuacion": 93,
+          "constancia": "5 de 8",
+          "largos": 16.67,
+          "arranque": null,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCpGRSUFXCFOy_Pg17XfMveQ"
+        },
+        {
+          "nombre": "afor digital",
+          "handle": "@afor_digital",
+          "suscriptores": 22000,
+          "puntuacion": 93,
+          "constancia": "5 de 8",
+          "largos": 2.58,
+          "arranque": null,
+          "agencia": false,
+          "en_cartera": "observacion",
+          "enlace": "http://localhost:8765/#canal/UCkDwFvETfXmnIwpX7lV3F1g"
+        },
+        {
+          "nombre": "FrikBoys",
+          "handle": "@frikboys",
+          "suscriptores": 586000,
+          "puntuacion": 92,
+          "constancia": "4 de 8",
+          "largos": 2.83,
+          "arranque": null,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UC46pEsbXVBmyHFWQPAVkmXw"
         },
         {
           "nombre": "Franco Martucci",
@@ -142,18 +166,6 @@
           "enlace": "http://localhost:8765/#canal/UCuYIlwJJ5In17f0Fjfa-FMQ"
         },
         {
-          "nombre": "afor digital",
-          "handle": "@afor_digital",
-          "suscriptores": 22000,
-          "puntuacion": 92,
-          "constancia": "5 de 8",
-          "largos": 2.58,
-          "arranque": null,
-          "agencia": false,
-          "en_cartera": "observacion",
-          "enlace": "http://localhost:8765/#canal/UCkDwFvETfXmnIwpX7lV3F1g"
-        },
-        {
           "nombre": "VIOLETA ",
           "handle": "@violetadass",
           "suscriptores": 1240,
@@ -166,16 +178,28 @@
           "enlace": "http://localhost:8765/#canal/UCvKYfRFJsHj81-f_s4ZAoxw"
         },
         {
-          "nombre": "FrikBoys",
-          "handle": "@frikboys",
-          "suscriptores": 586000,
+          "nombre": "Merluso",
+          "handle": "@merluso",
+          "suscriptores": 754000,
           "puntuacion": 91,
           "constancia": "4 de 8",
-          "largos": 2.83,
+          "largos": 0.92,
           "arranque": null,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC46pEsbXVBmyHFWQPAVkmXw"
+          "enlace": "http://localhost:8765/#canal/UCZz-3Gzf2oXp1nQRDiSrYaw"
+        },
+        {
+          "nombre": "Sofia Hamela ",
+          "handle": "@sofiahamela",
+          "suscriptores": 92100,
+          "puntuacion": 91,
+          "constancia": "5 de 8",
+          "largos": 1.55,
+          "arranque": null,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UC_wUjPbB55NbKbg4JUjMXgw"
         },
         {
           "nombre": "Pepe Cuenca",
@@ -202,64 +226,28 @@
           "enlace": "http://localhost:8765/#canal/UCBR47af_7Ycv286mKehtk4Q"
         },
         {
-          "nombre": "Los Polo... 2",
-          "handle": "@lospolo2",
-          "suscriptores": 13600,
-          "puntuacion": 91,
-          "constancia": "4 de 8",
-          "largos": 7.17,
-          "arranque": 3.12,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCXwgXUGTlhsBES9YECzn6tA"
-        },
-        {
-          "nombre": "Sofia Hamela ",
-          "handle": "@sofiahamela",
-          "suscriptores": 92100,
+          "nombre": "Robertinho",
+          "handle": "@robertinho6948",
+          "suscriptores": 1300000,
           "puntuacion": 90,
-          "constancia": "5 de 8",
-          "largos": 1.55,
+          "constancia": "4 de 8",
+          "largos": 0.62,
           "arranque": null,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC_wUjPbB55NbKbg4JUjMXgw"
+          "enlace": "http://localhost:8765/#canal/UCuvObJtOqP_WMImIlNt6uXw"
         },
         {
           "nombre": "REACCION DE HOY",
           "handle": "@reacciondehoy",
           "suscriptores": 3270,
-          "puntuacion": 90,
+          "puntuacion": 89,
           "constancia": "4 de 8",
-          "largos": 22.73,
+          "largos": 18.76,
           "arranque": 13.71,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCAHlzbTshhdSQmuUY0NSX4Q"
-        },
-        {
-          "nombre": "Jota Jordi",
-          "handle": "@jotajordioficial",
-          "suscriptores": 26800,
-          "puntuacion": 90,
-          "constancia": "5 de 8",
-          "largos": 1.19,
-          "arranque": 1.26,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC8eSQ5PdPBA2RT2Fd3LWc-g"
-        },
-        {
-          "nombre": "Merluso",
-          "handle": "@merluso",
-          "suscriptores": 754000,
-          "puntuacion": 89,
-          "constancia": "4 de 8",
-          "largos": 0.92,
-          "arranque": null,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCZz-3Gzf2oXp1nQRDiSrYaw"
         },
         {
           "nombre": "Kolde Games",
@@ -274,10 +262,34 @@
           "enlace": "http://localhost:8765/#canal/UCxBh4gncTFELVgtgWTYG6zQ"
         },
         {
+          "nombre": "Anita Mateu",
+          "handle": "@anitamateu",
+          "suscriptores": 533000,
+          "puntuacion": 88,
+          "constancia": "4 de 8",
+          "largos": 0.31,
+          "arranque": 0.19,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCFf0_VXN-6sH_hZkcaBRWZw"
+        },
+        {
+          "nombre": "byviruzz",
+          "handle": "@victormelida",
+          "suscriptores": 230000,
+          "puntuacion": 88,
+          "constancia": "4 de 8",
+          "largos": 1.01,
+          "arranque": 0.49,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UC6nJITmUs8ldJZ06rIeYdag"
+        },
+        {
           "nombre": "El doble de Etcétera ",
           "handle": "@grupoetcetera-x7v",
           "suscriptores": 4850,
-          "puntuacion": 89,
+          "puntuacion": 88,
           "constancia": "5 de 8",
           "largos": 3.3,
           "arranque": 2.35,
@@ -286,28 +298,16 @@
           "enlace": "http://localhost:8765/#canal/UC4sjDkTaR7ZKH3IstB5E51Q"
         },
         {
-          "nombre": "Robertinho",
-          "handle": "@robertinho6948",
-          "suscriptores": 1300000,
+          "nombre": "didacmurr",
+          "handle": "@didacmurr",
+          "suscriptores": 776000,
           "puntuacion": 88,
           "constancia": "4 de 8",
-          "largos": 0.62,
-          "arranque": null,
-          "agencia": false,
+          "largos": 0.43,
+          "arranque": 0.16,
+          "agencia": true,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCuvObJtOqP_WMImIlNt6uXw"
-        },
-        {
-          "nombre": "Chess.com ES",
-          "handle": "@chesscomes",
-          "suscriptores": 611000,
-          "puntuacion": 88,
-          "constancia": "4 de 8",
-          "largos": 0.35,
-          "arranque": 0.22,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC3Pi-wg_YPjnd3RSEDQ2V8w"
+          "enlace": "http://localhost:8765/#canal/UCZizwfwJfTcqKVMfJpfzNnQ"
         }
       ]
     },
@@ -316,8 +316,8 @@
       "idea": "I0023",
       "explicacion": "Creadores cuya comunidad pide producto o su consejo, con un nicho que encaja con un producto y hueco libre (sin agencia ni tienda): candidatos a entrar como socio y no solo como manager.",
       "enlace": "http://localhost:8765/#negocio",
-      "total": 14,
-      "sin_agencia": 14,
+      "total": 15,
+      "sin_agencia": 15,
       "creadores": [
         {
           "nombre": "santiravier",
@@ -577,6 +577,25 @@
           ],
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCaIT8QyuRf30BWjl3fOILJw"
+        },
+        {
+          "nombre": "franbeuve",
+          "plataforma": "tw",
+          "audiencia": 397.7,
+          "puntuacion": 55,
+          "nicho": "Humor y retos",
+          "producto": "Directos y gira en salas, merch, formato propio",
+          "piden_producto": 1,
+          "piden_consejo": 2,
+          "ejemplos": [
+            "que cojones hace tio",
+            "que cojones es esto jkasdhjkasdhkjasd",
+            "cuánto cuesta enseñar las tetas?"
+          ],
+          "agencia": false,
+          "ya_vende": [],
+          "en_cartera": "observacion",
+          "enlace": "http://localhost:8765/#twitch/1132877357"
         }
       ]
     }
