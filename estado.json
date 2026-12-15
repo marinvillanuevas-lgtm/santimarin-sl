@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-15T20:05",
+  "fecha": "2026-12-15T21:05",
   "donde": "pc",
   "departamentos": {
     "memoria": {
@@ -75,13 +75,15 @@
       "ordenes_hechas": 0
     },
     "fichajes": {
-      "avisos": [],
+      "avisos": [
+        "Las últimas tareas registraron errores (p. ej. sin conexión a internet)."
+      ],
       "cartera": {
         "descartado": 11,
         "observacion": 19
       },
       "canales_youtube": 3999,
-      "canales_twitch": 89931,
+      "canales_twitch": 90306,
       "ultima_recogida_diaria": "2026-12-15 18:41",
       "semaforo": "verde",
       "ultima_foto_de_datos": "2026-12-15",
