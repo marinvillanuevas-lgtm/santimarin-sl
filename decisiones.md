@@ -19,3 +19,5 @@
 - 2026-12-14 · Bandeja repartida: decidir sobre la Casa de coleccionables pasa a tarea n.º 1 de Santi (por delante de «Variable»); la consulta al abogado laboralista va como orden a negocios (hoja de preguntas + consulta gratis) y la consulta real queda para cuando haya hueco.
 - 2026-12-14 · Retirada de santi.md la tarea de las 2 preguntas de la figura: pasa a ser la única «pregunta para ti» del parte. Santi·2 mantiene 5 pendientes en santi.md (máximo).
 - 2026-12-14 · Tareas de hoy recortadas (Santi lleva 12 días sin abrir entregas): Casa de coleccionables, newsletter nº 0 reducida a un solo párrafo (hay evaluación el miércoles 16) y copia del Radar. «Variable» se aparca un día más, no se repite igual.
+
+- 2026-12-15 · Ronda sin bandeja nueva. Mismas 3 tareas que ayer pero más pequeñas (la 1 solo pide leer el resumen; la 3 ofrece aparcarla): mañana hay evaluación de la newsletter. Inquietudes y lecturas en ámbar (tarea de las 08:00 sin ejecutarse); no se piden más entregas. santi.md se queda en 5 pendientes.

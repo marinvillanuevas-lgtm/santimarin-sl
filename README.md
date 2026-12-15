@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-15 a las 00:05 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-15 a las 09:35 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
@@ -37,31 +37,30 @@ Estado del 2026-12-15 a las 00:05 (medido en el PC). Para pedir algo, edita [ban
 
 ---
 
-## Último parte: del 14 de diciembre de 2026
+## Último parte: del 15 de diciembre de 2026
 
-> Todo en verde por el lado de las máquinas; lo único parado sigue siendo lo tuyo (5 entregas sin abrir y el contrato sin datos), así que hoy pido solo cosas cortas y una decisión grande.
+> Las máquinas siguen en verde (con Inquietudes y lecturas en ámbar por la tarea de las 08:00); lo parado sigue siendo lo tuyo, así que repito las mismas tres cosas, más pequeñas, porque mañana es miércoles y hay evaluación.
 
 ## Tus 3 cosas de hoy
-1. **Decide con tu familia si seguís con la Casa de coleccionables** — lee `reports/La idea del millón.md` (20 min) y contesta en `bandeja.md`: «sigo», «aparco» o «dudas: …». Es el negocio con más recorrido hacia los 100k y la inversión es decisión vuestra.
-2. **Escribe solo UN párrafo de la newsletter nº 0** — en `borradores/2026-12-13-newsletter-numero-0.md`, 10 min, con una de las 3 ideas y tus palabras. El miércoles 16 (18:00) Nuevos negocios evalúa la prueba; con un párrafo y cuánto tardaste ya hay dato.
-3. **Envíate la copia del Radar de Talentos** — `copias\radar-talentos-codigo-2026-12-13.zip` a tu correo personal, 3 min. Es tu prueba de autoría antes de hablar de comisión en la agencia.
+1. **Contesta «sigo», «aparco» o «dudas: …» sobre la Casa de coleccionables** — en `bandeja.md`, 5 min: lee solo el resumen del principio de `reports/La idea del millón.md` (no hace falta el informe entero hoy). Es el negocio con más recorrido hacia los 100k; tu respuesta desbloquea lo que Nuevos negocios prepara el miércoles.
+2. **Escribe UN párrafo de la newsletter nº 0** — en `borradores/2026-12-13-newsletter-numero-0.md`, 10 min, y apunta cuánto tardaste. Mañana miércoles 16 (18:00) Nuevos negocios evalúa la prueba; si no la hiciste, no pasa nada: propondrá una versión aún más corta.
+3. **Envíate la copia del Radar de Talentos a tu correo personal** — `copias\radar-talentos-codigo-2026-12-13.zip`, 3 min. Es tu prueba de autoría antes de hablar de comisión en la agencia. Si prefieres aparcarla, dímelo en `bandeja.md` y la retiro.
 
 ## Cómo va cada departamento
 - 🟢 **Memoria**: al día (73 ideas en el cerebro). Sin pendientes.
-- 🟢 **Inquietudes y lecturas**: 5 entregas sin abrir (3, 4, 8, 11 y 13 dic). No pido más contenido; la orden de «negocios baratos de probar» sigue en curso.
-- 🟢 **Estrategia**: plan actualizado el 13/12; la palanca del contrato sigue parada por falta de datos tuyos.
-- 🟢 **Carrera (Radar de Talentos)**: en marcha; las últimas tareas tuvieron algún corte de internet, sin consecuencias.
-- 🟢 **Nuevos negocios**: Casa de coleccionables (N011) en «probando» y newsletter (N006) a evaluar el miércoles.
-- 🟢 **Ojeador**: 7 oportunidades vivas; la mejor, O001 (pyme valenciana sin relevo, 68 puntos), por debajo del umbral de 75: no la paso a negocios.
-- 🟢 **Familia (Radar de Suelo)**: bajo demanda, sin acción.
+- 🟡 **Inquietudes y lecturas**: última entrega el 13/12 (2 días) y 5 sin abrir por ti (3, 4, 8, 11 y 13 dic). Probable ordenador apagado a las 08:00. No pido más contenido; sigue la orden de «negocios baratos de probar». Para que funcione con el PC apagado falta el repositorio `radar-conocimiento` (tarea pendiente en tu lista).
+- 🟢 **Estrategia**: plan del 13/12; la palanca del contrato sigue parada por falta de datos tuyos.
+- 🟢 **Carrera (Radar de Talentos)**: recogida diaria al día (14/12 20:01). Sin acción.
+- 🟢 **Nuevos negocios**: N011 (Casa de coleccionables) y N006 (newsletter) en «probando»; 4 órdenes en curso, incluida la hoja de 5 preguntas para el abogado laboralista. Evaluación mañana.
+- 🟢 **Ojeador**: 7 oportunidades vivas; la mejor, O001 (68 puntos), por debajo del umbral de 75: no se pasa a negocios.
+- 🟢 **Familia (Radar de Suelo)**: bajo demanda; última exportación hace 14 días, sin acción.
 - ⚪ **Vacantes**: sin cambios (Finanzas, Secretaría, Marca esperan datos tuyos).
 
 ## Lo que he repartido
-- «Decidir con la familia lo de la Casa de coleccionables» → tarea n.º 1 de Santi.
-- «Consultar el contrato con un abogado laboralista» → orden a Nuevos negocios (hoja de 5 preguntas y vías de consulta gratis); la consulta real la harás tú cuando haya hueco.
+- Bandeja vacía hoy: nada nuevo que repartir. Las dos peticiones de ayer siguen en curso (tarea n.º 1 de Santi y orden del abogado a Nuevos negocios).
 
 ## Lo que ves solo desde aquí
-La consulta del contrato desbloquea dos cosas a la vez: la fila «Variable» (palanca 1) y la viabilidad de cualquier negocio con creadores (pacto de no competencia). Un solo dato tuyo mueve dos frentes; por eso la hoja de preguntas va ya a Nuevos negocios.
+Nada nuevo respecto a ayer: el contrato (fila «Variable» + pacto de no competencia) sigue siendo el dato que mueve dos frentes; la hoja de preguntas de Nuevos negocios es el camino corto para que lo consultes sin dudas.
 
 ## Una pregunta para ti
 ¿Marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? (5 min en el chat; desbloquea la vacante de Marca personal.)
