@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-16T10:35",
-  "donde": "pc",
+  "fecha": "2026-12-16T09:35",
+  "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
-      "partes_guardados": 3,
-      "ultimo_parte": "2026-12-15",
-      "decisiones_apuntadas": 15,
+      "partes_guardados": 4,
+      "ultimo_parte": "2026-12-16",
+      "decisiones_apuntadas": 16,
       "ideas_en_cerebro": 73,
       "avisos": [],
       "ordenes_pendientes": [],
@@ -27,7 +27,7 @@
       ],
       "enlaces_por_traducir": 0,
       "ideas_en_cerebro": 73,
-      "panel_encendido": true,
+      "panel_encendido": null,
       "avisos": [
         "Última entrega hace 3 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
         "Hay 5 entregas que Santi no ha abierto ni votado."
@@ -88,7 +88,8 @@
       "dias_sin_datos": 1,
       "panel_encendido": true,
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-16T10:35"
     },
     "negocios": {
       "semaforo": "verde",
@@ -127,7 +128,8 @@
       "panel_encendido": false,
       "avisos": [],
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-16T10:35"
     },
     "ocio": {
       "semaforo": "gris",
@@ -145,5 +147,5 @@
   ],
   "construccion": [],
   "bandeja": [],
-  "ultimo_parte": "2026-12-15"
+  "ultimo_parte": "2026-12-16"
 }
