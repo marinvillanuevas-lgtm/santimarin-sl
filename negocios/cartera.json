@@ -1,213 +1,214 @@
 {
-    "nota":  "La mantiene el agente de Nuevos negocios. Estados: idea, estudiando, probando, en_marcha, aparcada, descartada. Puntuación 0-100 (ver INSTRUCCIONES-NEGOCIOS.md). Las cifras de potencial son estimaciones iniciales sin estudiar.",
-    "ideas":  [
-                  {
-                      "id":  "N001",
-                      "nombre":  "Licenciar el Radar de Talentos",
-                      "que_es":  "Ofrecer el Radar de Talentos (detección de creadores por rendimiento frente a su propia media) como herramienta de pago o a cambio de comisión: a tu agencia o a otras agencias y marcas.",
-                      "de_donde":  [
-                                       "I0001",
-                                       "I0062",
-                                       "I0066",
-                                       "plan.md: decisión de la semana"
-                                   ],
-                      "para_quien":  "Agencias de talento y de marketing de influencers en España.",
-                      "coste_para_empezar":  "0 € (ya está construido).",
-                      "potencial_eur_ano":  "2.000–15.000 (estimación sin estudiar)",
-                      "riesgos":  "Propiedad del software si se mezcla con el trabajo de la agencia (art. 97.4 LPI); pacto de no competencia; datos de terceros (Apify en zona gris).",
-                      "primer_paso":  "Decidir con quién hablar primero y preparar una demo de 5 min con datos públicos (revisar antes el contrato).",
-                      "estado":  "idea",
-                      "puntuacion":  62,
-                      "actualizado":  "2026-12-13"
-                  },
-                  {
-                      "id":  "N002",
-                      "nombre":  "Intermediar licencias de catálogo de vídeo",
-                      "que_es":  "Conectar creadores con vídeos antiguos que siguen sumando visitas con compradores de catálogo (canales FAST, productoras de pódcast/vídeo) y cobrar un % del dinero nuevo que entra.",
-                      "de_donde":  [
-                                       "I0045",
-                                       "I0048",
-                                       "I0064"
-                                   ],
-                      "para_quien":  "Creadores con catálogo largo y compradores como canales FAST o productoras en español.",
-                      "coste_para_empezar":  "0 €.",
-                      "potencial_eur_ano":  "1.000–10.000 (estimación sin estudiar)",
-                      "riesgos":  "Que choque con la agencia si son creadores de su cartera; contratos de licencia.",
-                      "primer_paso":  "Averiguar quién compra catálogo en español y cómo paga (investigación, sin contactar).",
-                      "estado":  "archivada",
-                      "puntuacion":  52,
-                      "actualizado":  "2026-12-13"
-                  },
-                  {
-                      "id":  "N003",
-                      "nombre":  "Recepcionista de IA para negocios locales",
-                      "que_es":  "Servicio que atiende llamadas y mensajes perdidos de negocios locales (talleres, clínicas, inmobiliarias) con IA y les pasa citas y avisos.",
-                      "de_donde":  [
-                                       "I0016",
-                                       "I0026",
-                                       "I0027"
-                                   ],
-                      "para_quien":  "Pequeños negocios de tu zona que pierden clientes por no coger el teléfono.",
-                      "coste_para_empezar":  "0 € para la prueba; las herramientas de voz con IA suelen ser de pago (avisar antes de cualquier gasto).",
-                      "potencial_eur_ano":  "3.000–20.000 (estimación sin estudiar)",
-                      "riesgos":  "Protección de datos de los clientes del negocio; coste de las herramientas; soporte técnico.",
-                      "primer_paso":  "Contar, con 5 negocios conocidos, cuántas llamadas pierden a la semana (preguntando tú en persona).",
-                      "estado":  "archivada",
-                      "puntuacion":  47,
-                      "actualizado":  "2026-12-13"
-                  },
-                  {
-                      "id":  "N004",
-                      "nombre":  "Diagnóstico de canal para creadores pequeños",
-                      "que_es":  "Un informe sencillo, hecho con tus herramientas, sobre cómo rinde un creador frente a su propia media y qué 3 marcas le encajan. Gratis como gancho o de pago como servicio.",
-                      "de_donde":  [
-                                       "I0001",
-                                       "I0072",
-                                       "I0067"
-                                   ],
-                      "para_quien":  "Creadores de 10.000–100.000 seguidores sin agencia.",
-                      "coste_para_empezar":  "0 €.",
-                      "potencial_eur_ano":  "1.000–6.000 como servicio; más si sirve para fichar (estimación sin estudiar)",
-                      "riesgos":  "Puede chocar con tu agencia si es su mismo negocio: revisar el contrato.",
-                      "primer_paso":  "Hacer 1 diagnóstico de prueba con un creador público y medir cuánto tarda.",
-                      "estado":  "idea",
-                      "puntuacion":  60,
-                      "actualizado":  "2026-12-13"
-                  },
-                  {
-                      "id":  "N005",
-                      "nombre":  "Radar de Suelo como servicio para otras constructoras",
-                      "que_es":  "Ofrecer a constructoras y promotoras pequeñas el buscador de suelo edificable que ya usa la constructora familiar.",
-                      "de_donde":  [
-                                       "I0027",
-                                       "radar-suelo"
-                                   ],
-                      "para_quien":  "Constructoras y promotoras pequeñas y medianas.",
-                      "coste_para_empezar":  "0 € (ya está construido).",
-                      "potencial_eur_ano":  "2.000–15.000 (estimación sin estudiar)",
-                      "riesgos":  "Que la familia no quiera dar la herramienta a la competencia; licencias de los datos públicos usados.",
-                      "primer_paso":  "Preguntar a tus hermanos si les parece bien y a quién no se le podría ofrecer.",
-                      "estado":  "idea",
-                      "puntuacion":  59,
-                      "actualizado":  "2026-12-13"
-                  },
-                  {
-                      "id":  "N006",
-                      "nombre":  "Newsletter en castellano sobre el negocio de los creadores",
-                      "que_es":  "Publicar cada semana lo mejor de lo que aprende el Radar de Conocimiento (traducido y aplicado a España): construye reconocimiento y, con el tiempo, patrocinio o suscripciones.",
-                      "de_donde":  [
-                                       "I0017",
-                                       "I0054",
-                                       "radar-conocimiento"
-                                   ],
-                      "para_quien":  "Managers, creadores y gente de marketing en España y Latinoamérica.",
-                      "coste_para_empezar":  "0 € (Substack o similar es gratis).",
-                      "potencial_eur_ano":  "0–10.000 a 2 años (estimación sin estudiar); el valor principal es el reconocimiento",
-                      "riesgos":  "Derechos de autor de lo que se resume (solo resúmenes propios, nunca copias); exponerse en público (pregunta pendiente sobre marca personal).",
-                      "primer_paso":  "Escribir un número de prueba privado (3 ideas del cerebro) y medir el tiempo: ficha N006. Santi dijo SÍ el 13/12/2026; esqueleto en borradores/2026-12-13-newsletter-numero-0.md. Seguir si tarda ≤3 h y le gusta; aparcar si \u003e5 h o le pesa.",
-                      "estado":  "probando",
-                      "puntuacion":  65,
-                      "actualizado":  "2026-12-13",
-                      "ficha":  "negocios/fichas/N006.md"
-                  },
-                  {
-                      "id":  "N007",
-                      "nombre":  "Cena/quedada mensual de networking de managers y creadores",
-                      "que_es":  "Una quedada pequeña y regular (8–12 personas) en tu ciudad entre managers, creadores y gente de marcas: comunidad presencial que con el tiempo puede tener patrocinio o entrada.",
-                      "de_donde":  [
-                                       "I0027",
-                                       "I0068",
-                                       "espejo/radar-conocimiento/perfil.md: zona genio eventos y networking"
-                                   ],
-                      "para_quien":  "Managers, creadores y personas de marcas de tu zona; patrocinadores (locales, herramientas) si crece.",
-                      "coste_para_empezar":  "0 € (cada uno paga su consumición).",
-                      "potencial_eur_ano":  "0–6.000 a 2 años (estimación sin estudiar); el valor principal son contactos y reconocimiento",
-                      "riesgos":  "No usar contactos ni información de la agencia; ojo con ser introvertido (E 2/5): dosificar; no organizar eventos que compitan con la agencia.",
-                      "primer_paso":  "Apuntar 8 nombres a los que invitarías (sin contactar todavía) y comprobar que ninguno es cliente de la agencia.",
-                      "estado":  "idea",
-                      "puntuacion":  63,
-                      "actualizado":  "2026-12-13"
-                  },
-                  {
-                      "id":  "N008",
-                      "nombre":  "La fábrica como serie: contenido que vende casas",
-                      "que_es":  "Canal y serie propia de la fábrica de Riba-roja (cómo se construye una casa industrializada), dirigida por Santi, pagada con patrocinios de proveedores de materiales y que genera clientes de casas.",
-                      "de_donde":  [
-                                       "Estudio a fondo 13/12/2026 (negocios/informes/2026-12-13-estudio-a-fondo.md)"
-                                   ],
-                      "para_quien":  "Familias que quieren casa unifamiliar (clientes) y marcas de materiales (patrocinadores).",
-                      "coste_para_empezar":  "~0 € (móvil y el tiempo de Santi); más adelante un editor/videógrafo ⚠️ gasto.",
-                      "potencial_eur_ano":  "Cada casa extra de 150 m² deja ~150.000 € de margen bruto a la empresa (est.); patrocinios de miles de € por temporada (est.)",
-                      "riesgos":  "Que no haya clientes atribuibles (no hay casos españoles medidos); publicidad de vivienda (Ley 8/2004 CV) y no prometer precios/plazos en vídeo; RD 444/2024 y AUTOCONTROL si se hace publicidad.",
-                      "primer_paso":  "Grabar con el móvil 3 piezas cortas de la fábrica y medir respuesta durante 4 semanas.",
-                      "estado":  "idea",
-                      "puntuacion":  81,
-                      "actualizado":  "2026-12-13"
-                  },
-                  {
-                      "id":  "N009",
-                      "nombre":  "Contratista industrializado para la vivienda pública",
-                      "que_es":  "Presentarse a concursos de la Generalitat y Casa 47 de vivienda asequible industrializada (lotes de 28–35 viviendas, 6–12 M€), solos o en UTE.",
-                      "de_donde":  [
-                                       "Estudio a fondo 13/12/2026 (negocios/informes/2026-12-13-estudio-a-fondo.md)"
-                                   ],
-                      "para_quien":  "Generalitat Valenciana (Plan Vive / EVHA) y Casa 47 (antes SEPES).",
-                      "coste_para_empezar":  "0 € para estudiar pliegos; presentarse exige avales y clasificación ⚠️ gasto/capital.",
-                      "potencial_eur_ano":  "Contratos de 6–12 M€ por lote (dato); margen no publicado.",
-                      "riesgos":  "Márgenes ajustados, avales, plazos de cobro, capacidad de la fábrica, competencia (Avintia, AEDAS, Cecotec-inHAUS). — DESCARTADA por Santi el 13/12/2026: no entra en construcción/inmobiliario ni concursos públicos.",
-                      "primer_paso":  "Descargar 2 pliegos ya adjudicados (Albal, Torrent) y comparar su precio por m² con vuestro coste real.",
-                      "estado":  "descartada",
-                      "puntuacion":  78,
-                      "actualizado":  "2026-12-13"
-                  },
-                  {
-                      "id":  "N010",
-                      "nombre":  "Proveedor de los que construyen para alquilar",
-                      "que_es":  "Ser el fabricante industrializado de promotores de vivienda en alquiler (build-to-rent) en la zona de Valencia; Santi abre puertas, el hermano cierra números.",
-                      "de_donde":  [
-                                       "Estudio a fondo 13/12/2026 (negocios/informes/2026-12-13-estudio-a-fondo.md)"
-                                   ],
-                      "para_quien":  "Promotores y fondos de alquiler (p. ej., Cyblo, Jecama, AEDAS).",
-                      "coste_para_empezar":  "0 € (presentación y reuniones).",
-                      "potencial_eur_ano":  "Contratos de varios M€ por promoción (est.); mercado de ~7.300 M€ en 2026 (EY).",
-                      "riesgos":  "Ciclos largos (12–24 meses), regulación de alquiler, dependencia de pocos clientes. — DESCARTADA por Santi el 13/12/2026: no entra en construcción/inmobiliario ni concursos públicos.",
-                      "primer_paso":  "Lista de 10 promotores de alquiler activos en Valencia y una presentación de 1 página de la fábrica.",
-                      "estado":  "descartada",
-                      "puntuacion":  72,
-                      "actualizado":  "2026-12-13"
-                  },
-                  {
-                      "id":  "N011",
-                      "nombre":  "Casa de coleccionables (la idea del millón)",
-                      "que_es":  "Negocio de cartas coleccionables (Pokémon, One Piece) en la Comunitat Valenciana: tienda con torneos (da acceso al cupo oficial de Bandai), red de 40–55 máquinas de sobres SELLADOS a precio fijo en centros comerciales (motor de escala), venta online + Cardmarket, importación legal de producto japonés y servicio de gradeo. Contenido con creadores de fuera de la agencia.",
-                      "de_donde":  [
-                                       "reports/La idea del millón.md (13/12/2026)",
-                                       "negocios/casa-coleccionables/"
-                                   ],
-                      "para_quien":  "Coleccionistas y jugadores en España y Europa (Cardmarket: España es su 3.º país).",
-                      "coste_para_empezar":  "Fase 1: 100–220k € (est.) ⚠️💶; primer mes de preparación 0–1.800 € (est.).",
-                      "potencial_eur_ano":  "Escenario base ~1,15 M€ de facturación y ~110k €/año de resultado en los meses 13–24 (est.); prudente ~495k €, bueno ~2,1 M€.",
-                      "riesgos":  "Cupo de producto (Bandai prioriza tiendas con eventos); competencia en máquinas (Olevending, SobriX); reimpresiones/burbuja; ⚠️ pacto de no competencia de Santi; ⚠️ breaks/sobres misterio pueden ser juego: solo sellado a precio fijo; aduanas e IVA en regla.",
-                      "primer_paso":  "Semana 1: Santi y la familia leen el estudio y deciden si siguen; visitar El Friki Bunker y Sweet Cards; pedir presupuesto de 5 máquinas piloto (borradores listos en negocios/casa-coleccionables/).",
-                      "estado":  "probando",
-                      "puntuacion":  82,
-                      "actualizado":  "2026-12-13"
-                  },
-                  {
-                      "id":  "N012",
-                      "nombre":  "Compra de catálogos musicales maduros",
-                      "que_es":  "Comprar derechos de canciones con años de royalties estables (Royalty Exchange y similares); ingresos desde el primer mes. El foso es solo el capital y el criterio.",
-                      "de_donde":  [
-                                       "Estudio «capital como barrera» 13/12/2026 (negocios/informes/2026-12-13-capital-como-barrera.md)"
-                                   ],
-                      "para_quien":  "Cobran las sociedades de gestión y plataformas; vendedores: autores y editoriales.",
-                      "coste_para_empezar":  "0 € para analizar operaciones públicas; comprar exige capital ⚠️💶 (operación media ~83.000 $).",
-                      "potencial_eur_ano":  "Rendimiento implícito ~7–12 % anual sobre lo invertido (est.)",
-                      "riesgos":  "Pagar un múltiplo alto; caída de escuchas; no compite con la agencia. Es una inversión: decisión de la familia, no consejo personalizado.",
-                      "primer_paso":  "Seguir 10 operaciones cerradas en Royalty Exchange y anotar múltiplo y antigüedad.",
-                      "estado":  "idea",
-                      "puntuacion":  67,
-                      "actualizado":  "2026-12-13"
-                  }
-              ]
+    "nota": "La mantiene el agente de Nuevos negocios. Estados: idea, estudiando, probando, en_marcha, aparcada, descartada. Puntuación 0-100 (ver INSTRUCCIONES-NEGOCIOS.md). Las cifras de potencial son estimaciones iniciales sin estudiar.",
+    "ideas": [
+        {
+            "id": "N001",
+            "nombre": "Licenciar el Radar de Talentos",
+            "que_es": "Ofrecer el Radar de Talentos (detección de creadores por rendimiento frente a su propia media) como herramienta de pago o a cambio de comisión: a tu agencia o a otras agencias y marcas.",
+            "de_donde": [
+                "I0001",
+                "I0062",
+                "I0066",
+                "plan.md: decisión de la semana"
+            ],
+            "para_quien": "Agencias de talento y de marketing de influencers en España.",
+            "coste_para_empezar": "0 € (ya está construido).",
+            "potencial_eur_ano": "2.000–15.000 (estimación sin estudiar)",
+            "riesgos": "Propiedad del software si se mezcla con el trabajo de la agencia (art. 97.4 LPI); pacto de no competencia; datos de terceros (Apify en zona gris).",
+            "primer_paso": "Decidir con quién hablar primero y preparar una demo de 5 min con datos públicos (revisar antes el contrato).",
+            "estado": "idea",
+            "puntuacion": 62,
+            "actualizado": "2026-12-13"
+        },
+        {
+            "id": "N002",
+            "nombre": "Intermediar licencias de catálogo de vídeo",
+            "que_es": "Conectar creadores con vídeos antiguos que siguen sumando visitas con compradores de catálogo (canales FAST, productoras de pódcast/vídeo) y cobrar un % del dinero nuevo que entra.",
+            "de_donde": [
+                "I0045",
+                "I0048",
+                "I0064"
+            ],
+            "para_quien": "Creadores con catálogo largo y compradores como canales FAST o productoras en español.",
+            "coste_para_empezar": "0 €.",
+            "potencial_eur_ano": "1.000–10.000 (estimación sin estudiar)",
+            "riesgos": "Que choque con la agencia si son creadores de su cartera; contratos de licencia.",
+            "primer_paso": "Averiguar quién compra catálogo en español y cómo paga (investigación, sin contactar).",
+            "estado": "archivada",
+            "puntuacion": 52,
+            "actualizado": "2026-12-13"
+        },
+        {
+            "id": "N003",
+            "nombre": "Recepcionista de IA para negocios locales",
+            "que_es": "Servicio que atiende llamadas y mensajes perdidos de negocios locales (talleres, clínicas, inmobiliarias) con IA y les pasa citas y avisos.",
+            "de_donde": [
+                "I0016",
+                "I0026",
+                "I0027"
+            ],
+            "para_quien": "Pequeños negocios de tu zona que pierden clientes por no coger el teléfono.",
+            "coste_para_empezar": "0 € para la prueba; las herramientas de voz con IA suelen ser de pago (avisar antes de cualquier gasto).",
+            "potencial_eur_ano": "3.000–20.000 (estimación sin estudiar)",
+            "riesgos": "Protección de datos de los clientes del negocio; coste de las herramientas; soporte técnico.",
+            "primer_paso": "Contar, con 5 negocios conocidos, cuántas llamadas pierden a la semana (preguntando tú en persona).",
+            "estado": "archivada",
+            "puntuacion": 47,
+            "actualizado": "2026-12-13"
+        },
+        {
+            "id": "N004",
+            "nombre": "Diagnóstico de canal para creadores pequeños",
+            "que_es": "Un informe sencillo, hecho con tus herramientas, sobre cómo rinde un creador frente a su propia media y qué 3 marcas le encajan. Gratis como gancho o de pago como servicio.",
+            "de_donde": [
+                "I0001",
+                "I0072",
+                "I0067"
+            ],
+            "para_quien": "Creadores de 10.000–100.000 seguidores sin agencia.",
+            "coste_para_empezar": "0 €.",
+            "potencial_eur_ano": "1.000–6.000 como servicio; más si sirve para fichar (estimación sin estudiar)",
+            "riesgos": "Puede chocar con tu agencia si es su mismo negocio: revisar el contrato.",
+            "primer_paso": "Hacer 1 diagnóstico de prueba con un creador público y medir cuánto tarda.",
+            "estado": "idea",
+            "puntuacion": 60,
+            "actualizado": "2026-12-13"
+        },
+        {
+            "id": "N005",
+            "nombre": "Radar de Suelo como servicio para otras constructoras",
+            "que_es": "Ofrecer a constructoras y promotoras pequeñas el buscador de suelo edificable que ya usa la constructora familiar.",
+            "de_donde": [
+                "I0027",
+                "radar-suelo"
+            ],
+            "para_quien": "Constructoras y promotoras pequeñas y medianas.",
+            "coste_para_empezar": "0 € (ya está construido).",
+            "potencial_eur_ano": "2.000–15.000 (estimación sin estudiar)",
+            "riesgos": "Que la familia no quiera dar la herramienta a la competencia; licencias de los datos públicos usados. — APARCADA 16/12: Santi dijo el 13/12 «nada de construcción ni inmobiliario»; a falta de que confirme si esto también lo incluye.",
+            "primer_paso": "Preguntar a tus hermanos si les parece bien y a quién no se le podría ofrecer.",
+            "estado": "aparcada",
+            "puntuacion": 59,
+            "actualizado": "2026-12-16"
+        },
+        {
+            "id": "N006",
+            "nombre": "Newsletter en castellano sobre el negocio de los creadores",
+            "que_es": "Publicar cada semana lo mejor de lo que aprende el Radar de Conocimiento (traducido y aplicado a España): construye reconocimiento y, con el tiempo, patrocinio o suscripciones.",
+            "de_donde": [
+                "I0017",
+                "I0054",
+                "radar-conocimiento"
+            ],
+            "para_quien": "Managers, creadores y gente de marketing en España y Latinoamérica.",
+            "coste_para_empezar": "0 € (Substack o similar es gratis).",
+            "potencial_eur_ano": "0–10.000 a 2 años (estimación sin estudiar); el valor principal es el reconocimiento",
+            "riesgos": "Derechos de autor de lo que se resume (solo resúmenes propios, nunca copias); exponerse en público (pregunta pendiente sobre marca personal).",
+            "primer_paso": "Escribir un número de prueba privado (3 ideas del cerebro) y medir el tiempo: ficha N006. Santi dijo SÍ el 13/12/2026; esqueleto en borradores/2026-12-13-newsletter-numero-0.md. Seguir si tarda ≤3 h y le gusta; aparcar si >5 h o le pesa. 16/12: el borrador sigue en blanco (sin tiempo ni nota); no se da por fallido: versión más corta propuesta (1 párrafo, 10 min).",
+            "estado": "probando",
+            "puntuacion": 65,
+            "actualizado": "2026-12-16",
+            "ficha": "negocios/fichas/N006.md"
+        },
+        {
+            "id": "N007",
+            "nombre": "Cena/quedada mensual de networking de managers y creadores",
+            "que_es": "Una quedada pequeña y regular (8–12 personas) en tu ciudad entre managers, creadores y gente de marcas: comunidad presencial que con el tiempo puede tener patrocinio o entrada.",
+            "de_donde": [
+                "I0027",
+                "I0068",
+                "espejo/radar-conocimiento/perfil.md: zona genio eventos y networking"
+            ],
+            "para_quien": "Managers, creadores y personas de marcas de tu zona; patrocinadores (locales, herramientas) si crece.",
+            "coste_para_empezar": "0 € (cada uno paga su consumición).",
+            "potencial_eur_ano": "0–6.000 a 2 años (estimación sin estudiar); el valor principal son contactos y reconocimiento",
+            "riesgos": "No usar contactos ni información de la agencia; ojo con ser introvertido (E 2/5): dosificar; no organizar eventos que compitan con la agencia.",
+            "primer_paso": "Apuntar 8 nombres a los que invitarías (sin contactar todavía) y comprobar que ninguno es cliente de la agencia.",
+            "estado": "idea",
+            "puntuacion": 63,
+            "actualizado": "2026-12-13"
+        },
+        {
+            "id": "N008",
+            "nombre": "La fábrica como serie: contenido que vende casas",
+            "que_es": "Canal y serie propia de la fábrica de Riba-roja (cómo se construye una casa industrializada), dirigida por Santi, pagada con patrocinios de proveedores de materiales y que genera clientes de casas.",
+            "de_donde": [
+                "Estudio a fondo 13/12/2026 (negocios/informes/2026-12-13-estudio-a-fondo.md)"
+            ],
+            "para_quien": "Familias que quieren casa unifamiliar (clientes) y marcas de materiales (patrocinadores).",
+            "coste_para_empezar": "~0 € (móvil y el tiempo de Santi); más adelante un editor/videógrafo ⚠️ gasto.",
+            "potencial_eur_ano": "Cada casa extra de 150 m² deja ~150.000 € de margen bruto a la empresa (est.); patrocinios de miles de € por temporada (est.)",
+            "riesgos": "Que no haya clientes atribuibles (no hay casos españoles medidos); publicidad de vivienda (Ley 8/2004 CV) y no prometer precios/plazos en vídeo; RD 444/2024 y AUTOCONTROL si se hace publicidad.",
+            "primer_paso": "Pedir permiso a la familia y grabar 3 clips con el móvil en la fábrica (privado, sin publicar); medir tiempo y nota. Ficha: negocios/fichas/N008.md. Publicar solo tras la consulta al laboralista.",
+            "estado": "estudiando",
+            "puntuacion": 81,
+            "actualizado": "2026-12-16",
+            "ficha": "negocios/fichas/N008.md"
+        },
+        {
+            "id": "N009",
+            "nombre": "Contratista industrializado para la vivienda pública",
+            "que_es": "Presentarse a concursos de la Generalitat y Casa 47 de vivienda asequible industrializada (lotes de 28–35 viviendas, 6–12 M€), solos o en UTE.",
+            "de_donde": [
+                "Estudio a fondo 13/12/2026 (negocios/informes/2026-12-13-estudio-a-fondo.md)"
+            ],
+            "para_quien": "Generalitat Valenciana (Plan Vive / EVHA) y Casa 47 (antes SEPES).",
+            "coste_para_empezar": "0 € para estudiar pliegos; presentarse exige avales y clasificación ⚠️ gasto/capital.",
+            "potencial_eur_ano": "Contratos de 6–12 M€ por lote (dato); margen no publicado.",
+            "riesgos": "Márgenes ajustados, avales, plazos de cobro, capacidad de la fábrica, competencia (Avintia, AEDAS, Cecotec-inHAUS). — DESCARTADA por Santi el 13/12/2026: no entra en construcción/inmobiliario ni concursos públicos.",
+            "primer_paso": "Descargar 2 pliegos ya adjudicados (Albal, Torrent) y comparar su precio por m² con vuestro coste real.",
+            "estado": "descartada",
+            "puntuacion": 78,
+            "actualizado": "2026-12-13"
+        },
+        {
+            "id": "N010",
+            "nombre": "Proveedor de los que construyen para alquilar",
+            "que_es": "Ser el fabricante industrializado de promotores de vivienda en alquiler (build-to-rent) en la zona de Valencia; Santi abre puertas, el hermano cierra números.",
+            "de_donde": [
+                "Estudio a fondo 13/12/2026 (negocios/informes/2026-12-13-estudio-a-fondo.md)"
+            ],
+            "para_quien": "Promotores y fondos de alquiler (p. ej., Cyblo, Jecama, AEDAS).",
+            "coste_para_empezar": "0 € (presentación y reuniones).",
+            "potencial_eur_ano": "Contratos de varios M€ por promoción (est.); mercado de ~7.300 M€ en 2026 (EY).",
+            "riesgos": "Ciclos largos (12–24 meses), regulación de alquiler, dependencia de pocos clientes. — DESCARTADA por Santi el 13/12/2026: no entra en construcción/inmobiliario ni concursos públicos.",
+            "primer_paso": "Lista de 10 promotores de alquiler activos en Valencia y una presentación de 1 página de la fábrica.",
+            "estado": "descartada",
+            "puntuacion": 72,
+            "actualizado": "2026-12-13"
+        },
+        {
+            "id": "N011",
+            "nombre": "Casa de coleccionables (la idea del millón)",
+            "que_es": "Negocio de cartas coleccionables (Pokémon, One Piece) en la Comunitat Valenciana: tienda con torneos (da acceso al cupo oficial de Bandai), red de 40–55 máquinas de sobres SELLADOS a precio fijo en centros comerciales (motor de escala), venta online + Cardmarket, importación legal de producto japonés y servicio de gradeo. Contenido con creadores de fuera de la agencia.",
+            "de_donde": [
+                "reports/La idea del millón.md (13/12/2026)",
+                "negocios/casa-coleccionables/"
+            ],
+            "para_quien": "Coleccionistas y jugadores en España y Europa (Cardmarket: España es su 3.º país).",
+            "coste_para_empezar": "Fase 1: 100–220k € (est.) ⚠️💶; primer mes de preparación 0–1.800 € (est.).",
+            "potencial_eur_ano": "Escenario base ~1,15 M€ de facturación y ~110k €/año de resultado en los meses 13–24 (est.); prudente ~495k €, bueno ~2,1 M€.",
+            "riesgos": "Cupo de producto (Bandai prioriza tiendas con eventos); competencia en máquinas (Olevending, SobriX); reimpresiones/burbuja; ⚠️ pacto de no competencia de Santi; ⚠️ breaks/sobres misterio pueden ser juego: solo sellado a precio fijo; aduanas e IVA en regla.",
+            "primer_paso": "Semana 1: Santi y la familia leen el estudio y deciden si siguen; visitar El Friki Bunker y Sweet Cards; pedir presupuesto de 5 máquinas piloto (borradores listos en negocios/casa-coleccionables/). Cifras comprobadas 16/12 (máquinas, Cardmarket, PSA, Bandai) en negocios/casa-coleccionables/checklist-30-dias.md. Máquina nueva desde 8.229 € + IVA; reacondicionada 3.600–4.700 €.",
+            "estado": "probando",
+            "puntuacion": 82,
+            "actualizado": "2026-12-16"
+        },
+        {
+            "id": "N012",
+            "nombre": "Compra de catálogos musicales maduros",
+            "que_es": "Comprar derechos de canciones con años de royalties estables (Royalty Exchange y similares); ingresos desde el primer mes. El foso es solo el capital y el criterio.",
+            "de_donde": [
+                "Estudio «capital como barrera» 13/12/2026 (negocios/informes/2026-12-13-capital-como-barrera.md)"
+            ],
+            "para_quien": "Cobran las sociedades de gestión y plataformas; vendedores: autores y editoriales.",
+            "coste_para_empezar": "0 € para analizar operaciones públicas; comprar exige capital ⚠️💶 (operación media ~83.000 $).",
+            "potencial_eur_ano": "Rendimiento implícito ~7–12 % anual sobre lo invertido (est.)",
+            "riesgos": "Pagar un múltiplo alto; caída de escuchas; no compite con la agencia. Es una inversión: decisión de la familia, no consejo personalizado.",
+            "primer_paso": "Seguir 10 operaciones cerradas en Royalty Exchange y anotar múltiplo y antigüedad.",
+            "estado": "idea",
+            "puntuacion": 67,
+            "actualizado": "2026-12-13"
+        }
+    ]
 }

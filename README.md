@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-16 a las 16:05 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-16 a las 17:06 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
@@ -19,10 +19,7 @@ Estado del 2026-12-16 a las 16:05 (medido en el PC). Para pedir algo, edita [ban
   - Orden pendiente: 2026-12-13 · Desde el 13/12 existe Santimarín SL (ver C:\Users\santy\CLAUDE\santimarin-sl\ADN.md, sección «Las áreas de Santi»). El plan hacia los 100k no debe girar solo alrededor de la gestión de talento: añade una palanca de **nuevos negocios propios** (aunque sea en «Explorando») y ten en cuenta las finanzas personales. Santi lleva sin abrir entregas desde el 2/12: pide menos cosas y más cortas.
 - 🟢 **Carrera** — Radar de Talentos (herramienta de tu trabajo actual)
 - 🟢 **Nuevos negocios** — Agente de Nuevos negocios
-  - Orden pendiente: 2026-12-13 · Santi dijo SÍ a probar N006 (13/12). Ya está en «probando». El miércoles evalúa la prueba: mira si rellenó borradores/2026-12-13-newsletter-numero-0.md (tiempo y nota 1-5) o si dejó algo en bandeja.md, y aplica los criterios de seguir/aparcar de la ficha. Si no lo ha hecho, no lo des por fallido: propón una versión aún más corta.
-  - Orden pendiente: 2026-12-13 · Lee negocios/informes/2026-12-13-estudio-a-fondo.md (estudio a fondo pedido por Santi) y haz la ficha a fondo solo de N008 (la fábrica como serie). CORRECCIÓN de Santi: nada de construcción, inmobiliario ni concursos públicos; N009 y N010 descartadas. Espera al estudio «capital como barrera» que llega hoy.
   - Orden pendiente: 2026-12-13 · Proyecto activo: Casa de coleccionables (N011, estado probando). Cada miércoles, en vez de una idea nueva, avanza este proyecto: revisa negocios/casa-coleccionables/ y reports/La idea del millón.md, comprueba cifras pendientes (precio de máquinas, comisiones de Cardmarket y PSA Europa, requisitos Bandai), actualiza checklist-30-dias.md y deja en el informe qué falta y qué decisión toca a Santi.
-  - Orden pendiente: 2026-12-14 · Santi quiere consultar su contrato (pacto de no competencia y propiedad de lo que crea) con un abogado laboralista ANTES de montar nada con creadores. Prepara en negocios/informes/ una hoja de 1 página: las 5 preguntas exactas que debe hacer y cómo conseguir consulta gratis o barata (sindicato, colegio de abogados, turno de oficio/orientación jurídica). Todo gratis y legal; no contactes a nadie.
 - 🟢 **Ojeador de oportunidades (M&A)** — Ojeador de oportunidades
 - 🟢 **Familia** — Radar de Suelo (constructora familiar)
 - ⚪ **Tiempo libre** — Lector de Pokémon Añil

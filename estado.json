@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-16T16:05",
-  "donde": "pc",
+  "fecha": "2026-12-16T17:06",
+  "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
@@ -27,7 +27,7 @@
       ],
       "enlaces_por_traducir": 0,
       "ideas_en_cerebro": 73,
-      "panel_encendido": true,
+      "panel_encendido": null,
       "avisos": [
         "Última entrega hace 3 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
         "Hay 5 entregas que Santi no ha abierto ni votado."
@@ -88,27 +88,27 @@
       "dias_sin_datos": 0,
       "panel_encendido": true,
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-16T16:05"
     },
     "negocios": {
       "semaforo": "verde",
       "ideas_por_estado": {
-        "idea": 6,
+        "idea": 4,
         "archivada": 2,
+        "aparcada": 1,
         "probando": 2,
+        "estudiando": 1,
         "descartada": 2
       },
       "mejor_idea": "N011 Casa de coleccionables (la idea del millón) (82)",
-      "fichas_hechas": 1,
-      "ultimo_informe": "2026-12-13",
+      "fichas_hechas": 2,
+      "ultimo_informe": "2026-12-16",
       "avisos": [],
       "ordenes_pendientes": [
-        "2026-12-13 · Santi dijo SÍ a probar N006 (13/12). Ya está en «probando». El miércoles evalúa la prueba: mira si rellenó borradores/2026-12-13-newsletter-numero-0.md (tiempo y nota 1-5) o si dejó algo en bandeja.md, y aplica los criterios de seguir/aparcar de la ficha. Si no lo ha hecho, no lo des por fallido: propón una versión aún más corta.",
-        "2026-12-13 · Lee negocios/informes/2026-12-13-estudio-a-fondo.md (estudio a fondo pedido por Santi) y haz la ficha a fondo solo de N008 (la fábrica como serie). CORRECCIÓN de Santi: nada de construcción, inmobiliario ni concursos públicos; N009 y N010 descartadas. Espera al estudio «capital como barrera» que llega hoy.",
-        "2026-12-13 · Proyecto activo: Casa de coleccionables (N011, estado probando). Cada miércoles, en vez de una idea nueva, avanza este proyecto: revisa negocios/casa-coleccionables/ y reports/La idea del millón.md, comprueba cifras pendientes (precio de máquinas, comisiones de Cardmarket y PSA Europa, requisitos Bandai), actualiza checklist-30-dias.md y deja en el informe qué falta y qué decisión toca a Santi.",
-        "2026-12-14 · Santi quiere consultar su contrato (pacto de no competencia y propiedad de lo que crea) con un abogado laboralista ANTES de montar nada con creadores. Prepara en negocios/informes/ una hoja de 1 página: las 5 preguntas exactas que debe hacer y cómo conseguir consulta gratis o barata (sindicato, colegio de abogados, turno de oficio/orientación jurídica). Todo gratis y legal; no contactes a nadie."
+        "2026-12-13 · Proyecto activo: Casa de coleccionables (N011, estado probando). Cada miércoles, en vez de una idea nueva, avanza este proyecto: revisa negocios/casa-coleccionables/ y reports/La idea del millón.md, comprueba cifras pendientes (precio de máquinas, comisiones de Cardmarket y PSA Europa, requisitos Bandai), actualiza checklist-30-dias.md y deja en el informe qué falta y qué decisión toca a Santi."
       ],
-      "ordenes_hechas": 1
+      "ordenes_hechas": 4
     },
     "oportunidades": {
       "semaforo": "verde",
@@ -127,7 +127,8 @@
       "panel_encendido": false,
       "avisos": [],
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-16T16:05"
     },
     "ocio": {
       "semaforo": "gris",
