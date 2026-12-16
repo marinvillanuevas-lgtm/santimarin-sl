@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-15T19:31",
+  "actualizado": "2026-12-16T09:03",
   "criterios": {
     "grafica_mrbeast": {
       "nombre": "Gráfica de MrBeast",
       "idea": "I0001",
       "explicacion": "Creadores que superan su propia línea vídeo a vídeo, arrancan fuerte y cuyos vídeos largos YouTube empuja: huellas públicas de buen CTR y retención.",
       "enlace": "http://localhost:8765/#radar/grafica",
-      "total": 74,
-      "sin_agencia": 70,
+      "total": 69,
+      "sin_agencia": 66,
       "creadores": [
         {
           "nombre": "Plopli",
@@ -20,6 +20,18 @@
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCkgdko07L0CQ0hGFDA8Ugeg"
+        },
+        {
+          "nombre": "Garrus",
+          "handle": "@srgarrus",
+          "suscriptores": 383000,
+          "puntuacion": 97,
+          "constancia": "8 de 8",
+          "largos": 1.0,
+          "arranque": null,
+          "agencia": true,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UC8nqO3GJ8CcwKZ2UftEvBpw"
         },
         {
           "nombre": "polina lynn",
@@ -46,18 +58,6 @@
           "enlace": "http://localhost:8765/#canal/UC-5TCGYahbuq3_M4rTZTGAQ"
         },
         {
-          "nombre": "Garrus",
-          "handle": "@srgarrus",
-          "suscriptores": 383000,
-          "puntuacion": 96,
-          "constancia": "8 de 8",
-          "largos": 0.93,
-          "arranque": null,
-          "agencia": true,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC8nqO3GJ8CcwKZ2UftEvBpw"
-        },
-        {
           "nombre": "Joseju",
           "handle": "@joseju",
           "suscriptores": 1050000,
@@ -75,23 +75,35 @@
           "suscriptores": 184000,
           "puntuacion": 94,
           "constancia": "6 de 8",
-          "largos": 0.55,
+          "largos": 0.57,
           "arranque": 1.67,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCmfnA2tPZ-XIbPZmE70_Fhg"
         },
         {
-          "nombre": "ONEFLOW 2",
-          "handle": "@oneflow2",
-          "suscriptores": 282000,
+          "nombre": "Chess.com ES",
+          "handle": "@chesscomes",
+          "suscriptores": 612000,
           "puntuacion": 94,
-          "constancia": "4 de 7",
-          "largos": 1.68,
-          "arranque": 0.83,
+          "constancia": "5 de 8",
+          "largos": 0.35,
+          "arranque": 0.22,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCNFIYa5Hs-NHcF5QicpSCDw"
+          "enlace": "http://localhost:8765/#canal/UC3Pi-wg_YPjnd3RSEDQ2V8w"
+        },
+        {
+          "nombre": "FrikBoys",
+          "handle": "@frikboys",
+          "suscriptores": 586000,
+          "puntuacion": 93,
+          "constancia": "4 de 8",
+          "largos": 2.84,
+          "arranque": null,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UC46pEsbXVBmyHFWQPAVkmXw"
         },
         {
           "nombre": "Franco Martucci",
@@ -118,30 +130,6 @@
           "enlace": "http://localhost:8765/#canal/UCMqwoREinWzcYJOtn0sj_jA"
         },
         {
-          "nombre": "Chess.com ES",
-          "handle": "@chesscomes",
-          "suscriptores": 612000,
-          "puntuacion": 93,
-          "constancia": "5 de 8",
-          "largos": 0.35,
-          "arranque": 0.22,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC3Pi-wg_YPjnd3RSEDQ2V8w"
-        },
-        {
-          "nombre": "afor digital",
-          "handle": "@afor_digital",
-          "suscriptores": 22000,
-          "puntuacion": 93,
-          "constancia": "5 de 8",
-          "largos": 2.59,
-          "arranque": null,
-          "agencia": false,
-          "en_cartera": "observacion",
-          "enlace": "http://localhost:8765/#canal/UCkDwFvETfXmnIwpX7lV3F1g"
-        },
-        {
           "nombre": "byMakumba",
           "handle": "@bymakumba",
           "suscriptores": 1560,
@@ -154,28 +142,64 @@
           "enlace": "http://localhost:8765/#canal/UCd8zsQM1ApnaKUfCbrBidQw"
         },
         {
-          "nombre": "Sofia Hamela ",
-          "handle": "@sofiahamela",
-          "suscriptores": 92200,
-          "puntuacion": 91,
-          "constancia": "5 de 8",
-          "largos": 1.54,
+          "nombre": "Merluso",
+          "handle": "@merluso",
+          "suscriptores": 754000,
+          "puntuacion": 92,
+          "constancia": "4 de 8",
+          "largos": 0.92,
           "arranque": null,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC_wUjPbB55NbKbg4JUjMXgw"
+          "enlace": "http://localhost:8765/#canal/UCZz-3Gzf2oXp1nQRDiSrYaw"
         },
         {
-          "nombre": "FrikBoys",
-          "handle": "@frikboys",
-          "suscriptores": 586000,
+          "nombre": "ONEFLOW 2",
+          "handle": "@oneflow2",
+          "suscriptores": 282000,
+          "puntuacion": 92,
+          "constancia": "4 de 8",
+          "largos": 1.67,
+          "arranque": 0.83,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCNFIYa5Hs-NHcF5QicpSCDw"
+        },
+        {
+          "nombre": "afor digital",
+          "handle": "@afor_digital",
+          "suscriptores": 22000,
+          "puntuacion": 92,
+          "constancia": "5 de 8",
+          "largos": 2.59,
+          "arranque": null,
+          "agencia": false,
+          "en_cartera": "observacion",
+          "enlace": "http://localhost:8765/#canal/UCkDwFvETfXmnIwpX7lV3F1g"
+        },
+        {
+          "nombre": "VIOLETA ",
+          "handle": "@violetadass",
+          "suscriptores": 1240,
+          "puntuacion": 92,
+          "constancia": "3 de 5",
+          "largos": 13.25,
+          "arranque": 7.3,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCvKYfRFJsHj81-f_s4ZAoxw"
+        },
+        {
+          "nombre": "Robertinho",
+          "handle": "@robertinho6948",
+          "suscriptores": 1300000,
           "puntuacion": 91,
           "constancia": "4 de 8",
-          "largos": 2.84,
+          "largos": 0.62,
           "arranque": null,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC46pEsbXVBmyHFWQPAVkmXw"
+          "enlace": "http://localhost:8765/#canal/UCuvObJtOqP_WMImIlNt6uXw"
         },
         {
           "nombre": "Pepe Cuenca",
@@ -190,18 +214,6 @@
           "enlace": "http://localhost:8765/#canal/UC__DpjEd5qt7fBIpKEmVR-A"
         },
         {
-          "nombre": "VIOLETA ",
-          "handle": "@violetadass",
-          "suscriptores": 1240,
-          "puntuacion": 91,
-          "constancia": "3 de 5",
-          "largos": 13.25,
-          "arranque": 7.3,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCvKYfRFJsHj81-f_s4ZAoxw"
-        },
-        {
           "nombre": "El Rodeo de Oscar",
           "handle": "@elrodeodeoscar",
           "suscriptores": 37100,
@@ -214,28 +226,28 @@
           "enlace": "http://localhost:8765/#canal/UCBR47af_7Ycv286mKehtk4Q"
         },
         {
-          "nombre": "Merluso",
-          "handle": "@merluso",
-          "suscriptores": 754000,
+          "nombre": "Sofia Hamela ",
+          "handle": "@sofiahamela",
+          "suscriptores": 92200,
           "puntuacion": 90,
-          "constancia": "4 de 8",
-          "largos": 0.92,
+          "constancia": "5 de 8",
+          "largos": 1.47,
           "arranque": null,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCZz-3Gzf2oXp1nQRDiSrYaw"
+          "enlace": "http://localhost:8765/#canal/UC_wUjPbB55NbKbg4JUjMXgw"
         },
         {
-          "nombre": "Robertinho",
-          "handle": "@robertinho6948",
-          "suscriptores": 1300000,
+          "nombre": "Anita Mateu",
+          "handle": "@anitamateu",
+          "suscriptores": 533000,
           "puntuacion": 89,
           "constancia": "4 de 8",
-          "largos": 0.62,
-          "arranque": null,
+          "largos": 0.31,
+          "arranque": 0.21,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCuvObJtOqP_WMImIlNt6uXw"
+          "enlace": "http://localhost:8765/#canal/UCFf0_VXN-6sH_hZkcaBRWZw"
         },
         {
           "nombre": "REACCION DE HOY",
@@ -250,40 +262,28 @@
           "enlace": "http://localhost:8765/#canal/UCAHlzbTshhdSQmuUY0NSX4Q"
         },
         {
-          "nombre": "Kolde Games",
-          "handle": "@koldegames",
-          "suscriptores": 28900,
-          "puntuacion": 89,
-          "constancia": "4 de 8",
-          "largos": 2.71,
-          "arranque": 1.96,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCxBh4gncTFELVgtgWTYG6zQ"
-        },
-        {
-          "nombre": "Anita Mateu",
-          "handle": "@anitamateu",
-          "suscriptores": 533000,
-          "puntuacion": 88,
-          "constancia": "4 de 8",
-          "largos": 0.31,
-          "arranque": 0.21,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCFf0_VXN-6sH_hZkcaBRWZw"
-        },
-        {
           "nombre": "byviruzz",
           "handle": "@victormelida",
           "suscriptores": 230000,
-          "puntuacion": 88,
+          "puntuacion": 89,
           "constancia": "4 de 8",
-          "largos": 1.01,
+          "largos": 0.94,
           "arranque": 0.49,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UC6nJITmUs8ldJZ06rIeYdag"
+        },
+        {
+          "nombre": "Merluso TV",
+          "handle": "@merlusotv",
+          "suscriptores": 139000,
+          "puntuacion": 89,
+          "constancia": "4 de 8",
+          "largos": 1.63,
+          "arranque": null,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UC_z6hOBeeKR1Gcc1dB5ZsKA"
         },
         {
           "nombre": "El doble de Etcétera ",
@@ -298,16 +298,16 @@
           "enlace": "http://localhost:8765/#canal/UC4sjDkTaR7ZKH3IstB5E51Q"
         },
         {
-          "nombre": "Merluso TV",
-          "handle": "@merlusotv",
-          "suscriptores": 139000,
-          "puntuacion": 87,
-          "constancia": "4 de 8",
-          "largos": 1.63,
-          "arranque": null,
+          "nombre": "Rale11",
+          "handle": "@rale11play",
+          "suscriptores": 203000,
+          "puntuacion": 86,
+          "constancia": "5 de 8",
+          "largos": 0.33,
+          "arranque": 0.71,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC_z6hOBeeKR1Gcc1dB5ZsKA"
+          "enlace": "http://localhost:8765/#canal/UCgTyDpc6dCD0I33D4diwirw"
         }
       ]
     },
@@ -541,6 +541,25 @@
           "enlace": "http://localhost:8765/#canal/UCJujXZhIibAVO2kIG8gsPEA"
         },
         {
+          "nombre": "franbeuve",
+          "plataforma": "tw",
+          "audiencia": 349.0,
+          "puntuacion": 57,
+          "nicho": "Humor y retos",
+          "producto": "Directos y gira en salas, merch, formato propio",
+          "piden_producto": 1,
+          "piden_consejo": 8,
+          "ejemplos": [
+            "que cojones hace tio",
+            "que cojones es esto jkasdhjkasdhkjasd",
+            "cuánto cuesta enseñar las tetas?"
+          ],
+          "agencia": false,
+          "ya_vende": [],
+          "en_cartera": "observacion",
+          "enlace": "http://localhost:8765/#twitch/1132877357"
+        },
+        {
           "nombre": "Lo de los videojuegos",
           "plataforma": "yt",
           "audiencia": 78400,
@@ -577,25 +596,6 @@
           ],
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCaIT8QyuRf30BWjl3fOILJw"
-        },
-        {
-          "nombre": "franbeuve",
-          "plataforma": "tw",
-          "audiencia": 386.3,
-          "puntuacion": 55,
-          "nicho": "Humor y retos",
-          "producto": "Directos y gira en salas, merch, formato propio",
-          "piden_producto": 1,
-          "piden_consejo": 2,
-          "ejemplos": [
-            "que cojones hace tio",
-            "que cojones es esto jkasdhjkasdhkjasd",
-            "cuánto cuesta enseñar las tetas?"
-          ],
-          "agencia": false,
-          "ya_vende": [],
-          "en_cartera": "observacion",
-          "enlace": "http://localhost:8765/#twitch/1132877357"
         }
       ]
     }
