@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-16T08:15",
-  "donde": "nube",
+  "fecha": "2026-12-16T09:18",
+  "donde": "pc",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
@@ -27,7 +27,7 @@
       ],
       "enlaces_por_traducir": 0,
       "ideas_en_cerebro": 73,
-      "panel_encendido": null,
+      "panel_encendido": true,
       "avisos": [
         "Última entrega hace 3 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
         "Hay 5 entregas que Santi no ha abierto ni votado."
@@ -88,8 +88,7 @@
       "dias_sin_datos": 1,
       "panel_encendido": true,
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0,
-      "medido_en_el_pc": "2026-12-16T09:05"
+      "ordenes_hechas": 0
     },
     "negocios": {
       "semaforo": "verde",
@@ -128,8 +127,7 @@
       "panel_encendido": false,
       "avisos": [],
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0,
-      "medido_en_el_pc": "2026-12-16T09:05"
+      "ordenes_hechas": 0
     },
     "ocio": {
       "semaforo": "gris",
