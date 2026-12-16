@@ -1,6 +1,6 @@
 {
   "nota": "Datos de mercado para el Centro de mando. Los rellena el Ojeador (lunes: startups; miércoles: consumo; viernes: M&A) SOLO con datos con enlace. Si no hay dato, se deja vacío: nunca se inventa. Campo 'verificado': false si viene de prensa secundaria.",
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-16",
   "startups_espana": [
     {
       "nombre": "Multiverse Computing",
@@ -63,12 +63,27 @@
       "verificado": false
     }
   ],
-  "indices_consumo": [],
+  "indices_consumo": [
+    {
+      "tema": "McKinsey, consumidor europeo: Italia y España lideran el recorte de gasto en caprichos; pesimismo económico +5 puntos hasta el 28 % (encuesta europea, no el State of the Consumer global).",
+      "fuente": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/an-update-on-european-consumer-sentiment",
+      "verificado": false
+    },
+    {
+      "tema": "Segunda mano en España: 18.810 M€ (1,1 % del PIB de 2025), según un informe citado por EFE.",
+      "fuente": "https://www.elmercuriodigital.net/2026/10/la-segunda-mano-mueve-mas-de-18000.html",
+      "verificado": false
+    },
+    {
+      "tema": "Inversión en influencers en España (IAB Spain/PwC): 158 M€ en 2025 (+25,9 %); previsión 2026 >175 M€ (+10,5 % a +17,5 %); H1 2026: 80,2 M€ (+21 %).",
+      "fuente": "https://iabspain.es/estudio-inversion-publicitaria-medios-digitales-2026/",
+      "verificado": false
+    }
+  ],
   "tendencias_busqueda": [],
   "pendiente": [
     "China (36Kr, TechNode, Pandaily): sin datos aún.",
     "Estados Unidos: a16z Top 100, CB Insights.",
-    "Índices de consumo: el Centro los baja en vivo de Eurostat e INE desde el PC de Santi.",
     "Google Trends: el Centro lo consulta en vivo desde el PC (⚠️ vía no oficial; si falla, no se muestra nada)."
   ]
 }

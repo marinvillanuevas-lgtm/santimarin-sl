@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-16T09:05",
-  "donde": "pc",
+  "fecha": "2026-12-16T08:15",
+  "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
@@ -27,7 +27,7 @@
       ],
       "enlaces_por_traducir": 0,
       "ideas_en_cerebro": 73,
-      "panel_encendido": true,
+      "panel_encendido": null,
       "avisos": [
         "Última entrega hace 3 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
         "Hay 5 entregas que Santi no ha abierto ni votado."
@@ -88,7 +88,8 @@
       "dias_sin_datos": 1,
       "panel_encendido": true,
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-16T09:05"
     },
     "negocios": {
       "semaforo": "verde",
@@ -112,9 +113,9 @@
     },
     "oportunidades": {
       "semaforo": "verde",
-      "oportunidades_vivas": 7,
+      "oportunidades_vivas": 8,
       "mejor": "O001 Comprar una pyme valenciana sin relevo (modelo search fund a pequeña escala) (68)",
-      "ultima_ronda": "2026-12-14",
+      "ultima_ronda": "2026-12-16",
       "avisos": [],
       "ordenes_pendientes": [],
       "ordenes_hechas": 1
@@ -127,7 +128,8 @@
       "panel_encendido": false,
       "avisos": [],
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-16T09:05"
     },
     "ocio": {
       "semaforo": "gris",
