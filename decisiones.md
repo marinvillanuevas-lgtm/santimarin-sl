@@ -21,3 +21,4 @@
 - 2026-12-14 · Tareas de hoy recortadas (Santi lleva 12 días sin abrir entregas): Casa de coleccionables, newsletter nº 0 reducida a un solo párrafo (hay evaluación el miércoles 16) y copia del Radar. «Variable» se aparca un día más, no se repite igual.
 
 - 2026-12-15 · Ronda sin bandeja nueva. Mismas 3 tareas que ayer pero más pequeñas (la 1 solo pide leer el resumen; la 3 ofrece aparcarla): mañana hay evaluación de la newsletter. Inquietudes y lecturas en ámbar (tarea de las 08:00 sin ejecutarse); no se piden más entregas. santi.md se queda en 5 pendientes.
+- 2026-12-16 · Ronda sin bandeja nueva. Mismas 3 tareas, aún más pequeñas (la 1 pide una sola palabra) por la evaluación de hoy 18:00. Inquietudes y lecturas en rojo (3 días sin entrega, PC apagado): no se piden más entregas. santi.md se queda en 5 pendientes.
