@@ -1,22 +1,22 @@
 {
-  "actualizado": "2026-12-16T09:03",
+  "actualizado": "2026-12-16T16:02",
   "criterios": {
     "grafica_mrbeast": {
       "nombre": "Gráfica de MrBeast",
       "idea": "I0001",
       "explicacion": "Creadores que superan su propia línea vídeo a vídeo, arrancan fuerte y cuyos vídeos largos YouTube empuja: huellas públicas de buen CTR y retención.",
       "enlace": "http://localhost:8765/#radar/grafica",
-      "total": 69,
-      "sin_agencia": 66,
+      "total": 74,
+      "sin_agencia": 71,
       "creadores": [
         {
           "nombre": "Plopli",
           "handle": "@ploplid",
-          "suscriptores": 10600,
+          "suscriptores": 10700,
           "puntuacion": 99,
           "constancia": "7 de 8",
-          "largos": 5.34,
-          "arranque": 4.22,
+          "largos": 5.33,
+          "arranque": 4.18,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCkgdko07L0CQ0hGFDA8Ugeg"
@@ -27,7 +27,7 @@
           "suscriptores": 383000,
           "puntuacion": 97,
           "constancia": "8 de 8",
-          "largos": 1.0,
+          "largos": 1.01,
           "arranque": null,
           "agencia": true,
           "en_cartera": "",
@@ -39,7 +39,7 @@
           "suscriptores": 42800,
           "puntuacion": 97,
           "constancia": "6 de 8",
-          "largos": 2.96,
+          "largos": 2.98,
           "arranque": null,
           "agencia": false,
           "en_cartera": "",
@@ -48,7 +48,7 @@
         {
           "nombre": "Karolhome ",
           "handle": "@karolhome",
-          "suscriptores": 50800,
+          "suscriptores": 50900,
           "puntuacion": 97,
           "constancia": "6 de 8",
           "largos": 3.18,
@@ -94,18 +94,6 @@
           "enlace": "http://localhost:8765/#canal/UC3Pi-wg_YPjnd3RSEDQ2V8w"
         },
         {
-          "nombre": "FrikBoys",
-          "handle": "@frikboys",
-          "suscriptores": 586000,
-          "puntuacion": 93,
-          "constancia": "4 de 8",
-          "largos": 2.84,
-          "arranque": null,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC46pEsbXVBmyHFWQPAVkmXw"
-        },
-        {
           "nombre": "Franco Martucci",
           "handle": "@franquitomartucci",
           "suscriptores": 1300,
@@ -130,37 +118,25 @@
           "enlace": "http://localhost:8765/#canal/UCMqwoREinWzcYJOtn0sj_jA"
         },
         {
-          "nombre": "byMakumba",
-          "handle": "@bymakumba",
-          "suscriptores": 1560,
-          "puntuacion": 93,
-          "constancia": "5 de 8",
-          "largos": 7.78,
-          "arranque": 79.72,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCd8zsQM1ApnaKUfCbrBidQw"
-        },
-        {
-          "nombre": "Merluso",
-          "handle": "@merluso",
-          "suscriptores": 754000,
+          "nombre": "FrikBoys",
+          "handle": "@frikboys",
+          "suscriptores": 587000,
           "puntuacion": 92,
           "constancia": "4 de 8",
-          "largos": 0.92,
+          "largos": 2.84,
           "arranque": null,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCZz-3Gzf2oXp1nQRDiSrYaw"
+          "enlace": "http://localhost:8765/#canal/UC46pEsbXVBmyHFWQPAVkmXw"
         },
         {
           "nombre": "ONEFLOW 2",
           "handle": "@oneflow2",
-          "suscriptores": 282000,
+          "suscriptores": 289000,
           "puntuacion": 92,
           "constancia": "4 de 8",
-          "largos": 1.67,
-          "arranque": 0.83,
+          "largos": 1.63,
+          "arranque": 0.81,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCNFIYa5Hs-NHcF5QicpSCDw"
@@ -178,28 +154,28 @@
           "enlace": "http://localhost:8765/#canal/UCkDwFvETfXmnIwpX7lV3F1g"
         },
         {
-          "nombre": "VIOLETA ",
-          "handle": "@violetadass",
-          "suscriptores": 1240,
+          "nombre": "El Rodeo de Oscar",
+          "handle": "@elrodeodeoscar",
+          "suscriptores": 37500,
           "puntuacion": 92,
-          "constancia": "3 de 5",
-          "largos": 13.25,
-          "arranque": 7.3,
-          "agencia": false,
+          "constancia": "3 de 4",
+          "largos": 1.18,
+          "arranque": 1.08,
+          "agencia": true,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCvKYfRFJsHj81-f_s4ZAoxw"
+          "enlace": "http://localhost:8765/#canal/UCBR47af_7Ycv286mKehtk4Q"
         },
         {
-          "nombre": "Robertinho",
-          "handle": "@robertinho6948",
-          "suscriptores": 1300000,
+          "nombre": "Merluso",
+          "handle": "@merluso",
+          "suscriptores": 754000,
           "puntuacion": 91,
           "constancia": "4 de 8",
-          "largos": 0.62,
+          "largos": 0.92,
           "arranque": null,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCuvObJtOqP_WMImIlNt6uXw"
+          "enlace": "http://localhost:8765/#canal/UCZz-3Gzf2oXp1nQRDiSrYaw"
         },
         {
           "nombre": "Pepe Cuenca",
@@ -214,21 +190,33 @@
           "enlace": "http://localhost:8765/#canal/UC__DpjEd5qt7fBIpKEmVR-A"
         },
         {
-          "nombre": "El Rodeo de Oscar",
-          "handle": "@elrodeodeoscar",
-          "suscriptores": 37100,
+          "nombre": "VIOLETA ",
+          "handle": "@violetadass",
+          "suscriptores": 1240,
           "puntuacion": 91,
-          "constancia": "3 de 4",
-          "largos": 1.19,
-          "arranque": 0.81,
-          "agencia": true,
+          "constancia": "3 de 5",
+          "largos": 13.26,
+          "arranque": 7.3,
+          "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCBR47af_7Ycv286mKehtk4Q"
+          "enlace": "http://localhost:8765/#canal/UCvKYfRFJsHj81-f_s4ZAoxw"
+        },
+        {
+          "nombre": "Robertinho",
+          "handle": "@robertinho6948",
+          "suscriptores": 1300000,
+          "puntuacion": 90,
+          "constancia": "4 de 8",
+          "largos": 0.62,
+          "arranque": null,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCuvObJtOqP_WMImIlNt6uXw"
         },
         {
           "nombre": "Sofia Hamela ",
           "handle": "@sofiahamela",
-          "suscriptores": 92200,
+          "suscriptores": 92300,
           "puntuacion": 90,
           "constancia": "5 de 8",
           "largos": 1.47,
@@ -238,16 +226,16 @@
           "enlace": "http://localhost:8765/#canal/UC_wUjPbB55NbKbg4JUjMXgw"
         },
         {
-          "nombre": "Anita Mateu",
-          "handle": "@anitamateu",
-          "suscriptores": 533000,
-          "puntuacion": 89,
-          "constancia": "4 de 8",
-          "largos": 0.31,
-          "arranque": 0.21,
+          "nombre": "Reportados",
+          "handle": "@reportadoslol",
+          "suscriptores": 5250,
+          "puntuacion": 90,
+          "constancia": "5 de 8",
+          "largos": 4.25,
+          "arranque": 2.82,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCFf0_VXN-6sH_hZkcaBRWZw"
+          "enlace": "http://localhost:8765/#canal/UCgiYoQ5Le-op8lKrTadojDA"
         },
         {
           "nombre": "REACCION DE HOY",
@@ -255,7 +243,7 @@
           "suscriptores": 3270,
           "puntuacion": 89,
           "constancia": "4 de 8",
-          "largos": 18.78,
+          "largos": 18.79,
           "arranque": 13.71,
           "agencia": false,
           "en_cartera": "",
@@ -264,10 +252,10 @@
         {
           "nombre": "byviruzz",
           "handle": "@victormelida",
-          "suscriptores": 230000,
+          "suscriptores": 231000,
           "puntuacion": 89,
           "constancia": "4 de 8",
-          "largos": 0.94,
+          "largos": 0.95,
           "arranque": 0.49,
           "agencia": false,
           "en_cartera": "",
@@ -286,28 +274,40 @@
           "enlace": "http://localhost:8765/#canal/UC_z6hOBeeKR1Gcc1dB5ZsKA"
         },
         {
+          "nombre": "Anita Mateu",
+          "handle": "@anitamateu",
+          "suscriptores": 534000,
+          "puntuacion": 88,
+          "constancia": "4 de 8",
+          "largos": 0.31,
+          "arranque": 0.21,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCFf0_VXN-6sH_hZkcaBRWZw"
+        },
+        {
           "nombre": "El doble de Etcétera ",
           "handle": "@grupoetcetera-x7v",
-          "suscriptores": 4870,
+          "suscriptores": 4900,
           "puntuacion": 88,
           "constancia": "5 de 8",
-          "largos": 3.37,
-          "arranque": 2.34,
+          "largos": 3.43,
+          "arranque": 2.32,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UC4sjDkTaR7ZKH3IstB5E51Q"
         },
         {
-          "nombre": "Rale11",
-          "handle": "@rale11play",
-          "suscriptores": 203000,
-          "puntuacion": 86,
-          "constancia": "5 de 8",
-          "largos": 0.33,
-          "arranque": 0.71,
+          "nombre": "byMakumba",
+          "handle": "@bymakumba",
+          "suscriptores": 1580,
+          "puntuacion": 88,
+          "constancia": "4 de 8",
+          "largos": 9.92,
+          "arranque": 77.06,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCgTyDpc6dCD0I33D4diwirw"
+          "enlace": "http://localhost:8765/#canal/UCd8zsQM1ApnaKUfCbrBidQw"
         }
       ]
     },
@@ -322,7 +322,7 @@
         {
           "nombre": "santiravier",
           "plataforma": "yt",
-          "audiencia": 30100,
+          "audiencia": 30600,
           "puntuacion": 72,
           "nicho": "Humor y retos",
           "producto": "Directos y gira en salas, merch, formato propio",
@@ -359,7 +359,7 @@
         {
           "nombre": "Karolhome ",
           "plataforma": "yt",
-          "audiencia": 50800,
+          "audiencia": 50900,
           "puntuacion": 63,
           "nicho": "Cocina",
           "producto": "Salsas, especias o utensilios con su marca; libro de recetas",
@@ -415,7 +415,7 @@
         {
           "nombre": "Antonella M. Brancciari",
           "plataforma": "yt",
-          "audiencia": 153000,
+          "audiencia": 154000,
           "puntuacion": 60,
           "nicho": "Humor y retos",
           "producto": "Directos y gira en salas, merch, formato propio",
@@ -451,7 +451,7 @@
         {
           "nombre": "Marta Rodriguez Gomez",
           "plataforma": "yt",
-          "audiencia": 60000,
+          "audiencia": 60100,
           "puntuacion": 58,
           "nicho": "Humor y retos",
           "producto": "Directos y gira en salas, merch, formato propio",
