@@ -22,3 +22,4 @@
 
 - 2026-12-15 · Ronda sin bandeja nueva. Mismas 3 tareas que ayer pero más pequeñas (la 1 solo pide leer el resumen; la 3 ofrece aparcarla): mañana hay evaluación de la newsletter. Inquietudes y lecturas en ámbar (tarea de las 08:00 sin ejecutarse); no se piden más entregas. santi.md se queda en 5 pendientes.
 - 2026-12-16 · Ronda sin bandeja nueva. Mismas 3 tareas, aún más pequeñas (la 1 pide una sola palabra) por la evaluación de hoy 18:00. Inquietudes y lecturas en rojo (3 días sin entrega, PC apagado): no se piden más entregas. santi.md se queda en 5 pendientes.
+- 2026-12-17 · Ronda sin bandeja nueva. Tareas: Casa (una palabra), serie de la fábrica N008 (una palabra, nueva decisión de Nuevos negocios) y newsletter reducida a la sección 2. Retirada la tarea «Variable» (aparcada 4 días) y reescrita la de la newsletter; santi.md queda en 5 pendientes. Inquietudes y lecturas en rojo: no se piden más entregas.
