@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-17T16:05",
-  "donde": "pc",
+  "fecha": "2026-12-18T08:11",
+  "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
@@ -15,7 +15,7 @@
     "conocimiento": {
       "semaforo": "rojo",
       "ultima_entrega": "2026-12-13",
-      "dias_sin_entrega": 4,
+      "dias_sin_entrega": 5,
       "entregas_ultimos_14_dias": 3,
       "ultima_leida_por_santi": "2026-12-02",
       "entregas_sin_leer": [
@@ -27,9 +27,9 @@
       ],
       "enlaces_por_traducir": 0,
       "ideas_en_cerebro": 73,
-      "panel_encendido": true,
+      "panel_encendido": null,
       "avisos": [
-        "Última entrega hace 4 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
+        "Última entrega hace 5 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
         "Hay 5 entregas que Santi no ha abierto ni votado."
       ],
       "ordenes_pendientes": [
@@ -40,7 +40,7 @@
     "estrategia": {
       "semaforo": "verde",
       "plan_actualizado": "13 de diciembre de 2026",
-      "dias_desde_plan": 4,
+      "dias_desde_plan": 5,
       "palancas": [
         {
           "nombre": "Tu contrato con la agencia: comisión por la cartera y las marcas que traes",
@@ -90,7 +90,8 @@
       "dias_sin_datos": 1,
       "panel_encendido": true,
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-17T16:05"
     },
     "negocios": {
       "semaforo": "verde",
@@ -113,9 +114,9 @@
     },
     "oportunidades": {
       "semaforo": "verde",
-      "oportunidades_vivas": 8,
-      "mejor": "O001 Comprar una pyme valenciana sin relevo (modelo search fund a pequeña escala) (68)",
-      "ultima_ronda": "2026-12-16",
+      "oportunidades_vivas": 9,
+      "mejor": "O001 Comprar una pyme valenciana sin relevo (modelo search fund a pequeña escala) (70)",
+      "ultima_ronda": "2026-12-18",
       "avisos": [],
       "ordenes_pendientes": [],
       "ordenes_hechas": 1
@@ -128,7 +129,8 @@
       "panel_encendido": false,
       "avisos": [],
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-17T16:05"
     },
     "ocio": {
       "semaforo": "gris",

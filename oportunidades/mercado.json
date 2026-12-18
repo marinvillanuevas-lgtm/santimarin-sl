@@ -1,6 +1,6 @@
 {
   "nota": "Datos de mercado para el Centro de mando. Los rellena el Ojeador (lunes: startups; miércoles: consumo; viernes: M&A) SOLO con datos con enlace. Si no hay dato, se deja vacío: nunca se inventa. Campo 'verificado': false si viene de prensa secundaria.",
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-18",
   "startups_espana": [
     {
       "nombre": "Multiverse Computing",
@@ -85,5 +85,14 @@
     "China (36Kr, TechNode, Pandaily): sin datos aún.",
     "Estados Unidos: a16z Top 100, CB Insights.",
     "Google Trends: el Centro lo consulta en vivo desde el PC (⚠️ vía no oficial; si falla, no se muestra nada)."
-  ]
+  ],
+  "ma_espana": {
+    "texto": "Múltiplos de pymes: media sur de Europa 5,4x EBITDA en H1 2026 (Dealsuite, vía fuentes secundarias); ≈4,0–4,3x con 200.000 € de EBITDA. Search funds españoles: 1–3 M€ de EBITDA y 4–6,5x (guía de Inverpoint, de un intermediario).",
+    "fuente": "https://www.dealsuite.com/en/blogs/se-m-a-monitor-august-2026",
+    "verificado": false,
+    "otras_fuentes": [
+      "https://www.inverpoint.com/search-funds-espana/",
+      "https://forbes.es/empresas/1040465/cuando-el-dueno-se-jubila-quien-compra-las-empresas-familiares-sin-sucesor/"
+    ]
+  }
 }

@@ -4,31 +4,35 @@
       "id": "O001",
       "nombre": "Comprar una pyme valenciana sin relevo (modelo search fund a pequeña escala)",
       "tipo": "comprar",
-      "que_es": "Comprar una empresa rentable de servicios B2B en la provincia de Valencia cuyo dueño se jubila sin sucesor, quedándose el fundador unos años de transición. Los search funds españoles se dirigen a empresas de 1–3 M€ de EBITDA; por debajo de ese tamaño hay poca competencia organizada (est.).",
+      "que_es": "Comprar una empresa rentable de servicios B2B en la provincia de Valencia cuyo dueño se jubila sin sucesor, quedándose el fundador unos años de transición. Los search funds españoles se dirigen a empresas de 1–3 M€ de EBITDA; por debajo de ese tamaño hay poca competencia organizada (est.). Actualización 2026-12-18: Dealsuite sitúa la media del sur de Europa en 5,4x EBITDA (H1 2026) y ≈4,0–4,3x para empresas de 200.000 € de EBITDA (fuente secundaria): las pymes pequeñas se pagan más baratas que las medianas.",
       "de_donde": [
         "https://sevillabuenasnoticias.com/tec-capital-4-400-pymes-valencianas-estan-en-riesgo-por-su-proximo-relevo-generacional/",
         "https://www.inverpoint.com/search-funds-espana/",
         "https://www.diligenz.es/blog/casos-exito/continuidad-ceo-pyme-valenciana",
-        "https://www.autonomosyemprendedor.es/articulo/pymes/peligra-continuidad-miles-pymes-que-encuentran-emprendedores-que-sustituyan/20260505173404053535.html"
+        "https://www.autonomosyemprendedor.es/articulo/pymes/peligra-continuidad-miles-pymes-que-encuentran-emprendedores-que-sustituyan/20260505173404053535.html",
+        "https://www.dealsuite.com/en/blogs/se-m-a-monitor-august-2026",
+        "https://forbes.es/empresas/1040465/cuando-el-dueno-se-jubila-quien-compra-las-empresas-familiares-sin-sucesor/",
+        "https://www.inverpoint.com/search-funds-espana/"
       ],
       "por_que_nosotros": "Capital familiar y acceso a inversores potentes: la barrera es el cheque y la confianza del vendedor, no el código. La red de Santi con marcas y eventos sirve para vender más con lo comprado.",
-      "capital_estimado": "Muy variable; para una pyme pequeña, de varios cientos de miles a unos pocos millones de € (est., sin cifra verificada).",
+      "capital_estimado": "Con 200.000 € de EBITDA y 4–4,3x (est. a partir de Dealsuite), unos 0,8–0,9 M€ de valor de empresa; sin cifra verificada para Valencia.",
       "como_se_gana": "Beneficio de la empresa comprada + mejora comercial y con IA (presupuestos, atención, facturación) + posible reventa.",
       "riesgos": "Capital alto; requiere dedicación (no es compatible con ser empleado a tiempo completo sin un gerente). ⚠️ Posible choque con el pacto de no competencia si el sector toca la agencia: elegir sectores sin relación con creadores. Cifras de anuncios sin verificar: exigir cuentas.",
       "primer_paso": "Hacer lista (0 €) de 5 sectores B2B de Valencia con dueños mayores de 55 y márgenes estables, sin contactar a nadie.",
-      "puntuacion": 68,
+      "puntuacion": 70,
       "estado": "nueva",
-      "actualizado": "2026-12-13"
+      "actualizado": "2026-12-18"
     },
     {
       "id": "O002",
       "nombre": "Comprar un negocio digital pequeño con beneficios (web, newsletter, comunidad gaming)",
       "tipo": "comprar",
-      "que_es": "Adquirir en marketplaces (Acquire.com, Flippa, Empire Flippers) negocios online ya rentables y hacerlos crecer con patrocinios. Múltiplos citados en 2026: Flippa SaaS ≈2,5x beneficio anual; Empire Flippers ≈2,2x; Acquire.com SaaS ≈3,9x (fuentes secundarias, con discrepancias).",
+      "que_es": "Adquirir en marketplaces (Acquire.com, Flippa, Empire Flippers) negocios online ya rentables y hacerlos crecer con patrocinios. Múltiplos citados en 2026: Flippa SaaS ≈2,5x beneficio anual; Empire Flippers ≈2,2x; Acquire.com SaaS ≈3,9x (fuentes secundarias, con discrepancias). Actualización 2026-12-18: en Flippa los múltiplos medios H1 2026 van de 1,43x (servicios) a 3,33x (marketplaces); en newsletters los anuncios piden 0,5x–5,9x (precios de salida, no ventas cerradas). Sin múltiplos específicos de comunidades gaming.",
       "de_donde": [
         "https://vangal.com/guides/saas-valuation-multiples/saas-marketplace-sale-prices",
         "https://buyouts.ai/alternatives/empire-flippers-valuation-multiple",
-        "https://bluethrone.io/blog/app-exit-multiples-2026"
+        "https://bluethrone.io/blog/app-exit-multiples-2026",
+        "https://flippa.com/buy/media-communities/newsletters"
       ],
       "por_que_nosotros": "Foso débil al principio (solo dinero); la ventaja de Santi es monetizar audiencias con marcas y eventos. Es la idea 4 del estudio «capital como barrera».",
       "capital_estimado": "Con 2–3x beneficio anual, un negocio de 30.000 €/año de beneficio costaría unos 60.000–90.000 € (est.).",
@@ -37,7 +41,7 @@
       "primer_paso": "Revisar sin registrarse los listados públicos y apuntar 10 negocios de gaming/entretenimiento con beneficio declarado.",
       "puntuacion": 64,
       "estado": "nueva",
-      "actualizado": "2026-12-13"
+      "actualizado": "2026-12-18"
     },
     {
       "id": "O003",
@@ -70,20 +74,21 @@
       "por_que_nosotros": "Activo físico y capital: no se copia con IA. Encaja con eventos y creadores (gaming, festivales).",
       "capital_estimado": "No hay cifra verificada (est.: cientos de miles de € según tamaño del equipo).",
       "como_se_gana": "Alquileres a eventos propios y de terceros; ventas cruzadas con marcas.",
-      "riesgos": "Estacionalidad, mantenimiento y depreciación de equipos; ⚠️ cuidado de no proveer a eventos de creadores de la agencia.",
+      "riesgos": "Estacionalidad, mantenimiento y depreciación de equipos; ⚠️ cuidado de no proveer a eventos de creadores de la agencia. Actualización 2026-12-18: no hay anuncios de venta públicos; solo directorios de empresas activas en Valencia (Sonido Solaz, Valmusica, Tuix&Ross). Habría que ir por intermediario o contacto directo (no se hace desde aquí).",
       "primer_paso": "Listar 10 empresas del sector en Valencia con más de 15 años (directorios) y ver si hay señales de venta.",
       "puntuacion": 58,
       "estado": "vigilando",
-      "actualizado": "2026-12-13"
+      "actualizado": "2026-12-18"
     },
     {
       "id": "O005",
       "nombre": "Co-invertir como operador/socio en un search fund español",
       "tipo": "invertir",
-      "que_es": "España tiene unos 98 search funds levantados según Expansión (cifra discrepante en otras fuentes). Una vía es que la familia apoye como inversor a un buscador, con Santi como socio-operador futuro.",
+      "que_es": "España tiene unos 98 search funds levantados según Expansión (cifra discrepante en otras fuentes). Una vía es que la familia apoye como inversor a un buscador, con Santi como socio-operador futuro. Actualización 2026-12-18: Forbes cita un search fund nuevo de 2026, Cenia Partners, que busca pymes de 2–6 M€ de EBITDA.",
       "de_donde": [
         "https://www.diariosigloxxi.com/texto-diario/mostrar/5826997/search-funds-solucion-falta-relevo-generacional-empresas-zaragoza",
-        "https://zocoanuncios.es/2026/02/07/search-funds-invertir-en-la-compra-de-pymes-para-gestionarlas/"
+        "https://zocoanuncios.es/2026/02/07/search-funds-invertir-en-la-compra-de-pymes-para-gestionarlas/",
+        "https://forbes.es/empresas/1040465/cuando-el-dueno-se-jubila-quien-compra-las-empresas-familiares-sin-sucesor/"
       ],
       "por_que_nosotros": "Acceso a inversores potentes; Santi aprende el modelo con menos riesgo que comprando solo.",
       "capital_estimado": "Por determinar (sin cifra verificada).",
@@ -92,7 +97,7 @@
       "primer_paso": "Leer la guía de la asociación y del estudio de IESE sobre search funds (gratis).",
       "puntuacion": 55,
       "estado": "vigilando",
-      "actualizado": "2026-12-13"
+      "actualizado": "2026-12-18"
     },
     {
       "id": "O006",
@@ -166,6 +171,25 @@
       "puntuacion": 38,
       "estado": "descartada",
       "actualizado": "2026-12-16"
+    },
+    {
+      "id": "O010",
+      "nombre": "Comprar unidades productivas en concurso de acreedores (pre-pack) de negocios de ocio, eventos o comercio",
+      "tipo": "comprar",
+      "que_es": "En un concurso o pre-pack se vende la unidad productiva sin heredar las deudas (salvo laborales y de Seguridad Social, art. 44 ET) y con autorización judicial; en Valencia lo tramitan los Juzgados de lo Mercantil. Caso 2026 en Valencia: Zeleros (hyperloop, fuera de nuestro sector) con oferta de Amper. No hallé hoy ninguna unidad de ocio/eventos/comercio en venta.",
+      "de_donde": [
+        "https://valenciaplaza.com/valenciaplaza/plaza-innovacion/zeleros-entra-en-concurso-de-acreedores-y-amper-hace-una-oferta-por-su-unidad-productiva",
+        "https://www.surusin.com/blog/venta-unidad-productiva-concurso-prepack-laura-pedreno",
+        "https://www.creditback.es/transmision-unidad-productiva-derecho-concursal/"
+      ],
+      "por_que_nosotros": "Capital rápido y líquido y acceso a asesores: el vendedor judicial valora cerrar pronto con quien tiene el dinero.",
+      "capital_estimado": "Muy variable; sin cifra verificada.",
+      "como_se_gana": "Activos y clientela a precio de liquidación; relanzar con la red de Santi.",
+      "riesgos": "⚠️ Subrogación de la plantilla y deudas laborales; riesgo de comprar un negocio que ya fallaba; exige abogado concursal (coste). Excluidos concursos públicos y sector construcción/inmobiliario.",
+      "primer_paso": "Revisar sin registrarse el Registro Público Concursal y el BOE (subastas) buscando unidades de ocio, eventos, audiovisual o tiendas en la Comunitat Valenciana.",
+      "puntuacion": 52,
+      "estado": "nueva",
+      "actualizado": "2026-12-18"
     }
   ]
 }
