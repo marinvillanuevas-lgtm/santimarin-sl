@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-18 a las 08:11 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-18 a las 09:35 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
@@ -35,31 +35,31 @@ Estado del 2026-12-18 a las 08:11 (medido en la nube). Para pedir algo, edita [b
 
 ---
 
-## Último parte: del 17 de diciembre de 2026
+## Último parte: del 18 de diciembre de 2026
 
-> Las máquinas siguen en verde salvo Inquietudes y lecturas (rojo, PC apagado a las 08:00); lo único parado es tu tiempo, así que hoy todo son respuestas de una palabra o 10 minutos.
+> Máquinas en verde salvo Inquietudes y lecturas (rojo, PC apagado); sigue parado solo tu tiempo: ayer no llegó ninguna respuesta, así que hoy vuelven las mismas dos palabras y la tercera tarea pasa a ser «aparcar».
 
 ## Tus 3 cosas de hoy
-1. **Contesta «sigo», «aparco» o «dudas» sobre la Casa de coleccionables** — en `bandeja.md`, 1 min. Es el negocio con más recorrido hacia los 100k; el informe de ayer ya trae los precios reales (máquina nueva desde 8.229 € + IVA, más cara de lo supuesto).
-2. **Contesta «sí», «no» o «más adelante» a la serie de la fábrica (N008)** — en `bandeja.md`, 1 min. Son 3 clips privados con el móvil, con permiso de tu hermano, sin publicar nada; puntúa 81 y puede traer clientes de casas.
-3. **Escribe 5-6 frases del primer mensaje a un creador pequeño** — en `borradores/2026-12-13-newsletter-numero-0.md` (sección 2), 10 min, y apunta cuánto tardas. Es la versión mínima de la newsletter; si el 23/12 sigue sin tocarse, se aparca sin culpa.
+1. **Escribe «sigo», «aparco» o «dudas» sobre la Casa de coleccionables** — en `bandeja.md`, 1 min (no hace falta leer nada hoy). Es el negocio con más recorrido hacia los 100k y bloquea a Nuevos negocios y a la familia.
+2. **Escribe «sí», «no» o «más adelante» a los 3 clips privados de la fábrica (N008)** — en `bandeja.md`, 1 min. Con permiso de tu hermano y sin publicar nada; puntúa 81.
+3. **Escribe «aparco newsletter» o 5 frases de la sección 2** — en `bandeja.md` o `borradores/2026-12-13-newsletter-numero-0.md`, 1-10 min. Si prefieres no hacerla, aparcarla es una respuesta válida y libera tu lista.
 
 ## Cómo va cada departamento
 - 🟢 **Memoria**: al día (73 ideas). Sin pendientes.
-- 🔴 **Inquietudes y lecturas**: 4 días sin entrega y 5 sin abrir por ti; la tarea de las 08:00 no corre (PC apagado) y falta el repositorio `radar-conocimiento`. No pido más contenido.
+- 🔴 **Inquietudes y lecturas**: 5 días sin entrega y 5 sin abrir; la tarea de las 08:00 no corre (PC apagado) y falta el repositorio `radar-conocimiento`. No pido más contenido hasta que lo leas.
 - 🟢 **Estrategia**: plan del 13/12; la palanca del contrato sigue parada por falta de tus datos.
-- 🟢 **Carrera (Radar de Talentos)**: recogida diaria al día (16/12). Sin acción.
-- 🟢 **Nuevos negocios**: informe del 16/12 hecho (cartera 7 vivas, N011 82, N008 81) y hoja de 5 preguntas para el abogado lista.
-- 🟢 **Ojeador**: 8 oportunidades vivas; la mejor, O001 (68), bajo el umbral de 75.
+- 🟢 **Carrera (Radar de Talentos)**: al día. Sin acción.
+- 🟢 **Nuevos negocios**: cartera con 7 vivas (N011 82, N008 81). Espera tus dos palabras.
+- 🟢 **Ojeador**: ronda de hoy hecha; 9 oportunidades vivas, la mejor O001 (70), bajo el umbral de 75.
 - 🟢 **Familia (Radar de Suelo)**: bajo demanda; sin acción.
 - ⚪ **Vacantes**: sin cambios (Finanzas, Secretaría, Marca esperan datos tuyos).
 
 ## Lo que he repartido
 - Bandeja vacía hoy: nada nuevo que repartir.
-- Retirada la tarea «Variable» de santi.md (4 días aparcada) y sustituida la newsletter larga por la versión mínima; la copia del Radar y el repositorio siguen pendientes pero hoy no se piden.
+- Tarea 3 reformulada (de «escribir» a «aparcar o escribir») porque llevaba 2 días sin tocarse. santi.md sigue en 5 pendientes.
 
 ## Lo que ves solo desde aquí
-Dos decisiones tuyas de una palabra (Casa y fábrica) desbloquean a la vez a Nuevos negocios y a la familia: la máquina nueva cuesta más de lo supuesto y la fábrica es el único activo propio que ya existe. Sin tu respuesta, el departamento no puede avanzar más.
+Nada nuevo: el cuello de botella sigue siendo que tus decisiones de una palabra (Casa y fábrica) frenan a la vez a Nuevos negocios y a la familia.
 
 ## Una pregunta para ti
 ¿Marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? (5 min en el chat; desbloquea la vacante de Marca personal.)
