@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-18T16:05",
-  "donde": "pc",
+  "fecha": "2026-12-19T09:35",
+  "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
-      "partes_guardados": 6,
-      "ultimo_parte": "2026-12-18",
-      "decisiones_apuntadas": 18,
+      "partes_guardados": 7,
+      "ultimo_parte": "2026-12-19",
+      "decisiones_apuntadas": 19,
       "ideas_en_cerebro": 73,
       "avisos": [],
       "ordenes_pendientes": [],
@@ -15,7 +15,7 @@
     "conocimiento": {
       "semaforo": "rojo",
       "ultima_entrega": "2026-12-13",
-      "dias_sin_entrega": 5,
+      "dias_sin_entrega": 6,
       "entregas_ultimos_14_dias": 3,
       "ultima_leida_por_santi": "2026-12-02",
       "entregas_sin_leer": [
@@ -27,9 +27,9 @@
       ],
       "enlaces_por_traducir": 0,
       "ideas_en_cerebro": 73,
-      "panel_encendido": true,
+      "panel_encendido": null,
       "avisos": [
-        "Última entrega hace 5 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
+        "Última entrega hace 6 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
         "Hay 5 entregas que Santi no ha abierto ni votado."
       ],
       "ordenes_pendientes": [
@@ -40,7 +40,7 @@
     "estrategia": {
       "semaforo": "verde",
       "plan_actualizado": "13 de diciembre de 2026",
-      "dias_desde_plan": 5,
+      "dias_desde_plan": 6,
       "palancas": [
         {
           "nombre": "Tu contrato con la agencia: comisión por la cartera y las marcas que traes",
@@ -90,7 +90,8 @@
       "dias_sin_datos": 0,
       "panel_encendido": true,
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-18T16:05"
     },
     "negocios": {
       "semaforo": "verde",
@@ -128,7 +129,8 @@
       "panel_encendido": false,
       "avisos": [],
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-18T16:05"
     },
     "ocio": {
       "semaforo": "gris",
@@ -139,12 +141,11 @@
   },
   "para_santi": [
     "2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\\copias\\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).",
-    "2026-12-17 · Newsletter nº 0, versión mínima: escribe solo la sección 2 (primer mensaje a un creador pequeño) en 5-6 frases en borradores/2026-12-13-newsletter-numero-0.md. 10 min; apunta cuánto tardas. Si el 23/12 sigue sin tocarse, Nuevos negocios la aparca.",
     "2026-12-13 · Crea el repositorio privado radar-conocimiento en GitHub (github.com/new, Private, sin marcar nada más) y dale acceso a Claude (github.com/settings/installations → Configure en Claude → añade radar-conocimiento → Save). 2 min. Con eso el Conocimiento y el traductor funcionan con el PC apagado. Luego dile a Claude «ya está creado».",
     "2026-12-14 · Decide con tu familia si seguís con la Casa de coleccionables: lee reports/La idea del millón.md (20 min) y contesta en bandeja.md «sigo», «aparco» o «dudas: …». Es el negocio con más recorrido y la inversión es decisión vuestra; pasa por delante de la fila «Variable».",
     "2026-12-17 · Contesta «sí», «no» o «más adelante» a la pregunta de Nuevos negocios: ¿probamos 3 clips privados de la fábrica con permiso de tu hermano (N008, sin publicar nada)? 1 min, una palabra en bandeja.md."
   ],
   "construccion": [],
   "bandeja": [],
-  "ultimo_parte": "2026-12-18"
+  "ultimo_parte": "2026-12-19"
 }
