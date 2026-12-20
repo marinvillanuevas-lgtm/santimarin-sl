@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-19 a las 16:05 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-20 a las 09:35 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
@@ -11,7 +11,7 @@ Estado del 2026-12-19 a las 16:05 (medido en el PC). Para pedir algo, edita [ban
 ## Áreas
 - 🟢 **Memoria** — Santi·2 (el propio director)
 - 🔴 **Inquietudes y lecturas** — Radar de Conocimiento (agente diario)
-  - ⚠️ Última entrega hace 6 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).
+  - ⚠️ Última entrega hace 7 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).
   - ⚠️ Hay 5 entregas que Santi no ha abierto ni votado.
   - Orden pendiente: 2026-12-13 · Desde hoy tu departamento se llama «Inquietudes y lecturas» y no es solo gestión de talento: abarca todo lo que le interesa a Santi (negocios nuevos, IA, dinero y finanzas personales, crecimiento personal). Esta semana, al menos una entrega sobre **cómo se detecta y se prueba barato una oportunidad de negocio nueva** (casos reales de gente que montó algo fuera de su oficio, con poco dinero). Sirve para crear el área de Nuevos negocios.
 - 🟢 **Estrategia** — Estratega semanal
@@ -34,35 +34,35 @@ Estado del 2026-12-19 a las 16:05 (medido en el PC). Para pedir algo, edita [ban
 
 ---
 
-## Último parte: del 19 de diciembre de 2026
+## Último parte: del 20 de diciembre de 2026
 
-> Máquinas en verde salvo Inquietudes y lecturas (rojo, PC apagado); sigues sin contestar las dos decisiones de una palabra, así que hoy van juntas en una sola línea y la newsletter sale de tu lista.
+> Máquinas en verde salvo Inquietudes y lecturas (rojo, PC apagado, 7 días sin entrega); sigues sin contestar y llevamos una semana parados, así que hoy te ofrezco una salida fácil: «aparco todo».
 
 ## Tus 3 cosas de hoy
-1. **Escribe una sola línea en `bandeja.md`: «Casa: sigo/aparco/dudas. Fábrica: sí/no/más adelante»** — 1 min, sin leer nada. Es el negocio con más recorrido hacia los 100k y mantiene frenados a Nuevos negocios y a la familia.
-2. **Envíate a tu correo personal el zip `copias/radar-talentos-codigo-2026-12-13.zip`** — 3 min. Es la prueba de que el Radar es tuyo antes de hablar de él en la agencia nueva (I0062); no caduca, pero cuanto antes mejor.
-3. **Crea el repositorio privado `radar-conocimiento` en GitHub** (github.com/new → Private) y dale acceso a Claude — 2 min. Con eso Inquietudes y lecturas deja de depender de que tu PC esté encendido (lleva 6 días en rojo).
+1. **Escribe una línea en `bandeja.md`: «Casa: sigo/aparco/dudas. Fábrica: sí/no/más adelante»** — 1 min, sin leer nada. Si hoy no tienes cabeza, escribe solo «aparco todo» y paro Casa y fábrica hasta que me digas. Es el negocio con más recorrido hacia los 100k y lleva 6 días esperando una palabra.
+2. **Envíate a tu correo personal el zip `copias/radar-talentos-codigo-2026-12-13.zip`** — 3 min. Es la prueba de que el Radar es tuyo antes de hablar de él en la agencia nueva (I0062).
+3. **Crea el repositorio privado `radar-conocimiento` en GitHub** (github.com/new → Private) y dale acceso a Claude — 2 min. Es lo que saca a Inquietudes y lecturas del rojo sin depender de tu PC.
 
 ## Cómo va cada departamento
 - 🟢 **Memoria**: al día (73 ideas). Sin pendientes.
-- 🔴 **Inquietudes y lecturas**: 6 días sin entrega y 5 sin abrir; la tarea de las 08:00 no corre (PC apagado). La tarea 3 de hoy lo arregla de raíz; no pido más contenido hasta entonces.
-- 🟢 **Estrategia**: plan del 13/12; la palanca del contrato sigue parada por falta de tus datos. Revisión del domingo mañana.
-- 🟢 **Carrera (Radar de Talentos)**: al día; algún error de conexión puntual en las tareas, sin impacto.
+- 🔴 **Inquietudes y lecturas**: 7 días sin entrega y 5 sin abrir; la tarea de las 08:00 no corre (PC apagado). La tarea 3 lo arregla de raíz; no pido más contenido hasta entonces (la orden de «cómo se prueba barato un negocio» sigue pendiente).
+- 🟢 **Estrategia**: plan del 13/12 (7 días); hoy toca su revisión del domingo en el PC. La palanca del contrato sigue parada por falta de tus datos.
+- 🟢 **Carrera (Radar de Talentos)**: al día (última recogida 18/12); algún error de conexión puntual, sin impacto.
 - 🟢 **Nuevos negocios**: 7 ideas vivas (N011 82, N008 81). Espera tu línea. Informe el miércoles 23.
 - 🟢 **Ojeador**: ronda del 18 hecha; 9 oportunidades vivas, la mejor O001 (70), bajo el umbral de 75.
-- 🟢 **Familia (Radar de Suelo)**: bajo demanda; última exportación el 1/12, sin acción.
-- ⚪ **Vacantes**: sin cambios (Finanzas, Secretaría, Marca esperan datos tuyos).
+- 🟢 **Familia (Radar de Suelo)**: bajo demanda; última exportación 1/12, sin acción.
+- ⚪ **Vacantes** (revisión del domingo): ninguna se crea todavía; Finanzas, Secretaría y Marca dependen de datos o decisiones tuyas que aún no hay. Sin cambios.
 
 ## Lo que he repartido
 - Bandeja vacía hoy: nada nuevo que repartir.
-- Las dos decisiones de una palabra (Casa y fábrica) se contestan ahora en una sola línea.
-- Retirada la tarea de la newsletter (3 días sin tocarse): se aparca sola el 23/12 si sigue vacía. santi.md baja a 4 pendientes.
+- Añadida la salida «aparco todo» a la tarea 1 para reducir tu coste de contestar.
+- santi.md se mantiene en 4 pendientes.
 
 ## Lo que ves solo desde aquí
-Nada nuevo: el cuello de botella sigue siendo tu tiempo, y el PC apagado es la causa de que Inquietudes y lecturas esté en rojo; el repositorio `radar-conocimiento` resuelve ambas cosas a la vez.
+Nada nuevo: el cuello de botella es tu tiempo y el PC apagado; con una palabra en la bandeja y el repositorio creado se desbloquean tres departamentos a la vez.
 
 ## Una pregunta para ti
-¿Marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? (5 min en el chat; desbloquea la vacante de Marca personal.)
+¿Marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? (Una línea en el chat; desbloquea la vacante de Marca personal.)
 
 
 ---
