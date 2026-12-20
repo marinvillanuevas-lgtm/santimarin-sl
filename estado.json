@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-20T15:46",
+  "fecha": "2026-12-20T16:05",
   "donde": "pc",
   "departamentos": {
     "memoria": {
@@ -74,19 +74,18 @@
     },
     "fichajes": {
       "avisos": [
-        "Las últimas tareas registraron errores (p. ej. sin conexión a internet).",
-        "Los datos de YouTube tienen 2 días."
+        "Las últimas tareas registraron errores (p. ej. sin conexión a internet)."
       ],
       "cartera": {
         "descartado": 11,
         "observacion": 20
       },
       "canales_youtube": 3999,
-      "canales_twitch": 96784,
+      "canales_twitch": 97043,
       "ultima_recogida_diaria": "2026-12-18 15:46",
-      "semaforo": "ambar",
-      "ultima_foto_de_datos": "2026-12-18",
-      "dias_sin_datos": 2,
+      "semaforo": "verde",
+      "ultima_foto_de_datos": "2026-12-20",
+      "dias_sin_datos": 0,
       "panel_encendido": true,
       "ordenes_pendientes": [],
       "ordenes_hechas": 0
