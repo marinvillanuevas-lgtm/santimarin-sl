@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-20 a las 15:42 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-20 a las 15:46 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
@@ -15,7 +15,6 @@ Estado del 2026-12-20 a las 15:42 (medido en el PC). Para pedir algo, edita [ban
   - ⚠️ Hay 5 entregas que Santi no ha abierto ni votado.
   - Orden pendiente: 2026-12-13 · Desde hoy tu departamento se llama «Inquietudes y lecturas» y no es solo gestión de talento: abarca todo lo que le interesa a Santi (negocios nuevos, IA, dinero y finanzas personales, crecimiento personal). Esta semana, al menos una entrega sobre **cómo se detecta y se prueba barato una oportunidad de negocio nueva** (casos reales de gente que montó algo fuera de su oficio, con poco dinero). Sirve para crear el área de Nuevos negocios.
 - 🟢 **Estrategia** — Estratega semanal
-  - Orden pendiente: 2026-12-13 · Desde el 13/12 existe Santimarín SL (ver C:\Users\santy\CLAUDE\santimarin-sl\ADN.md, sección «Las áreas de Santi»). El plan hacia los 100k no debe girar solo alrededor de la gestión de talento: añade una palanca de **nuevos negocios propios** (aunque sea en «Explorando») y ten en cuenta las finanzas personales. Santi lleva sin abrir entregas desde el 2/12: pide menos cosas y más cortas.
 - 🟡 **Carrera** — Radar de Talentos (herramienta de tu trabajo actual)
   - ⚠️ Las últimas tareas registraron errores (p. ej. sin conexión a internet).
   - ⚠️ Los datos de YouTube tienen 2 días.
