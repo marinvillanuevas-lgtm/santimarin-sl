@@ -1,20 +1,21 @@
 {
-  "fecha": "2026-12-19T16:05",
+  "fecha": "2026-12-20T15:42",
   "departamentos": {
     "fichajes": {
       "avisos": [
-        "Las últimas tareas registraron errores (p. ej. sin conexión a internet)."
+        "Las últimas tareas registraron errores (p. ej. sin conexión a internet).",
+        "Los datos de YouTube tienen 2 días."
       ],
       "cartera": {
         "descartado": 11,
         "observacion": 20
       },
       "canales_youtube": 3999,
-      "canales_twitch": 95974,
+      "canales_twitch": 96784,
       "ultima_recogida_diaria": "2026-12-18 15:46",
-      "semaforo": "verde",
+      "semaforo": "ambar",
       "ultima_foto_de_datos": "2026-12-18",
-      "dias_sin_datos": 1,
+      "dias_sin_datos": 2,
       "panel_encendido": true,
       "ordenes_pendientes": [],
       "ordenes_hechas": 0
@@ -22,7 +23,7 @@
     "suelo": {
       "semaforo": "verde",
       "ultima_exportacion": "2026-12-01",
-      "dias_desde_exportacion": 18,
+      "dias_desde_exportacion": 19,
       "precios_observados": 0,
       "panel_encendido": false,
       "avisos": [],
