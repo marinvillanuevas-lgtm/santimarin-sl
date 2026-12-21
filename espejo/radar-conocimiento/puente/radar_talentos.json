@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-20T16:19",
+  "actualizado": "2026-12-21T16:02",
   "criterios": {
     "grafica_mrbeast": {
       "nombre": "Gráfica de MrBeast",
       "idea": "I0001",
       "explicacion": "Creadores que superan su propia línea vídeo a vídeo, arrancan fuerte y cuyos vídeos largos YouTube empuja: huellas públicas de buen CTR y retención.",
       "enlace": "http://localhost:8765/#radar/grafica",
-      "total": 71,
-      "sin_agencia": 69,
+      "total": 70,
+      "sin_agencia": 68,
       "creadores": [
         {
           "nombre": "Plopli",
@@ -15,7 +15,7 @@
           "suscriptores": 11300,
           "puntuacion": 99,
           "constancia": "7 de 8",
-          "largos": 5.2,
+          "largos": 5.22,
           "arranque": 3.96,
           "agencia": false,
           "en_cartera": "",
@@ -39,71 +39,47 @@
           "suscriptores": 42900,
           "puntuacion": 97,
           "constancia": "6 de 8",
-          "largos": 3.04,
+          "largos": 3.05,
           "arranque": null,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCYUtp7M8MjF2dZMhPE_oz1A"
         },
         {
+          "nombre": "AlesGames",
+          "handle": "@alesgamesgf",
+          "suscriptores": 186000,
+          "puntuacion": 96,
+          "constancia": "6 de 8",
+          "largos": 0.7,
+          "arranque": 1.54,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCmfnA2tPZ-XIbPZmE70_Fhg"
+        },
+        {
+          "nombre": "VIOLETA ",
+          "handle": "@violetadass",
+          "suscriptores": 1260,
+          "puntuacion": 96,
+          "constancia": "4 de 6",
+          "largos": 13.15,
+          "arranque": 7.76,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCvKYfRFJsHj81-f_s4ZAoxw"
+        },
+        {
           "nombre": "Joseju",
           "handle": "@joseju",
           "suscriptores": 1050000,
-          "puntuacion": 96,
+          "puntuacion": 95,
           "constancia": "6 de 8",
           "largos": 0.54,
           "arranque": 0.29,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCzDI_VuYb14FLu9f8uXOeSA"
-        },
-        {
-          "nombre": "AlesGames",
-          "handle": "@alesgamesgf",
-          "suscriptores": 185000,
-          "puntuacion": 95,
-          "constancia": "6 de 8",
-          "largos": 0.62,
-          "arranque": 1.55,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCmfnA2tPZ-XIbPZmE70_Fhg"
-        },
-        {
-          "nombre": "Franco Martucci",
-          "handle": "@franquitomartucci",
-          "suscriptores": 1300,
-          "puntuacion": 94,
-          "constancia": "4 de 4",
-          "largos": null,
-          "arranque": 1.46,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCuYIlwJJ5In17f0Fjfa-FMQ"
-        },
-        {
-          "nombre": "afor digital",
-          "handle": "@afor_digital",
-          "suscriptores": 22000,
-          "puntuacion": 94,
-          "constancia": "5 de 8",
-          "largos": 2.59,
-          "arranque": null,
-          "agencia": false,
-          "en_cartera": "observacion",
-          "enlace": "http://localhost:8765/#canal/UCkDwFvETfXmnIwpX7lV3F1g"
-        },
-        {
-          "nombre": "FrikBoys",
-          "handle": "@frikboys",
-          "suscriptores": 587000,
-          "puntuacion": 93,
-          "constancia": "4 de 8",
-          "largos": 2.9,
-          "arranque": null,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC46pEsbXVBmyHFWQPAVkmXw"
         },
         {
           "nombre": "ANA GASTELUM",
@@ -118,6 +94,18 @@
           "enlace": "http://localhost:8765/#canal/UCJAKq9gilLgUl4Vnsbgv62g"
         },
         {
+          "nombre": "Franco Martucci",
+          "handle": "@franquitomartucci",
+          "suscriptores": 1300,
+          "puntuacion": 93,
+          "constancia": "4 de 4",
+          "largos": null,
+          "arranque": 1.46,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCuYIlwJJ5In17f0Fjfa-FMQ"
+        },
+        {
           "nombre": "SoyAngel07",
           "handle": "@loscompasckl",
           "suscriptores": 4380,
@@ -130,40 +118,40 @@
           "enlace": "http://localhost:8765/#canal/UCMqwoREinWzcYJOtn0sj_jA"
         },
         {
-          "nombre": "Chess.com ES",
-          "handle": "@chesscomes",
-          "suscriptores": 613000,
+          "nombre": "afor digital",
+          "handle": "@afor_digital",
+          "suscriptores": 22000,
           "puntuacion": 93,
           "constancia": "5 de 8",
-          "largos": 0.35,
-          "arranque": 0.2,
+          "largos": 2.59,
+          "arranque": null,
           "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC3Pi-wg_YPjnd3RSEDQ2V8w"
+          "en_cartera": "observacion",
+          "enlace": "http://localhost:8765/#canal/UCkDwFvETfXmnIwpX7lV3F1g"
         },
         {
-          "nombre": "Merluso",
-          "handle": "@merluso",
-          "suscriptores": 754000,
+          "nombre": "Sofia Hamela ",
+          "handle": "@sofiahamela",
+          "suscriptores": 92600,
           "puntuacion": 92,
-          "constancia": "4 de 8",
-          "largos": 0.93,
+          "constancia": "5 de 8",
+          "largos": 1.56,
           "arranque": null,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCZz-3Gzf2oXp1nQRDiSrYaw"
+          "enlace": "http://localhost:8765/#canal/UC_wUjPbB55NbKbg4JUjMXgw"
         },
         {
-          "nombre": "Pepe Cuenca",
-          "handle": "@ajedrezconpepecuenca",
-          "suscriptores": 140000,
+          "nombre": "FrikBoys",
+          "handle": "@frikboys",
+          "suscriptores": 588000,
           "puntuacion": 92,
-          "constancia": "8 de 8",
-          "largos": 0.4,
-          "arranque": 0.55,
+          "constancia": "4 de 8",
+          "largos": 2.92,
+          "arranque": null,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC__DpjEd5qt7fBIpKEmVR-A"
+          "enlace": "http://localhost:8765/#canal/UC46pEsbXVBmyHFWQPAVkmXw"
         },
         {
           "nombre": "AGUSTIN51 WORLD",
@@ -178,88 +166,112 @@
           "enlace": "http://localhost:8765/#canal/UCyaZPNj3EbIb0ZJ9_vmAGhA"
         },
         {
-          "nombre": "Sofia Hamela ",
-          "handle": "@sofiahamela",
-          "suscriptores": 92600,
+          "nombre": "Merluso",
+          "handle": "@merluso",
+          "suscriptores": 754000,
           "puntuacion": 91,
-          "constancia": "5 de 8",
-          "largos": 1.47,
+          "constancia": "4 de 8",
+          "largos": 0.93,
           "arranque": null,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC_wUjPbB55NbKbg4JUjMXgw"
+          "enlace": "http://localhost:8765/#canal/UCZz-3Gzf2oXp1nQRDiSrYaw"
         },
         {
-          "nombre": "REACCION DE HOY",
-          "handle": "@reacciondehoy",
-          "suscriptores": 3270,
-          "puntuacion": 91,
-          "constancia": "4 de 8",
-          "largos": 18.82,
-          "arranque": 13.71,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCAHlzbTshhdSQmuUY0NSX4Q"
-        },
-        {
-          "nombre": "Reportados",
-          "handle": "@reportadoslol",
-          "suscriptores": 5270,
+          "nombre": "Miguelillo Pillo",
+          "handle": "@miguelillopillo",
+          "suscriptores": 76600,
           "puntuacion": 91,
           "constancia": "5 de 8",
-          "largos": 4.29,
-          "arranque": 2.81,
+          "largos": 1.92,
+          "arranque": 0.73,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCgiYoQ5Le-op8lKrTadojDA"
+          "enlace": "http://localhost:8765/#canal/UCD9c3itRPTaJgTnbgEgHZ4Q"
         },
         {
-          "nombre": "BaityPlays",
-          "handle": "@baityplays",
-          "suscriptores": 210000,
-          "puntuacion": 90,
-          "constancia": "4 de 8",
-          "largos": 1.26,
-          "arranque": 0.71,
+          "nombre": "Pepe Cuenca",
+          "handle": "@ajedrezconpepecuenca",
+          "suscriptores": 140000,
+          "puntuacion": 91,
+          "constancia": "8 de 8",
+          "largos": 0.39,
+          "arranque": 0.55,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCLJPZHq1WBMlRtJomUvxsig"
-        },
-        {
-          "nombre": "El doble de Etcétera ",
-          "handle": "@grupoetcetera-x7v",
-          "suscriptores": 5020,
-          "puntuacion": 90,
-          "constancia": "5 de 8",
-          "largos": 3.66,
-          "arranque": 2.12,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC4sjDkTaR7ZKH3IstB5E51Q"
+          "enlace": "http://localhost:8765/#canal/UC__DpjEd5qt7fBIpKEmVR-A"
         },
         {
           "nombre": "ONEFLOW 2",
           "handle": "@oneflow2",
-          "suscriptores": 307000,
-          "puntuacion": 90,
+          "suscriptores": 310000,
+          "puntuacion": 91,
           "constancia": "4 de 8",
-          "largos": 1.59,
-          "arranque": 0.65,
+          "largos": 1.58,
+          "arranque": 0.64,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCNFIYa5Hs-NHcF5QicpSCDw"
         },
         {
-          "nombre": "VIOLETA ",
-          "handle": "@violetadass",
-          "suscriptores": 1260,
-          "puntuacion": 90,
-          "constancia": "3 de 6",
-          "largos": 13.12,
-          "arranque": 7.19,
+          "nombre": "Reportados",
+          "handle": "@reportadoslol",
+          "suscriptores": 5280,
+          "puntuacion": 91,
+          "constancia": "5 de 8",
+          "largos": 4.29,
+          "arranque": 2.8,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCvKYfRFJsHj81-f_s4ZAoxw"
+          "enlace": "http://localhost:8765/#canal/UCgiYoQ5Le-op8lKrTadojDA"
+        },
+        {
+          "nombre": "REACCION DE HOY",
+          "handle": "@reacciondehoy",
+          "suscriptores": 3270,
+          "puntuacion": 90,
+          "constancia": "4 de 8",
+          "largos": 18.83,
+          "arranque": 11.02,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCAHlzbTshhdSQmuUY0NSX4Q"
+        },
+        {
+          "nombre": "El doble de Etcétera ",
+          "handle": "@grupoetcetera-x7v",
+          "suscriptores": 5030,
+          "puntuacion": 90,
+          "constancia": "5 de 8",
+          "largos": 3.72,
+          "arranque": 2.41,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UC4sjDkTaR7ZKH3IstB5E51Q"
+        },
+        {
+          "nombre": "byviruzz",
+          "handle": "@victormelida",
+          "suscriptores": 231000,
+          "puntuacion": 89,
+          "constancia": "4 de 8",
+          "largos": 1.09,
+          "arranque": 0.49,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UC6nJITmUs8ldJZ06rIeYdag"
+        },
+        {
+          "nombre": "Merluso TV",
+          "handle": "@merlusotv",
+          "suscriptores": 139000,
+          "puntuacion": 89,
+          "constancia": "4 de 8",
+          "largos": 1.63,
+          "arranque": null,
+          "agencia": false,
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UC_z6hOBeeKR1Gcc1dB5ZsKA"
         },
         {
           "nombre": "Ñ Shiny",
@@ -267,8 +279,8 @@
           "suscriptores": 29800,
           "puntuacion": 89,
           "constancia": "4 de 8",
-          "largos": 3.26,
-          "arranque": 1.29,
+          "largos": 3.27,
+          "arranque": 1.44,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UC6VT6ijHKwwz5Hhgfg-OYKQ"
@@ -276,38 +288,26 @@
         {
           "nombre": "Blackstar Games",
           "handle": "@blackstartoki",
-          "suscriptores": 2330,
+          "suscriptores": 2350,
           "puntuacion": 89,
           "constancia": "6 de 8",
-          "largos": 11.62,
+          "largos": 12.32,
           "arranque": 0.77,
           "agencia": false,
           "en_cartera": "",
           "enlace": "http://localhost:8765/#canal/UCpGRSUFXCFOy_Pg17XfMveQ"
         },
         {
-          "nombre": "byMakumba",
-          "handle": "@bymakumba",
-          "suscriptores": 1660,
-          "puntuacion": 89,
-          "constancia": "4 de 8",
-          "largos": 9.44,
-          "arranque": 71.67,
-          "agencia": false,
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCd8zsQM1ApnaKUfCbrBidQw"
-        },
-        {
-          "nombre": "byviruzz",
-          "handle": "@victormelida",
-          "suscriptores": 231000,
+          "nombre": "EL PRECIO DEL ROCK",
+          "handle": "@elpreciodelrock",
+          "suscriptores": 1020,
           "puntuacion": 88,
           "constancia": "4 de 8",
-          "largos": 1.07,
-          "arranque": 0.49,
+          "largos": 5.83,
+          "arranque": 7.28,
           "agencia": false,
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UC6nJITmUs8ldJZ06rIeYdag"
+          "enlace": "http://localhost:8765/#canal/UCeUBBy0MK-xOme4sw5NIDUQ"
         }
       ]
     },
@@ -316,13 +316,69 @@
       "idea": "I0023",
       "explicacion": "Creadores cuya comunidad pide producto o su consejo, con un nicho que encaja con un producto y hueco libre (sin agencia ni tienda): candidatos a entrar como socio y no solo como manager.",
       "enlace": "http://localhost:8765/#negocio",
-      "total": 10,
-      "sin_agencia": 10,
+      "total": 11,
+      "sin_agencia": 11,
       "creadores": [
+        {
+          "nombre": "Monica Vizuete",
+          "plataforma": "yt",
+          "audiencia": 90000,
+          "puntuacion": 79,
+          "nicho": "Belleza y moda",
+          "producto": "Cosmética o marca de ropa propia",
+          "piden_producto": 3,
+          "piden_consejo": 0,
+          "ejemplos": [
+            "Mónica tienes código de descuento de Corazona",
+            "Hola Mónica. \nPor favor dime. Donde compraste el rollo de plástico de burbujas."
+          ],
+          "agencia": false,
+          "ya_vende": [],
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCtlKxS3AEwVydpAIRUM3HBw"
+        },
+        {
+          "nombre": "2Megapixels",
+          "plataforma": "yt",
+          "audiencia": 87200,
+          "puntuacion": 75,
+          "nicho": "Tecnología",
+          "producto": "Afiliados y accesorios con marca propia",
+          "piden_producto": 2,
+          "piden_consejo": 2,
+          "ejemplos": [
+            "Me lo acabo de comprar, estaré descubriéndolo en estos próximos días.",
+            "Pero  cuanto cuesta esa óptica,  justifica el uso que se le dará,  creo que es utilizable  solo para periodistas",
+            "Saludos bro! Gran video! Que bestia honor! ❤ Oye al inicio grababas con el x300 pro? Que usaste de segunda cámara?"
+          ],
+          "agencia": false,
+          "ya_vende": [],
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCcyiip8kPJNpovB-g12wV1g"
+        },
+        {
+          "nombre": "Coco Constans",
+          "plataforma": "yt",
+          "audiencia": 128000,
+          "puntuacion": 68,
+          "nicho": "Cocina",
+          "producto": "Salsas, especias o utensilios con su marca; libro de recetas",
+          "piden_producto": 2,
+          "piden_consejo": 1,
+          "ejemplos": [
+            "@coco de qué marca es el forro polar de flores?",
+            "Me ha encantado !!! mi gracias. Coco, dónde compras los textiles en general? : Sábanas, mantelería y los trapos de cocina etc... ? 🧡",
+            "Hola Coco la verdad que agradezco mucho que el vídeo no haya sido solo de skincare y maquillajes. Me han encantado muchas de tus recomendaci"
+          ],
+          "agencia": false,
+          "ya_vende": [],
+          "en_cartera": "",
+          "enlace": "http://localhost:8765/#canal/UCL0DM_6SEnb-Da-Bdq23B0Q"
+        },
         {
           "nombre": "NateaCuiki",
           "plataforma": "yt",
-          "audiencia": 9480,
+          "audiencia": 9540,
           "puntuacion": 68,
           "nicho": "Gaming",
           "producto": "Periféricos, bebida, servidor o torneo propio",
@@ -339,23 +395,22 @@
           "enlace": "http://localhost:8765/#canal/UCMYKqNoYG4ItGsiT5PbftqQ"
         },
         {
-          "nombre": "Alex Gibert",
+          "nombre": "La shatunga",
           "plataforma": "yt",
-          "audiencia": 367000,
-          "puntuacion": 65,
-          "nicho": null,
-          "producto": null,
-          "piden_producto": 3,
-          "piden_consejo": 1,
+          "audiencia": 227000,
+          "puntuacion": 63,
+          "nicho": "Cocina",
+          "producto": "Salsas, especias o utensilios con su marca; libro de recetas",
+          "piden_producto": 0,
+          "piden_consejo": 4,
           "ejemplos": [
-            "Alex de que marca es el chándal?",
-            "Hola🙋🏼‍♀️que marca es el chandal gris? No se entiende bien 😊es muy chulo!!",
-            "TOP la casa!! Las recetas y gracias por compartir recomendación de libro! La apertura de legos también, ojalá tengas suerte la próxima jajaj"
+            "Shatu porfa si!! Haz un vídeo de tus rutinas de mañana y noche 🙏🏻 porque con tantos productos al menos yo ando perdida 😅 Gracias por tu sabi",
+            "Shatu, no se porque usas ferula, me perdi esa parte, pero si es por bruxismo, planteate hacerte uno para la parte de abajo de los dientes, p"
           ],
           "agencia": false,
           "ya_vende": [],
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCoFAtLH2prh1Vsnc7NNG6vQ"
+          "enlace": "http://localhost:8765/#canal/UCylgnfx1hcGIy4ICkImHGog"
         },
         {
           "nombre": "A mi Ritmo",
@@ -395,42 +450,6 @@
           "enlace": "http://localhost:8765/#canal/UCEYGT1uwp_bPH3lVn_Rek0w"
         },
         {
-          "nombre": "Nicole Bonnet",
-          "plataforma": "yt",
-          "audiencia": 498000,
-          "puntuacion": 60,
-          "nicho": "Belleza y moda",
-          "producto": "Cosmética o marca de ropa propia",
-          "piden_producto": 0,
-          "piden_consejo": 2,
-          "ejemplos": [
-            "Necesito tutorial de pestañas postizas jajaj💘",
-            "siii otro tutorial de maquillaje, empecé a maquillarme y necesito consejos, gracias Nicole❤"
-          ],
-          "agencia": false,
-          "ya_vende": [],
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCjqTFo6i0TS7Bb4o2gra5pQ"
-        },
-        {
-          "nombre": "Monica Vizuete",
-          "plataforma": "yt",
-          "audiencia": 90000,
-          "puntuacion": 58,
-          "nicho": "Belleza y moda",
-          "producto": "Cosmética o marca de ropa propia",
-          "piden_producto": 0,
-          "piden_consejo": 2,
-          "ejemplos": [
-            "Me encanta el look y ver cómo lo haces mientras nos das truquitos😊Gracias",
-            "Hola Mónica! Yo la funda del movil siempre transparente y me dura un montón.\nTengo una lámpara para hacer las uñas y no la uso. Voy a seguir"
-          ],
-          "agencia": false,
-          "ya_vende": [],
-          "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCtlKxS3AEwVydpAIRUM3HBw"
-        },
-        {
           "nombre": "Mariana Cruz",
           "plataforma": "yt",
           "audiencia": 33800,
@@ -449,28 +468,27 @@
           "enlace": "http://localhost:8765/#canal/UCXGAV2733uo8H_VBxMxcufg"
         },
         {
-          "nombre": "MIriamMaloVlogs",
+          "nombre": "El Mundo de Alma",
           "plataforma": "yt",
-          "audiencia": 133000,
+          "audiencia": 229000,
           "puntuacion": 57,
-          "nicho": "Humor y retos",
-          "producto": "Directos y gira en salas, merch, formato propio",
-          "piden_producto": 2,
-          "piden_consejo": 1,
+          "nicho": "Campo y naturaleza",
+          "producto": "Equipo de campo/pesca/caza, productos de la tierra",
+          "piden_producto": 0,
+          "piden_consejo": 2,
           "ejemplos": [
-            "Miriam,el tarro de ajo dónde lo compras?",
-            "Hola miriam donde compraste el aplasta platanos",
-            "Necesito saber cómo haces Mirian para no mancharte en la cocina jajaja...siempre impecable,.das envidia sana..\nAmo tus videos, tu ejemplo y "
+            "Hola Alma, en referencia a la recomendación de películas, la que siempre siempre cae en Navidad en casa ( aunque debo decir que siempre la v",
+            "Hola preciosa!\nNunca suelo comentar (aunque por supuesto llego al final de todoooos los vlogs jajaja), pero esta pregunta lo merece: sin dud"
           ],
           "agencia": false,
           "ya_vende": [],
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCIAaBWH7UR1Nr9WROuspr_A"
+          "enlace": "http://localhost:8765/#canal/UCblcmWndNuSz8nQXaS98OoA"
         },
         {
           "nombre": "franbeuve",
           "plataforma": "tw",
-          "audiencia": 343.8,
+          "audiencia": 334.3,
           "puntuacion": 57,
           "nicho": "Humor y retos",
           "producto": "Directos y gira en salas, merch, formato propio",
@@ -487,24 +505,23 @@
           "enlace": "http://localhost:8765/#twitch/1132877357"
         },
         {
-          "nombre": "Mprin",
+          "nombre": "Billy Cherokee",
           "plataforma": "yt",
-          "audiencia": 323000,
-          "puntuacion": 55,
-          "nicho": "Gaming",
-          "producto": "Periféricos, bebida, servidor o torneo propio",
-          "piden_producto": 0,
-          "piden_consejo": 4,
+          "audiencia": 293000,
+          "puntuacion": 56,
+          "nicho": "Motor",
+          "producto": "Accesorios y merch del motor, quedadas",
+          "piden_producto": 1,
+          "piden_consejo": 3,
           "ejemplos": [
-            "Mario como haces para manejar al inzoi?",
-            "Mario espero que prontito nos des tambien en inzoi una historia asi como haces con los sims🥰"
+            "m3 E92 de un V8, que marca es esa? es nueva? 🤣🤣🤣",
+            "Billy haz un video de gran turismo probando los gr3 nuevos🙏!!!",
+            "Billy que opinas del gt1 race club me imagino que es algo interesante de que hablar"
           ],
           "agencia": false,
-          "ya_vende": [
-            "patrocinio"
-          ],
+          "ya_vende": [],
           "en_cartera": "",
-          "enlace": "http://localhost:8765/#canal/UCaIT8QyuRf30BWjl3fOILJw"
+          "enlace": "http://localhost:8765/#canal/UCTgsVHdGd6H_t5oMDKLRlPg"
         }
       ]
     }
