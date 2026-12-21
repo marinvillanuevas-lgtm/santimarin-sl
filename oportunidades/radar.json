@@ -116,25 +116,27 @@
       "primer_paso": "Anotar cada semana tiendas TCG en traspaso en Valencia (portales públicos) y reimpresiones anunciadas, sin contactar.",
       "puntuacion": 62,
       "estado": "vigilando",
-      "actualizado": "2026-12-14"
+      "actualizado": "2026-12-21"
     },
     {
       "id": "O007",
       "nombre": "Copiar una cadena asiática de café/bebida (máster franquicia o formato propio) en Valencia",
       "tipo": "copiar",
-      "que_es": "Luckin (>30.000 tiendas) y Mixue (≈53.000 en China) miran Europa pero sin anuncio oficial para España (blogs). Posible hueco: formato de bebida barata y móvil primero, o hacerse con una máster franquicia si llegan.",
+      "que_es": "Luckin (>30.000 tiendas) y Mixue (≈53.000 en China) miran Europa pero sin anuncio oficial para España (blogs). Posible hueco: formato de bebida barata y móvil primero, o hacerse con una máster franquicia si llegan. (21-dic: Luckin supera 30.000 tiendas y Mixue ~55.000, casi todas en China; ambas entran en EE. UU. en 2025-26 y no hay señal de tiendas propias en España; en China el crecimiento de Luckin/Guming se financia con descuentos propios, así que el modelo es de márgenes finos.)",
       "de_donde": [
         "https://intelligence.coffee/2026/03/chinese-coffee-brands-expanding-into-europe/",
-        "https://www.entrepreneursfight.club/mapa-cadenas-chinas-expansion-espana"
+        "https://www.entrepreneursfight.club/mapa-cadenas-chinas-expansion-espana",
+        "https://es.marketscreener.com/noticias/luckin-coffee-inc-inaugura-su-tienda-n-mero-30-000-ce7e5adfd888f627",
+        "https://www.baiguan.news/p/bigone-lab-baiguan-pro-july-2026-china-consumer-spending-report-luxury-gold-tea-pop-mart-sportswear-sales-analysis-lv-laopu-luckin-lululemon-offline-data-typhoon-impact-equity-correction-brand-performance-monthly-update"
       ],
       "por_que_nosotros": "Capital y locales; encaje con Santi débil (solo eventos y comunidad).",
       "capital_estimado": "Sin cifra verificada (est.: cientos de miles de € para varios locales).",
       "como_se_gana": "Ventas por local + franquicia a terceros.",
       "riesgos": "Sin confirmación de que lleguen a España; márgenes de hostelería; alquiler; poco encaje con Santi; dinero a 3 años incierto.",
       "primer_paso": "Vigilar anuncios oficiales de expansión europea de Luckin/Mixue (0 €).",
-      "puntuacion": 50,
+      "puntuacion": 52,
       "estado": "vigilando",
-      "actualizado": "2026-12-14"
+      "actualizado": "2026-12-21"
     },
     {
       "id": "O008",
@@ -190,6 +192,24 @@
       "puntuacion": 52,
       "estado": "nueva",
       "actualizado": "2026-12-18"
+    },
+    {
+      "id": "O011",
+      "nombre": "Marca propia de producto físico de consumo con creador de gaming/humor (modelo Feastables/Prime) para España",
+      "tipo": "copiar",
+      "que_es": "En EE. UU. las marcas de producto físico lanzadas con un creador (Feastables, Prime, Lunchly) escalan por distribución en tienda: Feastables está en más de 30.000 puntos de venta de EE. UU., Canadá y México y las cifras de ingresos varían mucho entre fuentes (est. 50–520 M$; sin verificar). En España hay pocas marcas así hechas con rigor.",
+      "de_donde": [
+        "https://www.larepublica.co/internet-economy/mente-empresarial-impulsa-el-boom-de-creadores-del-ranking-de-forbes-4434630",
+        "https://en.wikipedia.org/wiki/Lunchly"
+      ],
+      "por_que_nosotros": "Foso: acceso a creadores y marcas (red de Santi), capital familiar para producción y stock, distribución física. No es código. ⚠️ Solo con creadores que NO sean clientes de la agencia.",
+      "capital_estimado": "est. 150.000–400.000 € para un primer lote, marca y distribución regional (sin verificar)",
+      "como_se_gana": "Margen de producto + participación del creador; escala por supermercado y tienda de conveniencia.",
+      "riesgos": "⚠️ Conflicto directo con la agencia y posible pacto de no competencia: no usar sus clientes ni su información. Riesgo de stock sin vender, alimentación regulada (etiquetado, sanidad), y modas de creador que caducan (Prime se desplomó tras el hype; cifras discrepantes).",
+      "primer_paso": "0 €: consultar a un abogado laboralista el pacto de no competencia (ya está en la bandeja como tarea) y listar 5 creadores españoles ajenos a la agencia con producto físico ya vendido.",
+      "puntuacion": 50,
+      "estado": "vigilando",
+      "actualizado": "2026-12-21"
     }
   ]
 }

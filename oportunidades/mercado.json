@@ -1,6 +1,6 @@
 {
   "nota": "Datos de mercado para el Centro de mando. Los rellena el Ojeador (lunes: startups; miércoles: consumo; viernes: M&A) SOLO con datos con enlace. Si no hay dato, se deja vacío: nunca se inventa. Campo 'verificado': false si viene de prensa secundaria.",
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-21",
   "startups_espana": [
     {
       "nombre": "Multiverse Computing",
@@ -37,6 +37,15 @@
       "fecha": "2026",
       "fuente": "https://ecosistemastartup.com/startups-espanolas-2026-2-059me-y-megarrondas-clave/",
       "verificado": false
+    },
+    {
+      "nombre": "Citring (Valencia, Lanzadera)",
+      "sector": "Startup",
+      "ronda": "920.000 € liderada por Faraday Venture Partners y Angels Capital",
+      "importe_meur": 0.92,
+      "fecha": "2026",
+      "fuente": "https://ecosistemastartup.com/lanzadera-13-anos-y-us25m-en-nuevas-instalaciones-en-valencia/",
+      "verificado": false
     }
   ],
   "startups_espana_total": {
@@ -54,12 +63,27 @@
       "tema": "Y Combinator W27: prioridades en IA, seguros, fintech, robótica e infraestructura espacial; el consumo casi desaparece de sus peticiones (agregadores).",
       "fuente": "https://beinsure.com/news/y-combinators-winter-2027-startup-priorities/",
       "verificado": false
+    },
+    {
+      "tema": "a16z Top 100 Gen AI Consumer Apps (7.ª edición): el hardware con suscripción (Plaud) entra en el puesto 16 por gasto del consumidor; ChatGPT integra 85+ apps de compra y servicios.",
+      "fuente": "https://a16z.com/100-gen-ai-apps-7/",
+      "verificado": false
     }
   ],
   "china": [
     {
       "tema": "Pop Mart: ingresos del T3 2026 caen ≈45–50 % interanual (Europa y otras regiones ≈50–55 %) según prensa; contrastar con el informe de HKEX.",
       "fuente": "https://www.cnbc.com/2026/10/28/labubu-pop-mart-third-quarter-earnings.html",
+      "verificado": false
+    },
+    {
+      "tema": "Consumo chino a dos velocidades: ventas minoristas +0,4 % interanual en agosto; Luckin (+73 %) y Guming (+61 %) crecen financiando descuentos propios en tienda; Pop Mart, Mixue y Laopu Gold entran en el Fortune China 500 2026.",
+      "fuente": "https://www.baiguan.news/p/bigone-lab-baiguan-pro-july-2026-china-consumer-spending-report-luxury-gold-tea-pop-mart-sportswear-sales-analysis-lv-laopu-luckin-lululemon-offline-data-typhoon-impact-equity-correction-brand-performance-monthly-update",
+      "verificado": false
+    },
+    {
+      "tema": "Luckin abre su tienda n.º 30.000; Mixue supera las 55.000 (mayoría en China) y llega a EE. UU.",
+      "fuente": "https://es.marketscreener.com/noticias/luckin-coffee-inc-inaugura-su-tienda-n-mero-30-000-ce7e5adfd888f627",
       "verificado": false
     }
   ],
