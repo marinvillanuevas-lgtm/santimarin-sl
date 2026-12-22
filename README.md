@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-22 a las 09:35 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-22 a las 15:42 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
