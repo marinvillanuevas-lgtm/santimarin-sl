@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-21T16:05",
-  "donde": "pc",
+  "fecha": "2026-12-22T09:35",
+  "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
-      "partes_guardados": 9,
-      "ultimo_parte": "2026-12-21",
-      "decisiones_apuntadas": 21,
+      "partes_guardados": 10,
+      "ultimo_parte": "2026-12-22",
+      "decisiones_apuntadas": 22,
       "ideas_en_cerebro": 75,
       "avisos": [],
       "ordenes_pendientes": [],
@@ -15,7 +15,7 @@
     "conocimiento": {
       "semaforo": "rojo",
       "ultima_entrega": "2026-12-13",
-      "dias_sin_entrega": 8,
+      "dias_sin_entrega": 9,
       "entregas_ultimos_14_dias": 0,
       "ultima_leida_por_santi": "2026-12-02",
       "entregas_sin_leer": [
@@ -27,9 +27,9 @@
       ],
       "enlaces_por_traducir": 0,
       "ideas_en_cerebro": 75,
-      "panel_encendido": true,
+      "panel_encendido": null,
       "avisos": [
-        "Última entrega hace 8 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
+        "Última entrega hace 9 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
         "Hay 5 entregas que Santi no ha abierto ni votado."
       ],
       "ordenes_pendientes": [
@@ -40,7 +40,7 @@
     "estrategia": {
       "semaforo": "verde",
       "plan_actualizado": "20 de diciembre de 2026",
-      "dias_desde_plan": 1,
+      "dias_desde_plan": 2,
       "palancas": [
         {
           "nombre": "Tu contrato con la agencia: comisión por lo que traes",
@@ -88,7 +88,8 @@
       "dias_sin_datos": 0,
       "panel_encendido": true,
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-21T16:05"
     },
     "negocios": {
       "semaforo": "verde",
@@ -126,7 +127,8 @@
       "panel_encendido": false,
       "avisos": [],
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-21T16:05"
     },
     "ocio": {
       "semaforo": "gris",
@@ -143,5 +145,5 @@
   ],
   "construccion": [],
   "bandeja": [],
-  "ultimo_parte": "2026-12-21"
+  "ultimo_parte": "2026-12-22"
 }

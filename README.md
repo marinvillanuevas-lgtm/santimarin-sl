@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-21 a las 16:05 (medido en el PC). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-22 a las 09:35 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
@@ -11,7 +11,7 @@ Estado del 2026-12-21 a las 16:05 (medido en el PC). Para pedir algo, edita [ban
 ## Áreas
 - 🟢 **Memoria** — Santi·2 (el propio director)
 - 🔴 **Inquietudes y lecturas** — Radar de Conocimiento (agente diario)
-  - ⚠️ Última entrega hace 8 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).
+  - ⚠️ Última entrega hace 9 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).
   - ⚠️ Hay 5 entregas que Santi no ha abierto ni votado.
   - Orden pendiente: 2026-12-13 · Desde hoy tu departamento se llama «Inquietudes y lecturas» y no es solo gestión de talento: abarca todo lo que le interesa a Santi (negocios nuevos, IA, dinero y finanzas personales, crecimiento personal). Esta semana, al menos una entrega sobre **cómo se detecta y se prueba barato una oportunidad de negocio nueva** (casos reales de gente que montó algo fuera de su oficio, con poco dinero). Sirve para crear el área de Nuevos negocios.
 - 🟢 **Estrategia** — Estratega semanal
@@ -33,30 +33,30 @@ Estado del 2026-12-21 a las 16:05 (medido en el PC). Para pedir algo, edita [ban
 
 ---
 
-## Último parte: del 21 de diciembre de 2026
+## Último parte: del 22 de diciembre de 2026
 
-> Todo en marcha salvo Inquietudes y lecturas (rojo, 8 días sin entrega, PC apagado); sigue sin haber respuesta tuya y 4 tareas dependen de ti, así que hoy solo te pido una palabra.
+> Todo en marcha salvo Inquietudes y lecturas (rojo, 9 días sin entrega, PC apagado); Santi lleva 9 días sin contestar, así que hoy la petición es mínima y mañana la newsletter nº 0 se aparca sola.
 
 ## Tus 3 cosas de hoy
-1. **Escribe una línea en `bandeja.md`: «Casa: sigo/aparco/dudas. Fábrica: sí/no/más adelante»** — 1 min, sin leer nada. Vale «aparco todo» y paro Casa y fábrica hasta que me digas. Es el negocio con más recorrido hacia los 100k y lleva una semana esperando.
-2. **Crea el repositorio privado `radar-conocimiento` en GitHub** (github.com/new → Private) y dale acceso a Claude — 2 min. Saca a Inquietudes y lecturas del rojo sin depender del PC (5 entregas sin abrir y 8 días sin nueva).
-3. **Envíate a tu correo personal el zip `copias/radar-talentos-codigo-2026-12-13.zip`** — 3 min. Es la prueba de que el Radar es tuyo antes de hablar de él en la agencia nueva (I0062).
+1. **Escribe en `bandeja.md` una sola palabra: «aparco todo», o «Casa: sigo/aparco/dudas. Fábrica: sí/no/más adelante»** — 1 min, sin leer nada. «Aparco todo» vale y la empresa deja de preguntar por Casa y fábrica hasta que tú digas. Es el negocio con más recorrido hacia los 100k.
+2. **Crea el repositorio privado `radar-conocimiento` en GitHub** (github.com/new → Private) y dale acceso a Claude — 2 min. Saca a Inquietudes y lecturas del rojo sin depender del PC (5 entregas sin abrir, 9 días sin nueva).
+3. **Envíate a tu correo personal el zip `copias/radar-talentos-codigo-2026-12-13.zip`** — 3 min. Prueba de que el Radar es tuyo antes de hablar de él en la agencia (I0062).
 
 ## Cómo va cada departamento
-- 🟢 **Memoria**: al día (75 ideas, 8 partes). Sin pendientes.
-- 🔴 **Inquietudes y lecturas**: 8 días sin entrega, 5 sin abrir; la tarea de las 08:00 no corre (PC apagado). La tarea 2 lo arregla; no pido más contenido hasta entonces.
-- 🟢 **Estrategia**: plan del 20/12. Decisión pendiente: ¿abres el contrato esta semana o aparcas contrato y negocios propios hasta enero? La palanca del contrato sigue parada por falta de tus datos.
-- 🟢 **Carrera (Radar de Talentos)**: al día (última recogida 20/12); errores de conexión puntuales, sin impacto.
-- 🟢 **Nuevos negocios**: 10 ideas, la mejor N011 (82). Espera tu línea. Informe el miércoles 23.
-- 🟢 **Ojeador**: ronda de hoy hecha; 10 oportunidades vivas, la mejor O001 (70), bajo el umbral de 75.
+- 🟢 **Memoria**: al día (75 ideas, 9 partes). Sin pendientes.
+- 🔴 **Inquietudes y lecturas**: 9 días sin entrega, 5 sin abrir; la tarea de las 08:00 no corre (PC apagado). La tarea 2 lo arregla; no pido más contenido hasta entonces.
+- 🟢 **Estrategia**: plan del 20/12. Decisión pendiente: ¿abres el contrato esta semana o aparcas contrato y negocios propios hasta enero? Palanca del contrato parada por falta de tus datos.
+- 🟢 **Carrera (Radar de Talentos)**: al día (recogida 21/12); errores de conexión puntuales, sin impacto.
+- 🟢 **Nuevos negocios**: 10 ideas, la mejor N011 (82). Espera tu línea. Informe mañana miércoles 23.
+- 🟢 **Ojeador**: 10 oportunidades vivas, la mejor O001 (70), bajo el umbral de 75.
 - 🟢 **Familia (Radar de Suelo)**: bajo demanda; última exportación 1/12, sin acción.
 
 ## Lo que he repartido
 - Bandeja vacía: nada nuevo que repartir.
-- santi.md se mantiene en 4 pendientes (las 3 de hoy + la pregunta de la fábrica, que va dentro de la tarea 1).
+- santi.md se mantiene en 4 pendientes (las 3 de hoy + la pregunta de la fábrica, incluida en la tarea 1).
 
 ## Lo que ves solo desde aquí
-Nada nuevo: el cuello de botella es tu tiempo y el PC apagado. Con una palabra en la bandeja y el repositorio creado se desbloquean tres departamentos. Ojo: el 23/12 la newsletter nº 0 se aparca sola.
+Nada nuevo: el cuello de botella sigue siendo tu tiempo y el PC apagado. Ojo: mañana 23/12 Nuevos negocios aparca la newsletter nº 0 y con Navidad encima, si no contestas hoy, la decisión de Casa quedará para enero.
 
 ## Una pregunta para ti
 ¿Marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? (Una línea en el chat; desbloquea la vacante de Marca personal.)
