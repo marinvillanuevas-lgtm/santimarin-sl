@@ -1,6 +1,6 @@
 {
   "nota": "Datos de mercado para el Centro de mando. Los rellena el Ojeador (lunes: startups; miércoles: consumo; viernes: M&A) SOLO con datos con enlace. Si no hay dato, se deja vacío: nunca se inventa. Campo 'verificado': false si viene de prensa secundaria.",
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-23",
   "startups_espana": [
     {
       "nombre": "Multiverse Computing",
@@ -101,6 +101,16 @@
     {
       "tema": "Inversión en influencers en España (IAB Spain/PwC): 158 M€ en 2025 (+25,9 %); previsión 2026 >175 M€ (+10,5 % a +17,5 %); H1 2026: 80,2 M€ (+21 %).",
       "fuente": "https://iabspain.es/estudio-inversion-publicitaria-medios-digitales-2026/",
+      "verificado": false
+    },
+    {
+      "tema": "Euromonitor, tendencias 2027: confianza, transparencia y control (Shelf Assured, Reluctant Reliance, Peer Powered, Mode-Switching, Future Tense); encuesta a +40.000 consumidores.",
+      "fuente": "https://www.euromonitor.com/newsroom/press-releases/global-consumer-trends-2027",
+      "verificado": false
+    },
+    {
+      "tema": "Navidad 2026-27 en España: gasto previsto 1.067 € por persona (+10 % frente a 969 €); KPMG/Appinio, 1.200 encuestas.",
+      "fuente": "https://www.democrata.es/agricultura-alimentacion/el-gasto-de-los-espanoles-en-navidad-subira-un-10-hasta-1-067-euros-con-el-black-friday-como-gran-protagonista/",
       "verificado": false
     }
   ],
