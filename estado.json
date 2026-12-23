@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-23T16:05",
-  "donde": "pc",
+  "fecha": "2026-12-23T17:07",
+  "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
@@ -27,7 +27,7 @@
       ],
       "enlaces_por_traducir": 0,
       "ideas_en_cerebro": 75,
-      "panel_encendido": true,
+      "panel_encendido": null,
       "avisos": [
         "Última entrega hace 10 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
         "Hay 5 entregas que Santi no ha abierto ni votado."
@@ -89,21 +89,22 @@
       "dias_sin_datos": 2,
       "panel_encendido": true,
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-23T16:05"
     },
     "negocios": {
       "semaforo": "verde",
       "ideas_por_estado": {
         "idea": 4,
         "archivada": 2,
-        "aparcada": 1,
-        "probando": 2,
+        "aparcada": 2,
         "estudiando": 1,
-        "descartada": 2
+        "descartada": 2,
+        "probando": 1
       },
       "mejor_idea": "N011 Casa de coleccionables (la idea del millón) (82)",
       "fichas_hechas": 2,
-      "ultimo_informe": "2026-12-16",
+      "ultimo_informe": "2026-12-23",
       "avisos": [],
       "ordenes_pendientes": [
         "2026-12-13 · Proyecto activo: Casa de coleccionables (N011, estado probando). Cada miércoles, en vez de una idea nueva, avanza este proyecto: revisa negocios/casa-coleccionables/ y reports/La idea del millón.md, comprueba cifras pendientes (precio de máquinas, comisiones de Cardmarket y PSA Europa, requisitos Bandai), actualiza checklist-30-dias.md y deja en el informe qué falta y qué decisión toca a Santi."
@@ -127,7 +128,8 @@
       "panel_encendido": false,
       "avisos": [],
       "ordenes_pendientes": [],
-      "ordenes_hechas": 0
+      "ordenes_hechas": 0,
+      "medido_en_el_pc": "2026-12-23T16:05"
     },
     "ocio": {
       "semaforo": "gris",

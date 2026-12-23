@@ -72,3 +72,10 @@ Búsquedas web gratuitas; **no he podido abrir las páginas oficiales de Cardmar
 | **Requisitos de Bandai (One Piece)** | Tienda física con zona de juego para 8+ personas; hacerse miembro corporativo de TCG+; el distribuidor confirma y Bandai envía el Welcome Kit; solicitud de eventos con ~2 meses de antelación; la inscripción de tiendas para los torneos de febrero 2027 está abierta del **1 al 31/12/2026** ([Bandai, para tiendas](https://en.onepiece-cardgame.com/forstore/), [Store Tournament 2027 Vol. 1](https://onepiece.gg/store-tournament-2027-vol-1)) | Dato oficial, pero la página marca ~775 días de antigüedad. **Precio del Welcome Kit: no publicado.** La Casa aún no tiene tienda, así que esta ventana de diciembre no es aprovechable. |
 
 **Efecto en el plan:** si las 40 máquinas fueran nuevas a ~8.200 € + 1.500 € de stock, el gasto sería ≈ 390 k €, algo por encima del rango de 260–380 k € de la fase 3 del estudio (est.). Con reacondicionadas (≈ 3.600–4.700 €) baja a ≈ 200–250 k €. Conviene pedir presupuestos y decidir nuevas/reacondicionadas con los 5 pilotos.
+
+## Revisión del 23/12/2026
+- **Cardmarket:** otra búsqueda gratuita no encuentra la tabla oficial; la guía de terceros [CardPulse](https://www.cardpulse.club/blog/cardmarket-guia-completa-2026) repite ~5 % y avisa de que hay que verificar. La [guía oficial de vendedores profesionales](https://help.cardmarket.com/professional-seller-guide) no trae tabla en el extracto. **Sigue sin verificar: mirar a mano con la cuenta.** Se mantiene 5 % en los cálculos.
+- **PSA Europa (programa de dealers):** la búsqueda no devuelve nada útil (mezcla con Stellantis). **Sigue sin verificar: mirar a mano psacard.com.**
+- **Welcome Kit de Bandai:** precio no publicado; solo se sabrá preguntando al distribuidor.
+- **Ventana Bandai de diciembre:** cierra el 31/12; no aplica (aún no hay tienda). Siguiente ventana: abrir la inscripción cuando haya local.
+- **Estado:** nada nuevo se puede avanzar sin decisión de Santi y la familia (seguir/aparcar/dudas). Navidad por medio: sin prisa.

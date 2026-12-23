@@ -104,10 +104,10 @@
             "coste_para_empezar": "0 € (Substack o similar es gratis).",
             "potencial_eur_ano": "0–10.000 a 2 años (estimación sin estudiar); el valor principal es el reconocimiento",
             "riesgos": "Derechos de autor de lo que se resume (solo resúmenes propios, nunca copias); exponerse en público (pregunta pendiente sobre marca personal).",
-            "primer_paso": "Escribir un número de prueba privado (3 ideas del cerebro) y medir el tiempo: ficha N006. Santi dijo SÍ el 13/12/2026; esqueleto en borradores/2026-12-13-newsletter-numero-0.md. Seguir si tarda ≤3 h y le gusta; aparcar si >5 h o le pesa. 16/12: el borrador sigue en blanco (sin tiempo ni nota); no se da por fallido: versión más corta propuesta (1 párrafo, 10 min).",
-            "estado": "probando",
+            "primer_paso": "Escribir un número de prueba privado (3 ideas del cerebro) y medir el tiempo: ficha N006. Santi dijo SÍ el 13/12/2026; esqueleto en borradores/2026-12-13-newsletter-numero-0.md. Seguir si tarda ≤3 h y le gusta; aparcar si >5 h o le pesa. 16/12: el borrador sigue en blanco (sin tiempo ni nota); no se da por fallido: versión más corta propuesta (1 párrafo, 10 min). — APARCADA 23/12: el borrador sigue en blanco una semana más (prometido el 16/12); se reactiva cuando Santi lo pida.",
+            "estado": "aparcada",
             "puntuacion": 65,
-            "actualizado": "2026-12-16",
+            "actualizado": "2026-12-23",
             "ficha": "negocios/fichas/N006.md"
         },
         {
@@ -189,10 +189,10 @@
             "coste_para_empezar": "Fase 1: 100–220k € (est.) ⚠️💶; primer mes de preparación 0–1.800 € (est.).",
             "potencial_eur_ano": "Escenario base ~1,15 M€ de facturación y ~110k €/año de resultado en los meses 13–24 (est.); prudente ~495k €, bueno ~2,1 M€.",
             "riesgos": "Cupo de producto (Bandai prioriza tiendas con eventos); competencia en máquinas (Olevending, SobriX); reimpresiones/burbuja; ⚠️ pacto de no competencia de Santi; ⚠️ breaks/sobres misterio pueden ser juego: solo sellado a precio fijo; aduanas e IVA en regla.",
-            "primer_paso": "Semana 1: Santi y la familia leen el estudio y deciden si siguen; visitar El Friki Bunker y Sweet Cards; pedir presupuesto de 5 máquinas piloto (borradores listos en negocios/casa-coleccionables/). Cifras comprobadas 16/12 (máquinas, Cardmarket, PSA, Bandai) en negocios/casa-coleccionables/checklist-30-dias.md. Máquina nueva desde 8.229 € + IVA; reacondicionada 3.600–4.700 €.",
+            "primer_paso": "Semana 1: Santi y la familia leen el estudio y deciden si siguen; visitar El Friki Bunker y Sweet Cards; pedir presupuesto de 5 máquinas piloto (borradores listos en negocios/casa-coleccionables/). Cifras comprobadas 16/12 (máquinas, Cardmarket, PSA, Bandai) en negocios/casa-coleccionables/checklist-30-dias.md. Máquina nueva desde 8.229 € + IVA; reacondicionada 3.600–4.700 €. Revisión 23/12: Cardmarket y PSA siguen sin verificar en fuente oficial; Welcome Kit sin precio; a la espera de decisión de Santi.",
             "estado": "probando",
             "puntuacion": 82,
-            "actualizado": "2026-12-16"
+            "actualizado": "2026-12-23"
         },
         {
             "id": "N012",
