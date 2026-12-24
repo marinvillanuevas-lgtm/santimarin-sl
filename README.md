@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-23 a las 17:07 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-24 a las 09:35 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
@@ -11,7 +11,7 @@ Estado del 2026-12-23 a las 17:07 (medido en la nube). Para pedir algo, edita [b
 ## Áreas
 - 🟢 **Memoria** — Santi·2 (el propio director)
 - 🔴 **Inquietudes y lecturas** — Radar de Conocimiento (agente diario)
-  - ⚠️ Última entrega hace 10 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).
+  - ⚠️ Última entrega hace 11 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).
   - ⚠️ Hay 5 entregas que Santi no ha abierto ni votado.
   - Orden pendiente: 2026-12-13 · Desde hoy tu departamento se llama «Inquietudes y lecturas» y no es solo gestión de talento: abarca todo lo que le interesa a Santi (negocios nuevos, IA, dinero y finanzas personales, crecimiento personal). Esta semana, al menos una entrega sobre **cómo se detecta y se prueba barato una oportunidad de negocio nueva** (casos reales de gente que montó algo fuera de su oficio, con poco dinero). Sirve para crear el área de Nuevos negocios.
 - 🟢 **Estrategia** — Estratega semanal
@@ -34,9 +34,9 @@ Estado del 2026-12-23 a las 17:07 (medido en la nube). Para pedir algo, edita [b
 
 ---
 
-## Último parte: del 23 de diciembre de 2026
+## Último parte: del 24 de diciembre de 2026
 
-> Todo en marcha salvo Inquietudes y lecturas (rojo, 10 días sin entrega, PC apagado); Santi lleva 10 días sin contestar y con Navidad encima la única salida realista es una palabra en bandeja.
+> Todo en marcha salvo Inquietudes y lecturas (rojo, 11 días sin entrega, PC apagado); es Nochebuena: si no contestas hoy, Casa y fábrica pasan de hecho a enero.
 
 ## Tus 3 cosas de hoy
 1. **Escribe en `bandeja.md` una sola palabra: «aparco todo», o «Casa: sigo/aparco/dudas. Fábrica: sí/no/más adelante»** — 1 min, sin leer nada. «Aparco todo» vale y la empresa deja de preguntar por Casa y fábrica hasta que tú digas. La Casa de coleccionables es el negocio con más recorrido hacia los 100k.
@@ -44,12 +44,12 @@ Estado del 2026-12-23 a las 17:07 (medido en la nube). Para pedir algo, edita [b
 3. **Envíate a tu correo personal el zip `copias/radar-talentos-codigo-2026-12-13.zip`** — 3 min. Prueba de que el Radar es tuyo antes de hablar de él en la agencia (I0062).
 
 ## Cómo va cada departamento
-- 🟢 **Memoria**: al día (75 ideas, 10 partes). Sin pendientes.
-- 🔴 **Inquietudes y lecturas**: 10 días sin entrega, 5 sin abrir; la tarea de las 08:00 no corre (PC apagado). La tarea 2 lo arregla; no pido más contenido hasta entonces.
+- 🟢 **Memoria**: al día (75 ideas, 11 partes). Sin pendientes.
+- 🔴 **Inquietudes y lecturas**: 11 días sin entrega, 5 sin abrir; la tarea de las 08:00 no corre (PC apagado). La tarea 2 lo arregla; no pido más contenido hasta entonces.
 - 🟢 **Estrategia**: plan del 20/12. Decisión pendiente: ¿abres el contrato o aparcas contrato y negocios propios hasta enero? Con Navidad, aparcar a propósito es una respuesta válida.
 - 🟢 **Carrera (Radar de Talentos)**: al día (recogida 21/12); errores de conexión puntuales, sin impacto.
-- 🟢 **Nuevos negocios**: 10 ideas, la mejor N011 Casa de coleccionables (82). Hoy miércoles toca su informe; la newsletter nº 0 se aparca sola. Espera tu línea.
-- 🟢 **Ojeador**: 11 oportunidades vivas, la mejor O001 (70), bajo el umbral de 75; ronda de hoy hecha.
+- 🟢 **Nuevos negocios**: 10 ideas, la mejor N011 Casa de coleccionables (82). Último informe 23/12; la newsletter nº 0 quedó aparcada. Espera tu línea.
+- 🟢 **Ojeador**: 11 oportunidades vivas, la mejor O001 (70), bajo el umbral de 75; ronda del 23/12 hecha.
 - 🟢 **Familia (Radar de Suelo)**: bajo demanda; última exportación 1/12, sin acción.
 
 ## Lo que he repartido
@@ -57,7 +57,7 @@ Estado del 2026-12-23 a las 17:07 (medido en la nube). Para pedir algo, edita [b
 - santi.md se mantiene en 4 pendientes (las 3 de hoy + la pregunta de la fábrica, incluida en la tarea 1).
 
 ## Lo que ves solo desde aquí
-Nada nuevo: el cuello de botella sigue siendo tu tiempo y el PC apagado. Si no contestas antes de Nochebuena, la decisión de Casa y fábrica pasa de hecho a enero.
+Nada nuevo: el cuello de botella sigue siendo tu tiempo y el PC apagado. Hoy es Nochebuena: si no contestas, la decisión de Casa y fábrica pasa de hecho a enero.
 
 ## Una pregunta para ti
 ¿Marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? (Una línea en el chat; desbloquea la vacante de Marca personal.)

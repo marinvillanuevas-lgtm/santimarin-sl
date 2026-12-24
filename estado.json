@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-23T17:07",
+  "fecha": "2026-12-24T09:35",
   "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
-      "partes_guardados": 11,
-      "ultimo_parte": "2026-12-23",
-      "decisiones_apuntadas": 23,
+      "partes_guardados": 12,
+      "ultimo_parte": "2026-12-24",
+      "decisiones_apuntadas": 24,
       "ideas_en_cerebro": 75,
       "avisos": [],
       "ordenes_pendientes": [],
@@ -15,7 +15,7 @@
     "conocimiento": {
       "semaforo": "rojo",
       "ultima_entrega": "2026-12-13",
-      "dias_sin_entrega": 10,
+      "dias_sin_entrega": 11,
       "entregas_ultimos_14_dias": 0,
       "ultima_leida_por_santi": "2026-12-02",
       "entregas_sin_leer": [
@@ -29,7 +29,7 @@
       "ideas_en_cerebro": 75,
       "panel_encendido": null,
       "avisos": [
-        "Última entrega hace 10 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
+        "Última entrega hace 11 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
         "Hay 5 entregas que Santi no ha abierto ni votado."
       ],
       "ordenes_pendientes": [
@@ -40,7 +40,7 @@
     "estrategia": {
       "semaforo": "verde",
       "plan_actualizado": "20 de diciembre de 2026",
-      "dias_desde_plan": 3,
+      "dias_desde_plan": 4,
       "palancas": [
         {
           "nombre": "Tu contrato con la agencia: comisión por lo que traes",
@@ -146,5 +146,5 @@
   ],
   "construccion": [],
   "bandeja": [],
-  "ultimo_parte": "2026-12-23"
+  "ultimo_parte": "2026-12-24"
 }
