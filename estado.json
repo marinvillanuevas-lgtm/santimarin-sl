@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-24T09:35",
+  "fecha": "2026-12-25T08:10",
   "donde": "nube",
   "departamentos": {
     "memoria": {
@@ -15,7 +15,7 @@
     "conocimiento": {
       "semaforo": "rojo",
       "ultima_entrega": "2026-12-13",
-      "dias_sin_entrega": 11,
+      "dias_sin_entrega": 12,
       "entregas_ultimos_14_dias": 0,
       "ultima_leida_por_santi": "2026-12-02",
       "entregas_sin_leer": [
@@ -29,7 +29,7 @@
       "ideas_en_cerebro": 75,
       "panel_encendido": null,
       "avisos": [
-        "Última entrega hace 11 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
+        "Última entrega hace 12 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
         "Hay 5 entregas que Santi no ha abierto ni votado."
       ],
       "ordenes_pendientes": [
@@ -40,7 +40,7 @@
     "estrategia": {
       "semaforo": "verde",
       "plan_actualizado": "20 de diciembre de 2026",
-      "dias_desde_plan": 4,
+      "dias_desde_plan": 5,
       "palancas": [
         {
           "nombre": "Tu contrato con la agencia: comisión por lo que traes",
@@ -75,7 +75,8 @@
     "fichajes": {
       "avisos": [
         "Las últimas tareas registraron errores (p. ej. sin conexión a internet).",
-        "Los datos de YouTube tienen 2 días."
+        "Los datos de YouTube tienen 2 días.",
+        "El PC no sincroniza desde hace 2 días: estos datos pueden estar viejos."
       ],
       "cartera": {
         "descartado": 11,
@@ -115,7 +116,7 @@
       "semaforo": "verde",
       "oportunidades_vivas": 11,
       "mejor": "O001 Comprar una pyme valenciana sin relevo (modelo search fund a pequeña escala) (70)",
-      "ultima_ronda": "2026-12-23",
+      "ultima_ronda": "2026-12-25",
       "avisos": [],
       "ordenes_pendientes": [],
       "ordenes_hechas": 1
@@ -126,7 +127,9 @@
       "dias_desde_exportacion": 22,
       "precios_observados": 0,
       "panel_encendido": false,
-      "avisos": [],
+      "avisos": [
+        "El PC no sincroniza desde hace 2 días: estos datos pueden estar viejos."
+      ],
       "ordenes_pendientes": [],
       "ordenes_hechas": 0,
       "medido_en_el_pc": "2026-12-23T16:05"

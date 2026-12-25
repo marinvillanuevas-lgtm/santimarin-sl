@@ -1,6 +1,6 @@
 {
   "nota": "Datos de mercado para el Centro de mando. Los rellena el Ojeador (lunes: startups; miércoles: consumo; viernes: M&A) SOLO con datos con enlace. Si no hay dato, se deja vacío: nunca se inventa. Campo 'verificado': false si viene de prensa secundaria.",
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-25",
   "startups_espana": [
     {
       "nombre": "Multiverse Computing",
@@ -121,12 +121,14 @@
     "Google Trends: el Centro lo consulta en vivo desde el PC (⚠️ vía no oficial; si falla, no se muestra nada)."
   ],
   "ma_espana": {
-    "texto": "Múltiplos de pymes: media sur de Europa 5,4x EBITDA en H1 2026 (Dealsuite, vía fuentes secundarias); ≈4,0–4,3x con 200.000 € de EBITDA. Search funds españoles: 1–3 M€ de EBITDA y 4–6,5x (guía de Inverpoint, de un intermediario).",
+    "texto": "Múltiplos de pymes: media sur de Europa 5,4x EBITDA en H1 2026 (Dealsuite, vía fuentes secundarias); ≈4,0–4,3x con 200.000 € de EBITDA. Search funds españoles: 1–3 M€ de EBITDA y 4–6,5x (guía de Inverpoint, de un intermediario). Digital (Flippa H1 2026, resumen secundario): 1,82–1,85x beneficio en tramo 100.000 €–1 M€. Traspasos de hostelería en Valencia por jubilación: 60.000–350.000 € en anuncios (sin cuentas).",
     "fuente": "https://www.dealsuite.com/en/blogs/se-m-a-monitor-august-2026",
     "verificado": false,
     "otras_fuentes": [
       "https://www.inverpoint.com/search-funds-espana/",
-      "https://forbes.es/empresas/1040465/cuando-el-dueno-se-jubila-quien-compra-las-empresas-familiares-sin-sucesor/"
+      "https://forbes.es/empresas/1040465/cuando-el-dueno-se-jubila-quien-compra-las-empresas-familiares-sin-sucesor/",
+      "https://flippa.com/lps/insights-report-h12026",
+      "https://www.idealista.com/inmueble/105209308/"
     ]
   }
 }
