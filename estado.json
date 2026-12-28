@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-28T08:10",
+  "fecha": "2026-12-28T09:35",
   "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
-      "partes_guardados": 14,
-      "ultimo_parte": "2026-12-27",
-      "decisiones_apuntadas": 26,
+      "partes_guardados": 15,
+      "ultimo_parte": "2026-12-28",
+      "decisiones_apuntadas": 27,
       "ideas_en_cerebro": 75,
       "avisos": [],
       "ordenes_pendientes": [],
@@ -151,5 +151,5 @@
   ],
   "construccion": [],
   "bandeja": [],
-  "ultimo_parte": "2026-12-27"
+  "ultimo_parte": "2026-12-28"
 }

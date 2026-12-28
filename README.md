@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-28 a las 08:10 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-28 a las 09:35 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
@@ -37,33 +37,32 @@ Estado del 2026-12-28 a las 08:10 (medido en la nube). Para pedir algo, edita [b
 
 ---
 
-## Último parte: del 27 de diciembre de 2026
+## Último parte: del 28 de diciembre de 2026
 
-> Todo en marcha salvo Inquietudes y lecturas (rojo, 14 días sin entrega, PC apagado); sigues sin contestar desde el 13/12 y no hay nada urgente: la empresa aguanta, pero sin tu respuesta no avanza ninguna palanca.
+> Todo en marcha salvo Inquietudes y lecturas (rojo, 15 días sin entrega, PC apagado); sigues sin contestar desde el 13/12 y no hay nada urgente: la empresa aguanta, pero sin tu respuesta no avanza ninguna palanca.
 
 ## Tus 3 cosas de hoy
 1. **Escribe en `bandeja.md` una sola palabra: «aparco todo», o «Casa: sigo/aparco/dudas. Fábrica: sí/no/más adelante»** — 1 min, sin leer nada. «Aparco todo» vale y la empresa deja de preguntar por Casa y fábrica hasta que tú digas. La Casa de coleccionables (N011) es el negocio con más recorrido hacia los 100k.
-2. **Crea el repositorio privado `radar-conocimiento` en GitHub** (github.com/new → Private) y dale acceso a Claude — 2 min. Saca a Inquietudes y lecturas del rojo sin depender del PC (5 entregas sin abrir, 14 días sin nueva).
+2. **Crea el repositorio privado `radar-conocimiento` en GitHub** (github.com/new → Private) y dale acceso a Claude — 2 min. Saca a Inquietudes y lecturas del rojo sin depender del PC (5 entregas sin abrir, 15 días sin nueva).
 3. **Envíate a tu correo personal el zip `copias/radar-talentos-codigo-2026-12-13.zip`** — 3 min. Prueba de que el Radar es tuyo antes de hablar de él en la agencia (I0062).
 
-(Domingo y entre fiestas: si no te apetece, no pasa nada. Son las mismas de ayer y ninguna caduca hoy.)
+(Entre fiestas: si no te apetece, no pasa nada. Son las mismas de ayer y ninguna caduca hoy.)
 
 ## Cómo va cada departamento
-- 🟡 **Memoria**: 13 partes, 75 ideas, sin pendientes. Ámbar solo por el parte de hoy aún sin escribir al arrancar; queda al día con esta ronda.
-- 🔴 **Inquietudes y lecturas**: 14 días sin entrega, 5 sin abrir; la tarea de las 08:00 no corre (PC apagado). La tarea 2 lo arregla; no pido más contenido hasta entonces.
-- 🟢 **Estrategia**: plan del 20/12 (7 días). Decisión pendiente: ¿abres el contrato o aparcas contrato y negocios propios hasta enero? Aparcar a propósito es una respuesta válida.
-- 🟢 **Carrera (Radar de Talentos)**: PC sin sincronizar desde el 23/12; datos pueden estar viejos. Se arregla al encender el PC.
+- 🟢 **Memoria**: 14 partes, 75 ideas, sin pendientes.
+- 🔴 **Inquietudes y lecturas**: 15 días sin entrega, 5 sin abrir; la tarea de las 08:00 no corre (PC apagado). La tarea 2 lo arregla; no pido más contenido hasta entonces.
+- 🟡 **Estrategia**: plan del 20/12 (8 días). Decisión pendiente: ¿abres el contrato o aparcas contrato y negocios propios hasta enero? Aparcar es una respuesta válida.
+- 🟡 **Carrera (Radar de Talentos)**: PC sin sincronizar desde el 23/12 y últimas tareas con error de conexión; datos pueden estar viejos. Se arregla al encender el PC.
 - 🟢 **Nuevos negocios**: mejor idea N011 Casa de coleccionables (82). Espera tu línea.
-- 🟢 **Ojeador**: 11 oportunidades vivas, la mejor O001 (70), bajo el umbral de 75; sin propuestas que decidir.
+- 🟢 **Ojeador**: 11 oportunidades vivas, la mejor O001 (70), bajo el umbral de 75; nada que decidir.
 - 🟢 **Familia (Radar de Suelo)**: bajo demanda; última exportación 1/12, sin acción.
 
 ## Lo que he repartido
 - Bandeja vacía: nada nuevo que repartir.
-- santi.md se mantiene en 4 pendientes (las mismas 3 de arriba + la de la fábrica N008, que cubre la tarea 1).
-- Revisión semanal de vacantes (domingo): no se crea ninguna. Con Santi sin contestar 14 días, abrir un departamento más sería añadir carga; Finanzas sigue siendo la primera candidata cuando haya respuesta.
+- santi.md se mantiene en 4 pendientes.
 
 ## Lo que ves solo desde aquí
-Nada nuevo: el cuello de botella son tus 4 minutos de respuesta y el PC apagado. Las tres tareas de arriba destrabarían a la vez Nuevos negocios, Inquietudes y lecturas y tu autoría del Radar.
+Nada nuevo: el cuello de botella son tus 4 minutos de respuesta y el PC apagado.
 
 ## Una pregunta para ti
 ¿Marca personal pública (LinkedIn, X, pódcast) o reconocimiento solo dentro del sector? (Una línea en el chat; desbloquea la vacante de Marca personal.)
