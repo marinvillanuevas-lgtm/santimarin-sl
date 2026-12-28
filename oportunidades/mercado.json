@@ -1,6 +1,6 @@
 {
   "nota": "Datos de mercado para el Centro de mando. Los rellena el Ojeador (lunes: startups; miércoles: consumo; viernes: M&A) SOLO con datos con enlace. Si no hay dato, se deja vacío: nunca se inventa. Campo 'verificado': false si viene de prensa secundaria.",
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-28",
   "startups_espana": [
     {
       "nombre": "Multiverse Computing",
@@ -68,6 +68,11 @@
       "tema": "a16z Top 100 Gen AI Consumer Apps (7.ª edición): el hardware con suscripción (Plaud) entra en el puesto 16 por gasto del consumidor; ChatGPT integra 85+ apps de compra y servicios.",
       "fuente": "https://a16z.com/100-gen-ai-apps-7/",
       "verificado": false
+    },
+    {
+      "tema": "Sin lista de consumo publicada en YC W27 (enero–marzo 2027); prioridades IA, robótica, seguros, fintech.",
+      "fuente": "https://www.extruct.ai/data-room/ycombinator-companies-w27/",
+      "verificado": false
     }
   ],
   "china": [
@@ -84,6 +89,11 @@
     {
       "tema": "Luckin abre su tienda n.º 30.000; Mixue supera las 55.000 (mayoría en China) y llega a EE. UU.",
       "fuente": "https://es.marketscreener.com/noticias/luckin-coffee-inc-inaugura-su-tienda-n-mero-30-000-ce7e5adfd888f627",
+      "verificado": false
+    },
+    {
+      "tema": "Luckin: 160 tiendas en el extranjero (81 propias en Singapur, 9 en EE. UU., 70 franquiciadas en Malasia); sin Europa confirmada. Mixue: primera tienda en Manhattan, sin Europa (snippet de Table.Media).",
+      "fuente": "https://www.chinadaily.com.cn/a/202603/19/WS69bb6356a310d6866eb3eade.html",
       "verificado": false
     }
   ],
