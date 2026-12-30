@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-30T09:35",
+  "fecha": "2026-12-30T17:07",
   "donde": "nube",
   "departamentos": {
     "memoria": {
@@ -107,7 +107,7 @@
       },
       "mejor_idea": "N011 Casa de coleccionables (la idea del millón) (82)",
       "fichas_hechas": 2,
-      "ultimo_informe": "2026-12-23",
+      "ultimo_informe": "2026-12-30",
       "avisos": [],
       "ordenes_pendientes": [
         "2026-12-13 · Proyecto activo: Casa de coleccionables (N011, estado probando). Cada miércoles, en vez de una idea nueva, avanza este proyecto: revisa negocios/casa-coleccionables/ y reports/La idea del millón.md, comprueba cifras pendientes (precio de máquinas, comisiones de Cardmarket y PSA Europa, requisitos Bandai), actualiza checklist-30-dias.md y deja en el informe qué falta y qué decisión toca a Santi."

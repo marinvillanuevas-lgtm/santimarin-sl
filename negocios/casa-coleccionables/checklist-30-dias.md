@@ -79,3 +79,9 @@ Búsquedas web gratuitas; **no he podido abrir las páginas oficiales de Cardmar
 - **Welcome Kit de Bandai:** precio no publicado; solo se sabrá preguntando al distribuidor.
 - **Ventana Bandai de diciembre:** cierra el 31/12; no aplica (aún no hay tienda). Siguiente ventana: abrir la inscripción cuando haya local.
 - **Estado:** nada nuevo se puede avanzar sin decisión de Santi y la familia (seguir/aparcar/dudas). Navidad por medio: sin prisa.
+
+## Revisión del 30/12/2026
+- **Cardmarket:** nueva búsqueda gratuita; las fuentes siguen sin coincidir. [Manakodex](https://manakodex.com/es/guides/comisiones-cardmarket-vendedor) dice 5 % para todos los vendedores; [Cuantora](https://cuantora.com/es/coleccionismo/comisiones-cardmarket/) dice 5 % y 4 % en sellado para profesionales; calculadoras como [Flipzi](https://flipzi.io/cardmarket-fee-calculator/) dan 3 % y 1,5 % sin fuente oficial. **Sigue sin verificar con la tabla oficial.** Para los números: 5 % (prudente); la diferencia entre 5 % y 3 % es de 2 € por cada 100 € vendidos.
+- **PSA Europa, Welcome Kit de Bandai:** sin novedades verificables.
+- **Ventana Bandai de diciembre:** cierra mañana, 31/12; no aplica (no hay tienda).
+- **Qué falta:** (1) tu decisión y la de la familia: seguir / aparcar / dudas; (2) laboralista antes de nada con creadores; (3) 3 presupuestos de máquinas (solo cuando decidáis seguir). Sin la decisión no se puede avanzar más; 17 días sin respuesta.
