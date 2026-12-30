@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2026-12-30 a las 08:10 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2026-12-30 a las 09:35 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
@@ -37,24 +37,24 @@ Estado del 2026-12-30 a las 08:10 (medido en la nube). Para pedir algo, edita [b
 
 ---
 
-## Último parte: del 29 de diciembre de 2026
+## Último parte: del 30 de diciembre de 2026
 
-> Todo en marcha salvo Inquietudes y lecturas (rojo, 16 días sin entrega, PC apagado); Santi sigue sin contestar desde el 13/12 y no caduca nada hoy: la empresa aguanta, pero sin tu respuesta no avanza ninguna palanca.
+> Todo en marcha salvo Inquietudes y lecturas (rojo, 17 días sin entrega, PC apagado); Santi sigue sin contestar desde el 13/12 (17 días) y no caduca nada hoy: la empresa aguanta, pero sin tu respuesta no avanza ninguna palanca.
 
 ## Tus 3 cosas de hoy
 1. **Escribe en `bandeja.md` una sola palabra: «aparco todo», o «Casa: sigo/aparco/dudas. Fábrica: sí/no/más adelante»** — 1 min, sin leer nada. «Aparco todo» vale y la empresa deja de preguntar por Casa y fábrica hasta que tú digas. La Casa de coleccionables (N011) es el negocio con más recorrido hacia los 100k.
-2. **Crea el repositorio privado `radar-conocimiento` en GitHub** (github.com/new → Private) y dale acceso a Claude — 2 min. Saca a Inquietudes y lecturas del rojo sin depender del PC (5 entregas sin abrir, 16 días sin nueva).
+2. **Crea el repositorio privado `radar-conocimiento` en GitHub** (github.com/new → Private) y dale acceso a Claude — 2 min. Saca a Inquietudes y lecturas del rojo sin depender del PC (5 entregas sin abrir, 17 días sin nueva).
 3. **Envíate a tu correo personal el zip `copias/radar-talentos-codigo-2026-12-13.zip`** — 3 min. Prueba de que el Radar es tuyo antes de hablar de él en la agencia (I0062).
 
-(Entre fiestas: si no te apetece, no pasa nada. Son las mismas de ayer y ninguna caduca hoy.)
+(Fin de año: si no te apetece, no pasa nada. Son las mismas de ayer y ninguna caduca hoy; en enero reviso si aparco yo solo lo que siga sin respuesta.)
 
 ## Cómo va cada departamento
-- 🟢 **Memoria**: 15 partes, 75 ideas, sin pendientes.
-- 🔴 **Inquietudes y lecturas**: 16 días sin entrega, 5 sin abrir; la tarea de las 08:00 no corre (PC apagado). La tarea 2 lo arregla; no pido más contenido hasta entonces.
-- 🟡 **Estrategia**: plan del 20/12 (9 días). Decisión pendiente: ¿abres el contrato o aparcas contrato y negocios propios hasta enero? Aparcar es una respuesta válida.
-- 🟡 **Carrera (Radar de Talentos)**: PC sin sincronizar desde el 23/12, tareas con error de conexión; datos posiblemente viejos. Se arregla al encender el PC.
+- 🟢 **Memoria**: 16 partes, 75 ideas, sin pendientes.
+- 🔴 **Inquietudes y lecturas**: 17 días sin entrega, 5 sin abrir; la tarea de las 08:00 no corre (PC apagado). La tarea 2 lo arregla; no pido más contenido hasta entonces.
+- 🟡 **Estrategia**: plan del 20/12 (10 días). Decisión pendiente: ¿abres el contrato o aparcas contrato y negocios propios hasta enero? Aparcar es una respuesta válida.
+- 🟡 **Carrera (Radar de Talentos)**: PC sin sincronizar desde el 23/12 (7 días), tareas con error de conexión; datos posiblemente viejos. Se arregla al encender el PC.
 - 🟢 **Nuevos negocios**: mejor idea N011 Casa de coleccionables (82); último informe 23/12. Espera tu línea.
-- 🟢 **Ojeador**: 11 oportunidades vivas, la mejor O001 (70), bajo el umbral de 75; ronda del 28/12 hecha, nada que decidir.
+- 🟢 **Ojeador**: 11 oportunidades vivas, la mejor O001 (70), bajo el umbral de 75; ronda del 30/12 hecha, nada que decidir.
 - 🟢 **Familia (Radar de Suelo)**: bajo demanda; última exportación 1/12, sin acción.
 
 ## Lo que he repartido
