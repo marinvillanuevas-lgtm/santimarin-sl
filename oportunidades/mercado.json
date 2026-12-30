@@ -1,6 +1,6 @@
 {
   "nota": "Datos de mercado para el Centro de mando. Los rellena el Ojeador (lunes: startups; miércoles: consumo; viernes: M&A) SOLO con datos con enlace. Si no hay dato, se deja vacío: nunca se inventa. Campo 'verificado': false si viene de prensa secundaria.",
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-30",
   "startups_espana": [
     {
       "nombre": "Multiverse Computing",
@@ -121,6 +121,21 @@
     {
       "tema": "Navidad 2026-27 en España: gasto previsto 1.067 € por persona (+10 % frente a 969 €); KPMG/Appinio, 1.200 encuestas.",
       "fuente": "https://www.democrata.es/agricultura-alimentacion/el-gasto-de-los-espanoles-en-navidad-subira-un-10-hasta-1-067-euros-con-el-black-friday-como-gran-protagonista/",
+      "verificado": false
+    },
+    {
+      "tema": "Kantar 2027 España: consumidor cauto que quiere ahorrar y disfrutar; autenticidad y control (resumen de buscador).",
+      "fuente": "https://www.kantar.com/es/inspiracion/consumidor/tendencias-del-consumidor-2027",
+      "verificado": false
+    },
+    {
+      "tema": "Gaming España: 54 % de la población de 6–75 años juega (Cetelem); mercado 2.293 M€ en 2025, 1.419 M€ digital (AEVI, vía prensa).",
+      "fuente": "https://elobservatoriocetelem.es/app/uploads/sites/3/2025/11/consumo-espana_2025_gaming.pdf",
+      "verificado": false
+    },
+    {
+      "tema": "Goldman Sachs (2023): economía de creadores hasta 480.000 M$ en 2027 desde 250.000 M$; previsión antigua.",
+      "fuente": "https://www.goldmansachs.com/insights/pages/the-creator-economy-could-approach-half-a-trillion-dollars-by-2027",
       "verificado": false
     }
   ],
