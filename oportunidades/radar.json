@@ -15,16 +15,18 @@
         "https://www.inverpoint.com/search-funds-espana/",
         "https://www.idealista.com/inmueble/105209308/",
         "https://www.idealista.com/inmueble/105484086/",
-        "https://tecnociminnova.com/es/noticias/traspaso-negocio-jubilacion-relevo"
+        "https://tecnociminnova.com/es/noticias/traspaso-negocio-jubilacion-relevo",
+        "https://alicanteplaza.es/alicanteplaza/empresas/triari-partners-busca-inversores-y-directivos-senior-para-dar-relevo-a-las-pymes-valencianas",
+        "https://www.elespanol.com/invertia/mis-finanzas/fondos-de-inversion/20260726/exanalista-santander-lanza-search-fund-millones-apoyo-beka-alza-inderhabs/1003744333373_0.html"
       ],
       "por_que_nosotros": "Capital familiar y acceso a inversores potentes: la barrera es el cheque y la confianza del vendedor, no el código. La red de Santi con marcas y eventos sirve para vender más con lo comprado.",
       "capital_estimado": "Con 200.000 € de EBITDA y 4–4,3x (est. a partir de Dealsuite), unos 0,8–0,9 M€ de valor de empresa; sin cifra verificada para Valencia.",
       "como_se_gana": "Beneficio de la empresa comprada + mejora comercial y con IA (presupuestos, atención, facturación) + posible reventa.",
       "riesgos": "Capital alto; requiere dedicación (no es compatible con ser empleado a tiempo completo sin un gerente). ⚠️ Posible choque con el pacto de no competencia si el sector toca la agencia: elegir sectores sin relación con creadores. Cifras de anuncios sin verificar: exigir cuentas.",
-      "primer_paso": "Hacer lista (0 €) de 5 sectores B2B de Valencia con dueños mayores de 55 y márgenes estables, sin contactar a nadie.",
+      "primer_paso": "Hacer lista (0 €) de 5 sectores B2B de Valencia con dueños mayores de 55 y márgenes estables, sin contactar a nadie. | 2027-01-01: apuntar asesores valencianos de M&A de pymes (p. ej. Triari Partners) y fijar como objetivo la franja 100–500 mil € de EBITDA, por debajo de lo que buscan los search funds (est.).",
       "puntuacion": 70,
       "estado": "nueva",
-      "actualizado": "2026-12-25"
+      "actualizado": "2027-01-01"
     },
     {
       "id": "O002",
@@ -46,7 +48,7 @@
       "primer_paso": "Revisar sin registrarse los listados públicos y apuntar 10 negocios de gaming/entretenimiento con beneficio declarado.",
       "puntuacion": 64,
       "estado": "nueva",
-      "actualizado": "2026-12-25"
+      "actualizado": "2027-01-01"
     },
     {
       "id": "O003",
@@ -62,11 +64,11 @@
       "por_que_nosotros": "Se hereda la cuenta mayorista y la clientela; Santi aporta eventos, torneos y creadores locales.",
       "capital_estimado": "Traspaso de decenas de miles de € + stock (el comercio recreativo inmoviliza ≈24 % de ventas en existencias, según Rolty citando Banco de España).",
       "como_se_gana": "Margen comercial 5–30 % (est. de HelloCash, fuente de un proveedor de software) + torneos y eventos.",
-      "riesgos": "Márgenes estrechos, stock inmovilizado, alquiler; dinero modesto (puede no llegar a 100.000 €/año).",
+      "riesgos": "Márgenes estrechos, stock inmovilizado, alquiler; dinero modesto (puede no llegar a 100.000 €/año). | 2027-01-01: AEVI (vía prensa) habla de caída del 3,2 % del mercado en 2025 y abre competencia nueva en Valencia (La Petxina); sin tiendas en traspaso localizadas.",
       "primer_paso": "Buscar en portales los traspasos de tiendas de este tipo en la provincia de Valencia y anotar precios (sin contactar).",
-      "puntuacion": 61,
+      "puntuacion": 60,
       "estado": "nueva",
-      "actualizado": "2026-12-30"
+      "actualizado": "2027-01-01"
     },
     {
       "id": "O004",
@@ -119,11 +121,11 @@
       "por_que_nosotros": "Cupo de distribuidor ligado a tienda física con torneos, capital para stock y máquinas, y red de Santi con eventos. Ya en cartera como N011.",
       "capital_estimado": "Según el estudio interno ≈0,4–0,8 M€ por fases (est. del estudio).",
       "como_se_gana": "Tienda + torneos + máquinas de sobres sellados + online/Cardmarket.",
-      "riesgos": "Hype que cae rápido (caso Pop Mart); dependencia del cupo de Bandai; ⚠️ reventa y precios inflados; ⚠️ creadores solo de fuera de la agencia. Sin cifras fiables de mercado en España.",
+      "riesgos": "Hype que cae rápido (caso Pop Mart); dependencia del cupo de Bandai; ⚠️ reventa y precios inflados; ⚠️ creadores solo de fuera de la agencia. Sin cifras fiables de mercado en España. | 2027-01-01: nueva tienda de cartas en La Petxina (sep. 2026) y TCG Fest en Valencia: más demanda y más competencia.",
       "primer_paso": "Anotar cada semana tiendas TCG en traspaso en Valencia (portales públicos) y reimpresiones anunciadas, sin contactar.",
       "puntuacion": 62,
       "estado": "vigilando",
-      "actualizado": "2026-12-30"
+      "actualizado": "2027-01-01"
     },
     {
       "id": "O007",
