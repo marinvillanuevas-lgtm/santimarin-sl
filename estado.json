@@ -1,12 +1,12 @@
 {
-  "fecha": "2027-01-01T08:11",
+  "fecha": "2027-01-01T09:35",
   "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
-      "partes_guardados": 18,
-      "ultimo_parte": "2026-12-31",
-      "decisiones_apuntadas": 30,
+      "partes_guardados": 19,
+      "ultimo_parte": "2027-01-01",
+      "decisiones_apuntadas": 31,
       "ideas_en_cerebro": 75,
       "avisos": [],
       "ordenes_pendientes": [],
@@ -110,7 +110,8 @@
       "ultimo_informe": "2026-12-30",
       "avisos": [],
       "ordenes_pendientes": [
-        "2026-12-13 · Proyecto activo: Casa de coleccionables (N011, estado probando). Cada miércoles, en vez de una idea nueva, avanza este proyecto: revisa negocios/casa-coleccionables/ y reports/La idea del millón.md, comprueba cifras pendientes (precio de máquinas, comisiones de Cardmarket y PSA Europa, requisitos Bandai), actualiza checklist-30-dias.md y deja en el informe qué falta y qué decisión toca a Santi."
+        "2026-12-13 · Proyecto activo: Casa de coleccionables (N011, estado probando). Cada miércoles, en vez de una idea nueva, avanza este proyecto: revisa negocios/casa-coleccionables/ y reports/La idea del millón.md, comprueba cifras pendientes (precio de máquinas, comisiones de Cardmarket y PSA Europa, requisitos Bandai), actualiza checklist-30-dias.md y deja en el informe qué falta y qué decisión toca a Santi.",
+        "2027-01-01 · 2027-01-01 · Santi lleva 19 días sin contestar: la Casa de coleccionables (N011) y los 3 clips de la fábrica (N008) quedan APARCADOS hasta que Santi lo diga en bandeja.md. Este miércoles no le pidas decisiones: deja solo un informe corto con lo que ya está comprobado y sin nuevas preguntas para Santi."
       ],
       "ordenes_hechas": 4
     },
@@ -145,11 +146,9 @@
   },
   "para_santi": [
     "2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\\copias\\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).",
-    "2026-12-13 · Crea el repositorio privado radar-conocimiento en GitHub (github.com/new, Private, sin marcar nada más) y dale acceso a Claude (github.com/settings/installations → Configure en Claude → añade radar-conocimiento → Save). 2 min. Con eso el Conocimiento y el traductor funcionan con el PC apagado. Luego dile a Claude «ya está creado».",
-    "2026-12-14 · Decide con tu familia si seguís con la Casa de coleccionables: lee reports/La idea del millón.md (20 min) y contesta en bandeja.md «sigo», «aparco» o «dudas: …». Es el negocio con más recorrido y la inversión es decisión vuestra; pasa por delante de la fila «Variable».",
-    "2026-12-17 · Contesta «sí», «no» o «más adelante» a la pregunta de Nuevos negocios: ¿probamos 3 clips privados de la fábrica con permiso de tu hermano (N008, sin publicar nada)? 1 min, una palabra en bandeja.md."
+    "2026-12-13 · Crea el repositorio privado radar-conocimiento en GitHub (github.com/new, Private, sin marcar nada más) y dale acceso a Claude (github.com/settings/installations → Configure en Claude → añade radar-conocimiento → Save). 2 min. Con eso el Conocimiento y el traductor funcionan con el PC apagado. Luego dile a Claude «ya está creado»."
   ],
   "construccion": [],
   "bandeja": [],
-  "ultimo_parte": "2026-12-31"
+  "ultimo_parte": "2027-01-01"
 }
