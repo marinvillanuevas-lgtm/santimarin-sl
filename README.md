@@ -5,6 +5,7 @@ Estado del 2027-01-01 a las 09:35 (medido en la nube). Para pedir algo, edita [b
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
 - 2026-12-13 · Crea el repositorio privado radar-conocimiento en GitHub (github.com/new, Private, sin marcar nada más) y dale acceso a Claude (github.com/settings/installations → Configure en Claude → añade radar-conocimiento → Save). 2 min. Con eso el Conocimiento y el traductor funcionan con el PC apagado. Luego dile a Claude «ya está creado».
+- 2027-01-01 · Escribe «vivo» en bandeja.md (sección Nuevo). 30 segundos. Solo para saber que sigues ahí; «Casa: sigo» reabre Casa.
 
 ## Áreas
 - 🟢 **Memoria** — Santi·2 (el propio director)
