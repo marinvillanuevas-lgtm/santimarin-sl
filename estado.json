@@ -1,12 +1,12 @@
 {
-  "fecha": "2027-01-01T09:35",
+  "fecha": "2027-01-02T09:35",
   "donde": "nube",
   "departamentos": {
     "memoria": {
       "semaforo": "verde",
-      "partes_guardados": 19,
-      "ultimo_parte": "2027-01-01",
-      "decisiones_apuntadas": 31,
+      "partes_guardados": 20,
+      "ultimo_parte": "2027-01-02",
+      "decisiones_apuntadas": 32,
       "ideas_en_cerebro": 75,
       "avisos": [],
       "ordenes_pendientes": [],
@@ -15,7 +15,7 @@
     "conocimiento": {
       "semaforo": "rojo",
       "ultima_entrega": "2026-12-13",
-      "dias_sin_entrega": 19,
+      "dias_sin_entrega": 20,
       "entregas_ultimos_14_dias": 0,
       "ultima_leida_por_santi": "2026-12-02",
       "entregas_sin_leer": [
@@ -29,7 +29,7 @@
       "ideas_en_cerebro": 75,
       "panel_encendido": null,
       "avisos": [
-        "Última entrega hace 19 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
+        "Última entrega hace 20 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).",
         "Hay 5 entregas que Santi no ha abierto ni votado."
       ],
       "ordenes_pendientes": [
@@ -40,7 +40,7 @@
     "estrategia": {
       "semaforo": "rojo",
       "plan_actualizado": "20 de diciembre de 2026",
-      "dias_desde_plan": 12,
+      "dias_desde_plan": 13,
       "palancas": [
         {
           "nombre": "Tu contrato con la agencia: comisión por lo que traes",
@@ -78,7 +78,7 @@
       "avisos": [
         "Las últimas tareas registraron errores (p. ej. sin conexión a internet).",
         "Los datos de YouTube tienen 2 días.",
-        "El PC no sincroniza desde hace 9 días: estos datos pueden estar viejos."
+        "El PC no sincroniza desde hace 10 días: estos datos pueden estar viejos."
       ],
       "cartera": {
         "descartado": 11,
@@ -131,7 +131,7 @@
       "precios_observados": 0,
       "panel_encendido": false,
       "avisos": [
-        "El PC no sincroniza desde hace 9 días: estos datos pueden estar viejos."
+        "El PC no sincroniza desde hace 10 días: estos datos pueden estar viejos."
       ],
       "ordenes_pendientes": [],
       "ordenes_hechas": 0,
@@ -151,5 +151,5 @@
   ],
   "construccion": [],
   "bandeja": [],
-  "ultimo_parte": "2027-01-01"
+  "ultimo_parte": "2027-01-02"
 }

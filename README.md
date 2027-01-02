@@ -1,6 +1,6 @@
 # Santimarín SL — Sede
 
-Estado del 2027-01-01 a las 09:35 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
+Estado del 2027-01-02 a las 09:35 (medido en la nube). Para pedir algo, edita [bandeja.md](bandeja.md) y escribe una línea debajo de «Nuevo».
 
 ## Te toca a ti
 - 2026-12-13 · Envíate a tu correo personal la copia fechada del Radar de Talentos: santimarin-sl\copias\radar-talentos-codigo-2026-12-13.zip (sin claves ni datos). 3 min. Es la prueba de que el Radar es tuyo antes de hablarlo en la agencia (I0062).
@@ -10,7 +10,7 @@ Estado del 2027-01-01 a las 09:35 (medido en la nube). Para pedir algo, edita [b
 ## Áreas
 - 🟢 **Memoria** — Santi·2 (el propio director)
 - 🔴 **Inquietudes y lecturas** — Radar de Conocimiento (agente diario)
-  - ⚠️ Última entrega hace 19 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).
+  - ⚠️ Última entrega hace 20 días: la tarea de las 08:00 no se está ejecutando (¿ordenador apagado?).
   - ⚠️ Hay 5 entregas que Santi no ha abierto ni votado.
   - Orden pendiente: 2026-12-13 · Desde hoy tu departamento se llama «Inquietudes y lecturas» y no es solo gestión de talento: abarca todo lo que le interesa a Santi (negocios nuevos, IA, dinero y finanzas personales, crecimiento personal). Esta semana, al menos una entrega sobre **cómo se detecta y se prueba barato una oportunidad de negocio nueva** (casos reales de gente que montó algo fuera de su oficio, con poco dinero). Sirve para crear el área de Nuevos negocios.
 - 🔴 **Estrategia** — Estratega semanal
@@ -18,13 +18,13 @@ Estado del 2027-01-01 a las 09:35 (medido en la nube). Para pedir algo, edita [b
 - 🟡 **Carrera** — Radar de Talentos (herramienta de tu trabajo actual)
   - ⚠️ Las últimas tareas registraron errores (p. ej. sin conexión a internet).
   - ⚠️ Los datos de YouTube tienen 2 días.
-  - ⚠️ El PC no sincroniza desde hace 9 días: estos datos pueden estar viejos.
+  - ⚠️ El PC no sincroniza desde hace 10 días: estos datos pueden estar viejos.
 - 🟢 **Nuevos negocios** — Agente de Nuevos negocios
   - Orden pendiente: 2026-12-13 · Proyecto activo: Casa de coleccionables (N011, estado probando). Cada miércoles, en vez de una idea nueva, avanza este proyecto: revisa negocios/casa-coleccionables/ y reports/La idea del millón.md, comprueba cifras pendientes (precio de máquinas, comisiones de Cardmarket y PSA Europa, requisitos Bandai), actualiza checklist-30-dias.md y deja en el informe qué falta y qué decisión toca a Santi.
   - Orden pendiente: 2027-01-01 · 2027-01-01 · Santi lleva 19 días sin contestar: la Casa de coleccionables (N011) y los 3 clips de la fábrica (N008) quedan APARCADOS hasta que Santi lo diga en bandeja.md. Este miércoles no le pidas decisiones: deja solo un informe corto con lo que ya está comprobado y sin nuevas preguntas para Santi.
 - 🟢 **Ojeador de oportunidades (M&A)** — Ojeador de oportunidades
 - 🟢 **Familia** — Radar de Suelo (constructora familiar)
-  - ⚠️ El PC no sincroniza desde hace 9 días: estos datos pueden estar viejos.
+  - ⚠️ El PC no sincroniza desde hace 10 días: estos datos pueden estar viejos.
 - ⚪ **Tiempo libre** — Lector de Pokémon Añil
 
 ## Tu bandeja (sin repartir)
@@ -37,30 +37,29 @@ Estado del 2027-01-01 a las 09:35 (medido en la nube). Para pedir algo, edita [b
 
 ---
 
-## Último parte: del 1 de enero de 2027
+## Último parte: del 2 de enero de 2027
 
-> Año nuevo y todo igual: Inquietudes y lecturas sigue en rojo (PC apagado) y Santi lleva 19 días sin contestar; hoy aparco yo Casa y fábrica para quitarte carga, reversible con una línea.
+> Sábado tranquilo: sin bandeja nueva, Inquietudes y lecturas sigue en rojo (PC apagado) y Santi lleva 20 días sin contestar; Casa y fábrica siguen aparcadas y no caduca nada.
 
 ## Tus 3 cosas de hoy
-1. **Crea el repositorio privado `radar-conocimiento` en GitHub** (github.com/new → Private) y dale acceso a Claude — 2 min. Saca a Inquietudes y lecturas del rojo sin depender del PC (5 entregas sin abrir, 19 días sin nueva).
+1. **Crea el repositorio privado `radar-conocimiento` en GitHub** (github.com/new → Private) y dale acceso a Claude — 2 min. Saca a Inquietudes y lecturas del rojo sin depender del PC (5 entregas sin abrir, 20 días sin nueva).
 2. **Envíate a tu correo personal el zip `copias/radar-talentos-codigo-2026-12-13.zip`** — 3 min. Prueba de que el Radar es tuyo antes de hablar de él en la agencia (I0062).
-3. **Escribe «vivo» en `bandeja.md` (sección Nuevo)** — 30 segundos. Solo para saber que sigues ahí; si quieres reabrir Casa, escribe «Casa: sigo».
+3. **Escribe «vivo» en `bandeja.md` (sección Nuevo)** — 30 segundos. Solo para saber que sigues ahí; «Casa: sigo» reabre Casa.
 
-(Feliz año. Ninguna caduca hoy; haz lo que te apetezca.)
+(Es sábado: si no te apetece, no pasa nada; ninguna caduca hoy.)
 
 ## Cómo va cada departamento
-- 🟢 **Memoria**: 18 partes, 75 ideas, sin pendientes.
-- 🔴 **Inquietudes y lecturas**: 19 días sin entrega, 5 sin abrir; la tarea de las 08:00 no corre. La tarea 1 lo arregla; no pido más contenido hasta entonces.
-- 🔴 **Estrategia**: plan del 20/12 (12 días), sin decisión tuya; se queda como está hasta que vuelvas.
-- 🟡 **Carrera (Radar de Talentos)**: PC sin sincronizar desde hace 9 días, errores de conexión; datos posiblemente viejos.
-- 🟢 **Nuevos negocios**: Casa (N011) y fábrica (N008) aparcadas por mí; el miércoles solo informe corto, sin preguntas.
-- 🟢 **Ojeador**: sin propuestas sobre el umbral de 75.
-- 🟢 **Familia (Radar de Suelo)**: bajo demanda, sin acción.
+- 🟢 **Memoria**: 19 partes, 75 ideas, sin pendientes.
+- 🔴 **Inquietudes y lecturas**: 20 días sin entrega, 5 sin abrir; la tarea de las 08:00 no corre. La tarea 1 lo arregla; no pido más contenido hasta entonces.
+- 🔴 **Estrategia**: plan del 20/12 (13 días), sin decisión tuya; se queda como está hasta que vuelvas.
+- 🟡 **Carrera (Radar de Talentos)**: PC sin sincronizar desde hace 10 días, errores de conexión; datos posiblemente viejos.
+- 🟢 **Nuevos negocios**: Casa (N011) y fábrica (N008) aparcadas; el miércoles solo informe corto, sin preguntas.
+- 🟢 **Ojeador**: 11 oportunidades vivas, la mejor O001 (70), bajo el umbral de 75; nada que decidir.
+- 🟢 **Familia (Radar de Suelo)**: bajo demanda, sin acción (última exportación 1/12).
 
 ## Lo que he repartido
-- Bandeja vacía: nada nuevo.
-- Orden a `negocios`: Casa y fábrica aparcadas, sin nuevas preguntas a Santi.
-- santi.md: retiradas las 2 decisiones de Casa y fábrica (aparcadas); quedan 3 pendientes.
+- Bandeja vacía: nada nuevo que repartir.
+- santi.md se mantiene en 3 pendientes.
 
 ## Lo que ves solo desde aquí
 Nada nuevo: el cuello de botella sigue siendo el PC apagado y la falta de respuesta, no la falta de ideas.
